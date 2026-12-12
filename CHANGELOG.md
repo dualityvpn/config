@@ -3,6 +3,22 @@
 The version is `package.json` `version`; it is the only one. A release is the
 git tag `v<version>`; consumers pin that tag.
 
+## Unreleased
+
+The store copy says only what the service does.
+
+Changed
+- Store descriptions, all locales: "strict no-logs policy, we never track, store
+  or sell your activity" is now "no browsing logs: our VPN servers do not record
+  the sites you visit"; "high speed, no throttling" is now "encrypted connection
+  over TLS"; the App Store Free plan line no longer offers a Premium trial (the
+  trials belong to the subscriptions) and reads as the Google Play one.
+- Promotional texts (current and `promotional_text/`): no "zero logs" and no
+  "blazing-fast"; the Premium 7-day trial stays.
+- English descriptions: the "whether you're..." opener is replaced; the Basic
+  yearly in-app purchase description loses its exclamation mark in every locale
+  that had one.
+
 ## 9.0.0
 
 A product's id in the custom stores, where the backend registers the sales it
