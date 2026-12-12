@@ -44,6 +44,7 @@ an invented example, read when none is named (see [Catalogue](#catalogue)).
 | Numbers in one place | a string that quotes a config number holds a placeholder bound to the config path; the tests reject literal numbers |
 | Typed catalog | Python only: products, plans and the free plan's grant as typed objects with the lookups of a purchase |
 | Generators | iOS `.strings` and `DualityConfig.swift`, Flutter `.arb` and `product_config.dart`, Adapty exports ([Generators](#generators)); a validator holds a catalogue and the strings to their rules ([Tests](#tests)) |
+| Build downloads | `fetch/fetch.sh`, the one script the backend, site, iOS and Flutter repositories copy to `scripts/fetch.sh` to put in place what their `downloads.lock` lists ([fetch.sh](#fetchsh)) |
 
 ## How it works
 
@@ -264,6 +265,22 @@ the other stores the product id alone. Telegram Stars, vouchers and the payment 
 under the product's custom store id (`stores.customStore`): `telegram_stars` resolves the products
 with a Stars price, `voucher` every subscription as it is sold (not a one-time product, a manual
 grant or a test-mode copy), a payment method's `adaptyStore` every entry.
+
+## fetch.sh
+
+`fetch/fetch.sh` puts in place what a repository's `downloads.lock` lists: public files checked by
+SHA-256, public archives, the operator's private assets (or the stand-ins from `placeholders/`) and
+the private payment providers. How a lock file is written, and every variable the script reads,
+are in the comment at its top.
+
+It is not part of the Python or npm package. The backend, site, iOS and Flutter repositories each
+hold a byte-for-byte copy as `scripts/fetch.sh`, because a build runs it first, on a fresh clone,
+before anything else is downloaded. Each of them has a CI job that compares its copy with
+`fetch/fetch.sh` on `main` here and fails when they differ. CI here runs `shellcheck` and `sh -n`
+on it.
+
+To change it: edit `fetch/fetch.sh` here, merge, then copy it over `scripts/fetch.sh` in each of the
+four repositories in one pull request per repository.
 
 ## Generators
 
@@ -487,6 +504,7 @@ placement shows) belongs with that catalogue.
 | A string | Edit `localizations/app/<locale>.json` in every locale; a new key gets a feature's name and a translation in each. If it contains a number the config holds, use a placeholder and add a line to `localizations/app/bindings/config.json`. Regenerate both apps; a key no app shows any more is removed (`tools.string_usage`). |
 | Store copy | Edit `localizations/store/locales/<locale>.json`, or add `whats_new/<app>-<version>.json` for a release. A device count or data-pack size is a placeholder bound in `store.json`, never the number. The App Store `description` and the Google Play `googlePlay.fullDescription` are separate texts: the Play one has no Premium trial (not confirmed on Android), so a change to one usually belongs in the other too. The same goes for `whatsNew` (App Store) and `googlePlay.whatsNew` (Google Play; empty pushes no notes). Run `python -m duality_config.tools.validate` (limits) and the tests (numbers). |
 | A language | Add `localizations/app/<locale>.json` with every key and a `forbiddenClaims` list in `localizations/app/rules/paywall.json`. Both apps pick it up from the data: the generators write every locale. The Android app lists it by its ARB file; its language picker needs a `ChangeLanguage.*` name for it. |
+| The build download script | Edit `fetch/fetch.sh` and copy it to the four repositories ([fetch.sh](#fetchsh)). |
 | A paywall | Edit `paywalls.json` of the catalogue: a placement, its products, a tag. A new tag needs its `Paywall.*` string in every locale and a length in `localizations/app/rules/paywall.json` `maxLength`. A free trial changed in a store: update `trial` in `products.json`. |
 
 ## Releasing

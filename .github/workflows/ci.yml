@@ -42,3 +42,15 @@ jobs:
 
       - name: Build the wheel and the npm tarball, compare the built packages
         run: python -m duality_config.tools.check_packages
+
+  fetch-script:
+    # fetch/fetch.sh is copied into four repositories; it must stay plain POSIX sh.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: shellcheck and sh -n
+        run: |
+          shellcheck -s sh fetch/fetch.sh
+          sh -n fetch/fetch.sh
+          dash -n fetch/fetch.sh
