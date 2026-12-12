@@ -1,0 +1,145 @@
+{
+  "plans": {
+    "free": {
+      "name": "Free Plan",
+      "accessLevel": "free",
+      "welcomeGb": 2,
+      "recurringMb": 250,
+      "recurringTtlDays": 2,
+      "enforcementEnabled": true,
+      "bandwidthModel": "volume_capped",
+      "features": [
+        "non_premium_servers",
+        "jump_technology",
+        "no_logging",
+        "alert_compromised_servers"
+      ],
+      "servers": 2,
+      "maxDevices": 2
+    },
+    "basic": {
+      "name": "Basic",
+      "accessLevel": "basic",
+      "bandwidthModel": "unlimited",
+      "subscriptions": [
+        {
+          "period": "yearly",
+          "productId": "example.basic.year",
+          "gbPerMonth": null,
+          "unlimited": true
+        },
+        {
+          "period": "monthly",
+          "productId": "example.basic.month",
+          "gbPerMonth": null,
+          "unlimited": true
+        }
+      ],
+      "features": [
+        "all_premium_servers",
+        "unlimited_speed",
+        "no_logging"
+      ],
+      "maxDevices": 3
+    },
+    "premium": {
+      "name": "Premium",
+      "accessLevel": "premium",
+      "bandwidthModel": "unlimited",
+      "subscriptions": [
+        {
+          "period": "monthly",
+          "productId": "example.premium.month",
+          "gbPerMonth": null,
+          "unlimited": true
+        },
+        {
+          "period": "yearly",
+          "productId": "example.premium.year",
+          "gbPerMonth": null,
+          "unlimited": true
+        }
+      ],
+      "features": [
+        "all_basic_features",
+        "all_premium_servers",
+        "unlimited_speed",
+        "no_logging",
+        "geoip_routing"
+      ],
+      "maxDevices": 6
+    },
+    "oneTime": {
+      "packages": [
+        {
+          "productId": "example.data.large",
+          "name": "Large Package",
+          "gb": 100,
+          "accessLevel": "premium",
+          "neverExpires": true
+        },
+        {
+          "productId": "example.data.small",
+          "name": "Small Package",
+          "gb": 10,
+          "accessLevel": "premium",
+          "neverExpires": true
+        },
+        {
+          "productId": "example.data.medium",
+          "name": "Medium Package",
+          "gb": 50,
+          "accessLevel": "premium",
+          "neverExpires": true
+        }
+      ]
+    }
+  },
+  "referral": {
+    "rewardGb": 5,
+    "referrerRewardGb": 5,
+    "referredRewardGb": 5,
+    "codeExpiryDays": 14,
+    "maxActiveCodesPerUser": 4,
+    "deferredRewardExpiryDays": 21
+  },
+  "voucher": {
+    "reportedPrice": 0.01,
+    "reportedCurrency": "USD"
+  },
+  "paymentMethods": [
+    {
+      "id": "example_method",
+      "adaptyStore": "example_store",
+      "labels": {
+        "en": "Example method",
+        "ru": "Пример способа оплаты"
+      }
+    }
+  ],
+  "partners": {
+    "attributionWindowDays": 30,
+    "campaignPrefix": "creator_",
+    "fullSharePayments": 2,
+    "fullSharePercent": 100,
+    "laterSharePercent": 30,
+    "minimumPayoutUsd": 20,
+    "payoutDelayDays": 45,
+    "payoutWithinDays": 7,
+    "codeBonusPackage": "SMALL",
+    "followerDiscount": {
+      "percent": 50,
+      "stripeCouponId": "example_follower_50",
+      "appStoreOfferId": null,
+      "playOfferId": "example-follower-50",
+      "telegramStars": true
+    },
+    "followerPremiumTrial": {
+      "productId": "premium_monthly",
+      "days": 30,
+      "reportedPrice": 0,
+      "reportedCurrency": "USD"
+    },
+    "termsVersion": "1.0"
+  }
+}

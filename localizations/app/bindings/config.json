@@ -1,0 +1,8 @@
+{
+  "_comment": "Which placeholders of the app strings are filled from the config, for every locale. Key = canonical string key; inside, placeholder name (the string's `parameters[].name`) = config path. Paths: `plans.<plan>.<field>` (config/plans.json `plans`), `referral.<field>` (config/plans.json `referral`), `products.<config product id>.<field>` (config/products.json). duality_config.strings()/string() and the npm strings()/string() fill these; placeholders not listed here are runtime values the caller passes. The iOS and Flutter generators do not read this file: the apps fill the same placeholders at runtime from the same config.",
+  "bindings": {
+    "Routing.Custom_Routing.Tailor_VPN.Gift.title": { "amount": "plans.free.welcomeGb" },
+    "Referral.Free.GB": { "amount": "referral.rewardGb" },
+    "Paywall.Feature.3": { "premiumDevices": "plans.premium.maxDevices" }
+  }
+}

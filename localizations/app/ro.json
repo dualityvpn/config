@@ -1,0 +1,488 @@
+{
+  "metadata": {
+    "language": "ro",
+    "source": "iOS Localizable.strings"
+  },
+  "strings": {
+    "Navigation.Back": "Înapoi",
+    "Common.Premium": "Premium",
+    "Common.Disconnected": "Deconectat",
+    "Common.Connected": "Conectat",
+    "Common.Cancel": "Anulați",
+    "Common.Done": "Gata",
+    "Common.Update": "Actualizați",
+    "Common.Delete": "Ștergeți",
+    "Common.MB": "MB",
+    "Common.GB": "GB",
+    "Common.Email": "E-mail",
+    "Common.Apple": "Apple",
+    "Common.Google": "Google",
+    "Common.Continue": "Continuați",
+    "Dashboard.ButtonTitle.Disconnect": "Deconectare",
+    "Dashboard.ButtonTitle.Connecting": "Se conectează",
+    "Dashboard.ButtonTitle.Connect": "Conectare",
+    "Dashboard.ButtonTitle.Change": "Modificați",
+    "Dashboard.ButtonTitle.TryItNow": "Încercați acum",
+    "Dashboard.ButtonTitle.Settings": "Setări pentru regula curentă",
+    "Dashboard.Traffic.Used": "Utilizat",
+    "Dashboard.Traffic.NextReset": "Următoarea resetare în",
+    "Dashboard.Traffic.NextReset.Days": "Zile",
+    "Dashboard.Traffic.NextReset.Today": "Următoarea resetare azi",
+    "Dashboard.ConnectedInformation.MBS": "Mb/s",
+    "Dashboard.ConnectedInformation.Speed": "Viteză",
+    "Dashboard.ConnectedInformation.Ms": "ms",
+    "Dashboard.ConnectedInformation.Ping": "Ping",
+    "Dashboard.LimitExhausted.Title": "Limită epuizată",
+    "Dashboard.LimitExhausted.Description": "Ați consumat traficul gratuit. Se reînnoiește la următoarea resetare sau treceți la Premium, fără limită de trafic.",
+    "Dashboard.LimitExhausted.Button.Title": "Treceți la Premium",
+    "ClientVersion.alert.title": "Versiunea aplicației este învechită.\nVă rugăm să o actualizați.",
+    "Menu.exit": "Ieșire",
+    "SignIn.Welcome": "Bine ați revenit",
+    "SignIn.Welcome.Subtitle": "Conectați-vă la Duality VPN",
+    "SignIn.NoAccount.Prompt": "Nu aveți cont?",
+    "SignIn.NoAccount.SignUp": "Înregistrare",
+    "SignIn.ForgotPassword": "Ați uitat parola?",
+    "SignIn.TitleButton": "Autentificare",
+    "SigIn.Or": "Sau",
+    "SigIn.Continue": "Continuați cu",
+    "SignUp.Welcome": "Bun venit",
+    "SignUp.Subtitle": "Creați un cont pentru a folosi Duality VPN.",
+    "SignUp.Registration.Welcome": "Înregistrare",
+    "SignUp.Account.Prompt": "Aveți deja cont?",
+    "SignUp.Account.SignIn": "Autentificare",
+    "SignUp.Registration.ToC": {
+      "value": "Accept %1$@ și mă angajez să respect legile țării în care folosesc serviciul și să plătesc pentru el.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.PrivacyPolicy": "Politica de confidențialitate",
+    "SignUp.Registration.Privacy": {
+      "value": "Accept %1$@.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.BandwidthPolicy": "Politica de colectare a datelor despre lățimea de bandă",
+    "SignUp.Registration.Bandwidth": {
+      "value": "Accept %1$@: aceste date sunt colectate pentru îmbunătățirea serviciului și a rețelei.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.TitleButton": "Înregistrare",
+    "PolicyAcceptance.Button.accept": "Acceptați",
+    "PolicyAcceptance.Success.title": "Toate politicile au fost acceptate",
+    "PolicyAcceptance.Success.subtitle": "Vă mulțumim că ați acceptat politicile noastre. Acum puteți continua să utilizați serviciul.",
+    "PolicyAcceptance.Error.title": "Politicile nu au fost acceptate",
+    "PolicyAcceptance.Error.description": "Trebuie să acceptați toate politicile pentru a continua să utilizați serviciul.",
+    "RecoverAccount.Welcome": "Resetare parolă",
+    "RecoverAccount.Prompt": "Introduceți adresa de e-mail și vă vom trimite un link pentru resetarea parolei",
+    "RecoverAccount.TitleButton": "Resetare parolă",
+    "RecoverAccount.Success.Title": "Vă vom trimite un link unde vă puteți schimba parola.",
+    "Fields.Email.Title": "E-mailul dvs.",
+    "Fields.Password.Title": "Parola dvs.",
+    "Fields.Password_Confirm.Title": "Repetați parola",
+    "FieldsErrors.Email.IsEmpty": "Introduceți adresa de e-mail",
+    "FieldsErrors.Email.RegexFailed": "Vă rugăm introduceți o adresă de e-mail validă",
+    "FieldsErrors.Password.IsEmpty": "Introduceți parola",
+    "FieldsErrors.Password.TooLowPrivacy": "Parola trebuie să aibă cel puțin 8 caractere",
+    "FieldsErrors.Password.PasswordsDontMatch": "Parolele nu coincid",
+    "FieldsErrors.Password.TooLong": "Parola este prea lungă",
+    "Settings.Title": "Setări",
+    "Settings.Profile_Section": "Setări profil",
+    "Settings.Notifications": "Notificări",
+    "Settings.SelectServer": "Selectați un server",
+    "Settings.Subscriptions": "Abonamente",
+    "Settings.About_Section": "Despre",
+    "Settings.PrivacyPolicy": "Politica de confidențialitate",
+    "Settings.TermsOfService": "Termenii și condițiile",
+    "Settings.RateUs": "Evaluați-ne",
+    "Settings.New": "Nou",
+    "Settings.KillSwitch.Title": "Kill switch",
+    "Settings.KillSwitch.Description": "Blochează tot traficul din afara VPN-ului cât timp VPN-ul este pornit, inclusiv când conexiunea se întrerupe. Dispozitivele din rețeaua locală rămân accesibile.",
+    "Settings.KillSwitch.SystemDescription": "Android blochează traficul din afara VPN-ului doar dacă activezi „VPN activat permanent” și „Blochează conexiunile fără VPN” pentru Duality VPN în setările VPN ale sistemului.",
+    "ChangeEmail.Title": "Schimbare e-mail",
+    "ChangeEmail.Alert.EmailHadChanged.title": "Adresa de e-mail a fost schimbată cu succes",
+    "ChangePassword.Title": "Schimbare parolă",
+    "ChangePassword.NewPassword": "Parolă nouă",
+    "ChangePassword.RepeatPassword": "Repetați parola nouă",
+    "ChangePassword.Alert.PasswordHadChanged.title": "Parola dvs. a fost schimbată cu succes",
+    "Account.Title": "Contul meu",
+    "Account.Change_Password": "Schimbare parolă",
+    "Account.Delete_Account": "Ștergere cont",
+    "Account.Restore_Purchases": "Restaurare achiziții",
+    "Account.Your_New_Email": "Noul dvs. e-mail",
+    "Account.Your_Current_Password": "Parola curentă",
+    "Account.LogoutAlert.Title": "Ieșiți din cont?",
+    "Account.LogoutAlert.Buttons.logout": "Ieșire din cont",
+    "Account.DeleteAlert.Title": "Ștergere cont",
+    "Account.DeleteAlert.Description": "Doriți cu adevărat să vă ștergeți contul?",
+    "Account.RestoreAlert.Title": "Achizițiile au fost restaurate cu succes",
+    "Account.Subscription.SubscriptionType.Free": "Gratuit",
+    "Account.Subscription.SubscriptionType.Basic": "De bază",
+    "Account.Subscription.Description.SubscriptionPlan": "Plan de abonament",
+    "Account.Subscription.Description.Package": "Pachet",
+    "Account.Subscription.Description.NextReset": "Următoarea resetare",
+    "Account.Subscription.Description.Remaining": "Rămas",
+    "Account.Subscription.Description.RenewalDate": "Data reînnoirii",
+    "Account.Subscription.Button.Premium": "Încercați Premium",
+    "ChangeLanguage.Title": "Limbă",
+    "ChangeLanguage.English": "Engleză",
+    "ChangeLanguage.Spanish": "Spaniolă",
+    "ChangeLanguage.French": "Franceză",
+    "ChangeLanguage.German": "Germană",
+    "ChangeLanguage.Japanese": "Japoneză",
+    "ChangeLanguage.Russian": "Rusă",
+    "ChangeLanguage.RestartRequired.Title": "Repornire necesară",
+    "ChangeLanguage.RestartRequired.Message": "Pentru a aplica limba %@, aplicația trebuie repornită. Doriți să reporniți acum?",
+    "ChangeLanguage.RestartRequired.RestartNow": "Reporniți acum",
+    "Network.title": "Rețea",
+    "Network.Routing.Title": "Excluderea din VPN a traficului din țara actuală",
+    "Network.Routing.Description": "Când opțiunea este activată, traficul către site-urile și serviciile din țara în care vă aflați nu trece prin VPN. Serviciile locale se deschid mai repede, iar traficul către alte țări trece în continuare prin VPN.",
+    "Network.CustomRouting.Title": "Rutare personalizată",
+    "Network.CustomRouting.Description": "Alegeți ce trafic trece prin VPN",
+    "CustomRouting.name.title": "Nume",
+    "CustomRouting.mainServer.title": "Server principal",
+    "CustomRouting.mainServer.description": "Selectați serverul gateway implicit",
+    "CustomRouting.mainServer.toast.description": "Alegerea serverului implicit determină conexiunea principală pentru transferurile de date.",
+    "CustomRouting.mainServer.excludeAll.title": "Excludeți tot",
+    "CustomRouting.title": "Creare regulă",
+    "CustomRouting.FirstStep.Title": "Pas cu pas",
+    "CustomRouting.FirstStep.Description": "Vă recomandăm să completați câmpurile pas cu pas atunci când creați o regulă — începeți cu numele și serverul principal, apoi continuați în ordine",
+    "CustomRouting.settings.Button": "Setări",
+    "CustomRouting.bypass.title": "Ocolire",
+    "CustomRouting.bypass.description": "Selectați țările care nu trebuie rutate prin VPN",
+    "CustomRouting.exclusion.toast.description": "Cu funcția „Ocolire”, puteți selecta țările al căror trafic va ocoli VPN-ul și va merge direct",
+    "CustomRouting.direction.title": "Direcție",
+    "CustomRouting.direction.description": "Cu funcția „Direcție”, puteți alege prin ce servere este rutat traficul anumitor țări",
+    "CustomRouting.direction.toast.description": "Creați propriile reguli geografice selectând țara țintă și gateway-ul desemnat",
+    "CustomRouting.addAnotherButton.title": "Adăugați încă unul",
+    "CustomRouting.saveButton.title": "Salvați modificările",
+    "CustomRouting.createButton.title": "Creați",
+    "CustomRouting.selectedCountry": "Selectați țara",
+    "CustomRouting.selectedServer": "Selectați serverul",
+    "CustomRouting.allcountry": "Toate țările",
+    "CustomRouting.rule": "Regulă",
+    "Subscriptions.title": "Planuri",
+    "Subscriptions.Free.RenewalDate": "Data reînnoirii:",
+    "Subscriptions.Free.ActiveUntil": "Activ până la:",
+    "Subscriptions.Free.LifetimeSubscription": "Abonament pe viață:",
+    "Subscriptions.button.title": "Cumpărați",
+    "Subscriptions.Subscriptions.title": "Abonament",
+    "Subscriptions.Basic.description": "Acces la servere din întreaga lume",
+    "Subscriptions.Basic.description2": "Viteză nelimitată",
+    "Subscriptions.Basic.description3": "Număr limitat de utilizatori pe 1 server",
+    "Subscriptions.Premium.description": "Toate funcțiile planului De bază",
+    "Subscriptions.Premium.description3": "Rutare GeoIP",
+    "Subscriptions.Monthly.label": "pe lună",
+    "Subscriptions.Yearly.label": "pe an",
+    "Subscriptions.Segment.monthly": "Lunar",
+    "Subscriptions.Segment.yearly": "Anual",
+    "Subscriptions.Package.Unlimited": {
+      "value": "Nelimitat",
+      "comment": "Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited)."
+    },
+    "Subscriptions.Feature.UpTo": {
+      "value": "Până la %1$@ dispozitive",
+      "comment": "%1$@ = maxDevices from plans (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "count",
+          "type": "int"
+        }
+      ]
+    },
+    "Subscriptions.RenewalTerms": {
+      "value": "%1$@ %2$@, se reînnoiește automat. Anulați oricând din Setări.",
+      "comment": "%1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label.",
+      "parameters": [
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Debug.appVersion": "Versiunea aplicației",
+    "Debug.buildNumber": "Număr build",
+    "Biometric.buttonTitle.logout": "Ieșire completă din cont",
+    "subscription.error_network": {
+      "value": "A apărut o eroare de rețea. Verificați conexiunea.",
+      "comment": "Subscription error messages"
+    },
+    "subscription.error_server": "A apărut o eroare de server. Încercați din nou mai târziu.",
+    "subscription.error_invalid_product": "Informațiile despre produs nu sunt valide.",
+    "subscription.error_payment_failed": "Plata a eșuat. Încercați din nou.",
+    "subscription.error_validation_failed": "Validarea a eșuat. Verificați informațiile.",
+    "subscription.error_product_fetch_failed": "Nu se pot prelua informațiile despre produs.",
+    "subscription.error_restore_purchases_failed": "Restaurarea achizițiilor anterioare a eșuat.",
+    "Notification.Title": "Duality VPN",
+    "Notification.Message.Server_no_selected": "Selectați un server",
+    "Notification.Switch.Description": "Primiți la timp informații despre consumul de trafic, starea conexiunii și alerte importante de securitate.",
+    "VPNError.file_writing_denied": "Permisiunea de scriere în fișier a fost refuzată.",
+    "VPNError.explicitly_cancelled": "Operațiunea a fost anulată în mod explicit.",
+    "VPNError.configurationVerificationFailed": "Nu putem furniza serviciile noastre acum din cauza unei erori interne.",
+    "Routing.Custom_Routing.create_new_rule": "Creați una nouă",
+    "Routing.EmptyState.Feature1.title": "Excludeți țări",
+    "Routing.EmptyState.Feature1.description": "Ocoliți VPN-ul pentru anumite țări pentru a accesa direct conținutul local",
+    "Routing.EmptyState.Feature2.title": "Trafic direcționat",
+    "Routing.EmptyState.Feature2.description": "Rutați anumite țări prin servere alese pentru acces optimizat",
+    "Routing.EmptyState.Feature3.title": "Mai multe reguli",
+    "Routing.EmptyState.Feature3.description": "Creați configurații nelimitate de rutare personalizată pentru nevoi diferite",
+    "Routing.EmptyState.Feature4.title": "Control complet",
+    "Routing.EmptyState.Feature4.description": "Gestionați modul în care traficul VPN este rutat pentru fiecare destinație",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title": "Monitorizare trafic",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description": "Veți ști întotdeauna cât trafic a rămas",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.title": "Aflați instant despre defecțiuni",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.description": "Dacă VPN-ul se deconectează brusc, veți primi o notificare imediată",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.title": "Primiți actualizări critice",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.description": "Nu ratați nicio actualizare de securitate sau funcție nouă",
+    "Routing.Custom_Routing.Tailor_VPN.Gift.title": {
+      "value": "%1$@GB cadou",
+      "comment": "%1$@ = free welcome gift GB from plans.free.welcomeGb (1).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Routing.Custom_Routing.Tailor_VPN.Gift.description": "Dacă activați notificările acum",
+    "Routing.Custom_Routing.your_rules.main_server": "Server principal:",
+    "Routing.Custom_Routing.your_rules.bypass": "Ocolire:",
+    "Routing.Custom_Routing.your_rules.direction": "Direcție:",
+    "Routing.routing.title": "Rutare",
+    "RoutingOnboarding.ExcludeCountries.Description": "Traficul local din țările selectate va ieși în afara tunelului VPN",
+    "RoutingOnboarding.DirectTraffic.Description": "Apropiați-vă resursele online preferate rutându-le prin propria țară",
+    "RoutingOnboarding.ExcludeEverything.Title": "Excludeți tot",
+    "RoutingOnboarding.ExcludeEverything.Description": "Alegeți ce direcții folosesc VPN-ul",
+    "RoutingOnboarding.Button.Title": "Creați o regulă nouă",
+    "SelectedServer.upgradeButton.title": "Treceți la Premium",
+    "NetworkError.noInternet": "Nu există conexiune la internet.",
+    "NetworkError.sslError": "Eroare de conexiune la server, deconectați VPN-ul",
+    "NetworkError.timeout": "Cererea a durat prea mult. Verificați conexiunea la internet și încercați din nou",
+    "NetworkError.unknown": "A apărut o eroare",
+    "WindowAction.close.title": "Sigur doriți să ieșiți din Duality VPN? Conexiunea VPN va fi întreruptă.",
+    "WindowAction.close.yesButton.title": "Da",
+    "WindowAction.close.noButton.title": "Nu",
+    "Referral.Title": "Recomandați unui prieten",
+    "Referral.Subtitle": "Partajați Duality VPN cu prietenii dvs. și amândoi veți primi trafic gratuit când se înregistrează.",
+    "Referral.Free.Title": "Recomandați aplicația și primiți",
+    "Referral.Free.GB": {
+      "value": "%1$@ GB gratuit",
+      "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Referral.Share.Title": "Linkuri pentru partajare",
+    "Referral.Share.ShareLink": "Partajați linkul",
+    "Referral.Share.ShareQR": "Partajați codul QR",
+    "Referral.Invited.Title": "Ați invitat",
+    "Referral.QR.Title": "Partajați codul QR",
+    "Referral.QR.Description": "Scanați pentru a recomanda unui prieten",
+    "Referral.QR.ReferralLink": "Linkul dvs. de recomandare",
+    "Referral.QR.LinkCopied": "Link copiat",
+    "Referral.QR.Share": "Partajați",
+    "Referral.QR.Unavailable": "Codul QR nu este disponibil",
+    "Referral.QR.GenerationFailed": "Generarea codului QR a eșuat",
+    "Notification.Switch.Title": "Rămâneți informat despre\nstarea traficului dvs.",
+    "ChangeLanguage.Arabic": "Arabă",
+    "ChangeLanguage.Armenian": "Armeană",
+    "ChangeLanguage.Greek": "Greacă",
+    "ChangeLanguage.Hindi": "Hindi",
+    "ChangeLanguage.Indonesian": "Indoneziană",
+    "ChangeLanguage.Italian": "Italiană",
+    "ChangeLanguage.Kazakh": "Kazahă",
+    "ChangeLanguage.Kyrgyz": "Kârgâză",
+    "ChangeLanguage.Polish": "Poloneză",
+    "ChangeLanguage.Portuguese": "Portugheză",
+    "ChangeLanguage.Romanian": "Română",
+    "ChangeLanguage.Turkish": "Turcă",
+    "ChangeLanguage.Ukrainian": "Ucraineană",
+    "ChangeLanguage.Uzbek": "Uzbecă",
+    "ChangeLanguage.Vietnamese": "Vietnameză",
+    "Paywall.Onboarding.Title": "Treceți la Duality Premium",
+    "Paywall.TrafficOut.Title": "Ați consumat traficul gratuit",
+    "Paywall.Subtitle": "Alegeți un plan. Anulați oricând.",
+    "Paywall.Feature.1": "Servere în toată lumea",
+    "Paywall.Feature.2": "Fără limită de trafic",
+    "Paywall.Feature.3": {
+      "value": "Până la %1$@ dispozitive",
+      "comment": "%1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "premiumDevices",
+          "type": "int"
+        }
+      ]
+    },
+    "Paywall.Feature.4": "Rutare inteligentă pe țări",
+    "Paywall.Plan.Yearly": "Anual",
+    "Paywall.Plan.Monthly": "Lunar",
+    "Paywall.Plan.PerYear": "pe an",
+    "Paywall.Plan.PerMonth": "pe lună",
+    "Paywall.Plan.Save": {
+      "value": "Economisiți %1$@",
+      "comment": "Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%).",
+      "parameters": [
+        {
+          "name": "percent",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.Trial.Line": {
+      "value": "%1$@ gratuit, apoi %2$@ %3$@",
+      "comment": "%1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store.",
+      "parameters": [
+        {
+          "name": "duration",
+          "type": "string"
+        },
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.CTA.Trial": "Încercați gratuit",
+    "Paywall.CTA.Subscribe": "Abonați-vă",
+    "Paywall.Renewal": "Se reînnoiește automat. Anulați oricând din Setări.",
+    "Paywall.Restore": "Restaurare achiziții",
+    "Paywall.Terms": "Termenii și condițiile",
+    "Paywall.Privacy": "Politica de confidențialitate",
+    "SignUp.WithEmail": "Înregistrare cu e-mail",
+    "SignUp.WithApple": "Înregistrare cu Apple",
+    "SignUp.WithGoogle": "Înregistrare cu Google",
+    "RecoverAccount.Resend.Prompt": "Nu ați primit e-mailul?",
+    "RecoverAccount.Resend.Button": "Retrimiteți e-mailul",
+    "Dashboard.Welcome.Title": "Bun venit la Duality VPN",
+    "Notification.Recommendation.Title": "Vă recomandăm insistent să activați notificările, deoarece:",
+    "Dashboard.Traffic.Available": "Disponibil",
+    "Dashboard.Traffic.NextResetInDays": {
+      "value": "Următoarea resetare în {count} {count, plural, one {zi} few {zile} other {de zile}}",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.Traffic.NextResetInHours": {
+      "value": "Următoarea resetare în {count} {count, plural, one {oră} few {ore} other {de ore}}",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.ButtonTitle.Disconnecting": "Se deconectează",
+    "Account.Subscription.Description.Status": "Stare",
+    "Account.NotVerified": "Contul nu a fost verificat",
+    "CustomRouting.name.placeholder": "Introduceți numele regulii",
+    "Routing.UnnamedRule": "Regulă fără nume",
+    "Routing.EmptyList": "Lista este goală",
+    "Dashboard.ConnectedInformation.SpeedKbps": {
+      "value": "{speed} Kb/s",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "speed",
+          "type": "String"
+        }
+      ]
+    },
+    "Dashboard.ConnectedInformation.PingMs": {
+      "value": "{ping} ms",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "ping",
+          "type": "String"
+        }
+      ]
+    },
+    "NetworkError.Title": "Eroare de conexiune",
+    "NetworkError.invalidResponse": "Răspuns incorect de la server",
+    "NetworkError.unauthorized": "Metoda este disponibilă doar utilizatorilor autentificați",
+    "Errors.EmptySecureStorage": "Obiectul nu a fost găsit în spațiul de stocare securizat",
+    "Errors.EmptyServerList": "Nu au fost găsite servere disponibile",
+    "Errors.TrafficNotAvailable": "Traficul VPN nu este disponibil",
+    "Errors.NoVpnPrivacyPolicy": "Nu există politică de confidențialitate VPN",
+    "PolicyAcceptance.Vpn.Title": "Acceptați politica de confidențialitate VPN",
+    "Common.Decline": "Refuzați",
+    "Common.Retry": "Reîncercați",
+    "Subscriptions.PurchasePending": "Achiziția dvs. este în curs de procesare. Va fi activată imediat ce plata este confirmată.",
+    "Referral.Share.InvitationTitle": "Invitație la Duality VPN",
+    "Referral.Share.Subject": "Încercați Duality VPN",
+    "Subscriptions.Feature.NoLogs": "Fără jurnale",
+    "PaywallBuilder.CTA.Trial": {
+      "value": "Începeți perioada gratuită (%1$@ zile)",
+      "comment": "Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale.",
+      "parameters": [
+        {
+          "name": "days",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Title": "Introduceți un cod",
+    "Code.Description": "O cheie de voucher, codul de recomandare al unui prieten sau un cod promoțional: introduceți-l așa cum l-ați primit.",
+    "Code.Placeholder": "Codul dvs.",
+    "Code.Redeem": "Activați",
+    "Code.Voucher.Redeemed": {
+      "value": "Cod activat: %1$@ până la %2$@.",
+      "comment": "Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app.",
+      "parameters": [
+        {
+          "name": "plan",
+          "type": "string"
+        },
+        {
+          "name": "date",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Referral.Applied": "Cod aplicat. Traficul bonus a fost adăugat în contul dvs.",
+    "Code.Error.NotFound": "Nu am găsit acest cod. Verificați-l și încercați din nou.",
+    "Code.Error.AlreadyRedeemed": "Acest cod a fost deja activat.",
+    "Code.Error.Unavailable": "Acest cod nu poate fi activat acum. Rămâne valabil: contactați asistența și vă ajutăm.",
+    "Code.Error.ActiveSubscription": "Aveți deja un abonament activ. Păstrați codul: îl puteți activa după ce se încheie abonamentul actual.",
+    "Code.Error.TooManyAttempts": "Prea multe încercări. Încercați din nou mai târziu.",
+    "Code.Error.OwnCode": "Acesta este propriul dvs. cod de recomandare. Partajați-l cu prietenii.",
+    "Code.Error.Expired": "Acest cod a expirat sau nu mai poate fi folosit.",
+    "Code.Error.AlreadyUsed": "Contul dvs. a primit deja acest bonus.",
+    "Code.Error.UnlimitedTraffic": "Planul dvs. are deja trafic nelimitat, așa că acest cod nu adaugă nimic.",
+    "Router.Title": "Configurați un router",
+    "Router.Description": "Configurați VPN-ul o singură dată pe router și toate dispozitivele din casă îl vor folosi, inclusiv televizoarele și consolele de jocuri.",
+    "Router.Supported": "Deocamdată funcționează cu routerele care rulează OpenWrt.",
+    "Router.Computer": "Routerul se configurează de pe un computer. Trimiteți-vă linkul și deschideți-l acolo.",
+    "Router.OpenGuide": "Deschideți ghidul",
+    "Router.SendLink": "Trimiteți-mi linkul"
+  }
+}

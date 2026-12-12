@@ -1,0 +1,12 @@
+{
+  "description": "Promotional text pushed with iOS 1.0.6",
+  "texts": {
+    "en-GB": "VPN with split tunneling and no browsing logs. Browse privately. Protect {premiumDevices} devices — try Premium free for 7 days.",
+    "en-US": "VPN with split tunneling and no browsing logs. Browse privately. Protect {premiumDevices} devices — try Premium free for 7 days.",
+    "es-ES": "VPN con túnel dividido y sin registros de navegación. Navega en privado. Protege {premiumDevices} dispositivos — prueba Premium gratis 7 días.",
+    "fr-FR": "VPN avec tunneling fractionné, sans journal de navigation. Naviguez en privé. Protégez {premiumDevices} appareils — essai Premium gratuit 7 jours.",
+    "de-DE": "VPN mit Split-Tunneling und ohne Browsing-Protokolle. Privat surfen. {premiumDevices} Geräte schützen — Premium 7 Tage gratis testen.",
+    "ru": "VPN с раздельным туннелем, без логов посещений. Приватный сёрфинг. {premiumDevices} устройств — Premium 7 дней бесплатно.",
+    "ja": "スプリットトンネリング対応、閲覧ログを残さないVPN。プライベートに閲覧。{premiumDevices}台保護 — Premium7日間無料お試し。"
+  }
+}

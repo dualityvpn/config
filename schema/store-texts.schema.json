@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Store texts of one release",
+  "description": "localizations/store/whats_new/<app>-<version>.json and localizations/store/promotional_text/<key>.json: `texts` by App Store locale code, or `same_as` naming another file of the same directory whose texts this release reuses.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["description"],
+  "properties": {
+    "description": { "type": "string", "description": "What the release is, for whoever edits the file" },
+    "texts": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    },
+    "same_as": { "type": "string", "minLength": 1 }
+  },
+  "oneOf": [
+    { "required": ["texts"], "not": { "required": ["same_as"] } },
+    { "required": ["same_as"], "not": { "required": ["texts"] } }
+  ]
+}

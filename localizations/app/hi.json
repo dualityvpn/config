@@ -1,0 +1,488 @@
+{
+  "metadata": {
+    "language": "hi",
+    "source": "iOS Localizable.strings"
+  },
+  "strings": {
+    "Navigation.Back": "वापस",
+    "Common.Premium": "Premium",
+    "Common.Disconnected": "डिस्कनेक्ट हो गया",
+    "Common.Connected": "कनेक्ट हो गया",
+    "Common.Cancel": "रद्द करें",
+    "Common.Done": "हो गया",
+    "Common.Update": "अपडेट",
+    "Common.Delete": "हटाएँ",
+    "Common.MB": "MB",
+    "Common.GB": "GB",
+    "Common.Email": "ई-मेल",
+    "Common.Apple": "Apple",
+    "Common.Google": "Google",
+    "Common.Continue": "जारी रखें",
+    "Dashboard.ButtonTitle.Disconnect": "डिस्कनेक्ट",
+    "Dashboard.ButtonTitle.Connecting": "कनेक्ट हो रहा है",
+    "Dashboard.ButtonTitle.Connect": "कनेक्ट करें",
+    "Dashboard.ButtonTitle.Change": "बदलें",
+    "Dashboard.ButtonTitle.TryItNow": "अभी आज़माएँ",
+    "Dashboard.ButtonTitle.Settings": "वर्तमान नियम की सेटिंग्स",
+    "Dashboard.Traffic.Used": "उपयोग किया गया",
+    "Dashboard.Traffic.NextReset": "अगला रीसेट",
+    "Dashboard.Traffic.NextReset.Days": "दिन",
+    "Dashboard.Traffic.NextReset.Today": "अगला रीसेट आज",
+    "Dashboard.ConnectedInformation.MBS": "Mb/s",
+    "Dashboard.ConnectedInformation.Speed": "गति",
+    "Dashboard.ConnectedInformation.Ms": "Ms",
+    "Dashboard.ConnectedInformation.Ping": "पिंग",
+    "Dashboard.LimitExhausted.Title": "सीमा समाप्त",
+    "Dashboard.LimitExhausted.Description": "आपका मुफ़्त ट्रैफ़िक ख़त्म हो गया। यह अगले रीसेट पर फिर मिलेगा, या Premium लें, जिसमें ट्रैफ़िक की कोई सीमा नहीं है।",
+    "Dashboard.LimitExhausted.Button.Title": "अभी अपग्रेड करें",
+    "ClientVersion.alert.title": "आपका ऐप संस्करण पुराना है।\nकृपया अपडेट करें।",
+    "Menu.exit": "बाहर निकलें",
+    "SignIn.Welcome": "वापसी पर स्वागत है",
+    "SignIn.Welcome.Subtitle": "Duality VPN में लॉग इन करें",
+    "SignIn.NoAccount.Prompt": "खाता नहीं है?",
+    "SignIn.NoAccount.SignUp": "साइन अप करें",
+    "SignIn.ForgotPassword": "पासवर्ड भूल गए?",
+    "SignIn.TitleButton": "लॉग इन",
+    "SigIn.Or": "या",
+    "SigIn.Continue": "इसके साथ जारी रखें",
+    "SignUp.Welcome": "स्वागत है",
+    "SignUp.Subtitle": "Duality VPN का उपयोग करने के लिए खाता बनाएँ।",
+    "SignUp.Registration.Welcome": "पंजीकरण",
+    "SignUp.Account.Prompt": "पहले से खाता है?",
+    "SignUp.Account.SignIn": "लॉग इन",
+    "SignUp.Registration.ToC": {
+      "value": "मैं %1$@ स्वीकार करता हूँ: जिस देश में मैं सेवा का उपयोग करता हूँ, वहाँ के क़ानूनों का उल्लंघन नहीं करूँगा और सेवा के लिए भुगतान करूँगा।",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.PrivacyPolicy": "गोपनीयता नीति",
+    "SignUp.Registration.Privacy": {
+      "value": "मैं %1$@ से सहमत हूँ।",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.BandwidthPolicy": "बैंडविड्थ संग्रह नीति",
+    "SignUp.Registration.Bandwidth": {
+      "value": "मैं %1$@ से सहमत हूँ: सेवा और नेटवर्क को बेहतर बनाने के लिए बैंडविड्थ डेटा एकत्र किया जाता है।",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.TitleButton": "साइन अप करें",
+    "PolicyAcceptance.Button.accept": "स्वीकार करें",
+    "PolicyAcceptance.Success.title": "सभी नीतियाँ स्वीकार की गईं",
+    "PolicyAcceptance.Success.subtitle": "हमारी नीतियों को स्वीकार करने के लिए धन्यवाद। आप सेवा का उपयोग जारी रख सकते हैं।",
+    "PolicyAcceptance.Error.title": "नीतियाँ स्वीकार नहीं की गईं",
+    "PolicyAcceptance.Error.description": "सेवा का उपयोग जारी रखने के लिए आपको सभी नीतियाँ स्वीकार करनी होंगी।",
+    "RecoverAccount.Welcome": "पासवर्ड रीसेट करें",
+    "RecoverAccount.Prompt": "अपना ई-मेल पता दर्ज करें और हम आपको पासवर्ड रीसेट करने का लिंक भेजेंगे",
+    "RecoverAccount.TitleButton": "पासवर्ड रीसेट करें",
+    "RecoverAccount.Success.Title": "हम आपको एक लिंक भेजेंगे जिसके ज़रिए आप अपना पासवर्ड बदल सकते हैं।",
+    "Fields.Email.Title": "आपका ई-मेल",
+    "Fields.Password.Title": "आपका पासवर्ड",
+    "Fields.Password_Confirm.Title": "पासवर्ड दोबारा दर्ज करें",
+    "FieldsErrors.Email.IsEmpty": "कृपया अपना ई-मेल पता दर्ज करें",
+    "FieldsErrors.Email.RegexFailed": "कृपया मान्य ई-मेल पता दर्ज करें",
+    "FieldsErrors.Password.IsEmpty": "कृपया अपना पासवर्ड दर्ज करें",
+    "FieldsErrors.Password.TooLowPrivacy": "पासवर्ड में कम से कम 8 अक्षर होने चाहिए",
+    "FieldsErrors.Password.PasswordsDontMatch": "पासवर्ड मेल नहीं खाते",
+    "FieldsErrors.Password.TooLong": "पासवर्ड बहुत लंबा है",
+    "Settings.Title": "सेटिंग्स",
+    "Settings.Profile_Section": "प्रोफ़ाइल सेटिंग्स",
+    "Settings.Notifications": "सूचनाएँ",
+    "Settings.SelectServer": "सर्वर चुनें",
+    "Settings.Subscriptions": "सदस्यताएँ",
+    "Settings.About_Section": "ऐप के बारे में",
+    "Settings.PrivacyPolicy": "गोपनीयता नीति",
+    "Settings.TermsOfService": "सेवा की शर्तें",
+    "Settings.RateUs": "हमें रेट करें",
+    "Settings.New": "नया",
+    "Settings.KillSwitch.Title": "किल स्विच",
+    "Settings.KillSwitch.Description": "VPN चालू रहने तक VPN के बाहर का सारा ट्रैफ़िक ब्लॉक करता है, कनेक्शन टूटने पर भी। लोकल नेटवर्क के डिवाइस उपलब्ध रहते हैं।",
+    "Settings.KillSwitch.SystemDescription": "Android, VPN के बाहर का ट्रैफ़िक तभी ब्लॉक करता है जब सिस्टम की VPN सेटिंग में Duality VPN के लिए \"हमेशा चालू VPN\" और \"बिना VPN वाले कनेक्शन ब्लॉक करें\" चालू हों।",
+    "ChangeEmail.Title": "ई-मेल बदलें",
+    "ChangeEmail.Alert.EmailHadChanged.title": "आपका ई-मेल पता सफलतापूर्वक बदला गया",
+    "ChangePassword.Title": "पासवर्ड बदलें",
+    "ChangePassword.NewPassword": "नया पासवर्ड",
+    "ChangePassword.RepeatPassword": "नया पासवर्ड दोहराएँ",
+    "ChangePassword.Alert.PasswordHadChanged.title": "आपका पासवर्ड सफलतापूर्वक बदला गया",
+    "Account.Title": "मेरा खाता",
+    "Account.Change_Password": "पासवर्ड बदलें",
+    "Account.Delete_Account": "खाता हटाएँ",
+    "Account.Restore_Purchases": "ख़रीदारियाँ पुनर्स्थापित करें",
+    "Account.Your_New_Email": "आपका नया ई-मेल",
+    "Account.Your_Current_Password": "आपका वर्तमान पासवर्ड",
+    "Account.LogoutAlert.Title": "क्या आप लॉग आउट करना चाहते हैं?",
+    "Account.LogoutAlert.Buttons.logout": "लॉग आउट",
+    "Account.DeleteAlert.Title": "खाता हटाएँ",
+    "Account.DeleteAlert.Description": "क्या आप वाकई अपना खाता हटाना चाहते हैं?",
+    "Account.RestoreAlert.Title": "ख़रीदारियाँ पुनर्स्थापित हो गईं",
+    "Account.Subscription.SubscriptionType.Free": "मुफ़्त",
+    "Account.Subscription.SubscriptionType.Basic": "बेसिक",
+    "Account.Subscription.Description.SubscriptionPlan": "सदस्यता योजना",
+    "Account.Subscription.Description.Package": "पैकेज",
+    "Account.Subscription.Description.NextReset": "अगला रीसेट",
+    "Account.Subscription.Description.Remaining": "शेष",
+    "Account.Subscription.Description.RenewalDate": "नवीनीकरण की तिथि",
+    "Account.Subscription.Button.Premium": "Premium आज़माएँ",
+    "ChangeLanguage.Title": "भाषा",
+    "ChangeLanguage.English": "अंग्रेज़ी",
+    "ChangeLanguage.Spanish": "स्पेनिश",
+    "ChangeLanguage.French": "फ़्रेंच",
+    "ChangeLanguage.German": "जर्मन",
+    "ChangeLanguage.Japanese": "जापानी",
+    "ChangeLanguage.Russian": "रूसी",
+    "ChangeLanguage.RestartRequired.Title": "पुनः आरंभ आवश्यक",
+    "ChangeLanguage.RestartRequired.Message": "%@ भाषा लागू करने के लिए ऐप को पुनः आरंभ करना होगा। क्या अभी पुनः आरंभ करें?",
+    "ChangeLanguage.RestartRequired.RestartNow": "अभी पुनः आरंभ करें",
+    "Network.title": "नेटवर्क",
+    "Network.Routing.Title": "मेरे वर्तमान देश का ट्रैफ़िक VPN से बाहर रखें",
+    "Network.Routing.Description": "चालू होने पर, आपके मौजूदा देश की साइटों और सेवाओं का ट्रैफ़िक VPN से होकर नहीं जाता। स्थानीय सेवाएँ तेज़ी से खुलती हैं, और दूसरे देशों का ट्रैफ़िक पहले की तरह VPN से होकर जाता है।",
+    "Network.CustomRouting.Title": "कस्टम रूटिंग",
+    "Network.CustomRouting.Description": "चुनें कि कौन-सा ट्रैफ़िक VPN से होकर जाए",
+    "CustomRouting.name.title": "नाम",
+    "CustomRouting.mainServer.title": "मुख्य सर्वर",
+    "CustomRouting.mainServer.description": "डिफ़ॉल्ट गेटवे सर्वर चुनें",
+    "CustomRouting.mainServer.toast.description": "आपका डिफ़ॉल्ट सर्वर चुनाव डेटा स्थानांतरण के लिए मुख्य कनेक्शन निर्धारित करता है।",
+    "CustomRouting.mainServer.excludeAll.title": "सभी को बाहर रखें",
+    "CustomRouting.title": "नियम बनाना",
+    "CustomRouting.FirstStep.Title": "चरण-दर-चरण",
+    "CustomRouting.FirstStep.Description": "नियम बनाते समय हम चरण-दर-चरण फ़ील्ड भरने की सलाह देते हैं — नाम और मुख्य सर्वर से शुरू करें, फिर क्रम से जारी रखें",
+    "CustomRouting.settings.Button": "सेटिंग्स",
+    "CustomRouting.bypass.title": "बायपास",
+    "CustomRouting.bypass.description": "उन देशों को चुनें जिनका ट्रैफ़िक VPN से नहीं गुज़रना चाहिए",
+    "CustomRouting.exclusion.toast.description": "«बायपास» सुविधा से, आप उन देशों को चुन सकते हैं जिनका ट्रैफ़िक VPN को बायपास करके सीधे जाएगा",
+    "CustomRouting.direction.title": "दिशा",
+    "CustomRouting.direction.description": "«दिशा» सुविधा से आप रूटिंग के लिए विशिष्ट देश और सर्वर चुन सकते हैं",
+    "CustomRouting.direction.toast.description": "लक्षित देश और उसका गेटवे चुनकर अपने जियो नियम बनाएँ",
+    "CustomRouting.addAnotherButton.title": "एक और जोड़ें",
+    "CustomRouting.saveButton.title": "बदलाव सहेजें",
+    "CustomRouting.createButton.title": "बनाएँ",
+    "CustomRouting.selectedCountry": "देश चुनें",
+    "CustomRouting.selectedServer": "सर्वर चुनें",
+    "CustomRouting.allcountry": "सभी देश",
+    "CustomRouting.rule": "नियम",
+    "Subscriptions.title": "योजनाएँ",
+    "Subscriptions.Free.RenewalDate": "नवीनीकरण की तिथि:",
+    "Subscriptions.Free.ActiveUntil": "इस तिथि तक सक्रिय:",
+    "Subscriptions.Free.LifetimeSubscription": "आजीवन सदस्यता:",
+    "Subscriptions.button.title": "ख़रीदें",
+    "Subscriptions.Subscriptions.title": "सदस्यता",
+    "Subscriptions.Basic.description": "दुनिया भर के सर्वरों तक पहुँच",
+    "Subscriptions.Basic.description2": "असीमित गति",
+    "Subscriptions.Basic.description3": "1 सर्वर पर सीमित संख्या में उपयोगकर्ता",
+    "Subscriptions.Premium.description": "सभी बेसिक सुविधाएँ",
+    "Subscriptions.Premium.description3": "GeoIP रूटिंग",
+    "Subscriptions.Monthly.label": "प्रति माह",
+    "Subscriptions.Yearly.label": "प्रति वर्ष",
+    "Subscriptions.Segment.monthly": "मासिक",
+    "Subscriptions.Segment.yearly": "वार्षिक",
+    "Subscriptions.Package.Unlimited": {
+      "value": "असीमित",
+      "comment": "Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited)."
+    },
+    "Subscriptions.Feature.UpTo": {
+      "value": "%1$@ डिवाइसों तक",
+      "comment": "%1$@ = maxDevices from plans (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "count",
+          "type": "int"
+        }
+      ]
+    },
+    "Subscriptions.RenewalTerms": {
+      "value": "%1$@ %2$@, अपने आप रिन्यू होता है। सेटिंग्स में कभी भी रद्द करें।",
+      "comment": "%1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label.",
+      "parameters": [
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Debug.appVersion": "ऐप संस्करण",
+    "Debug.buildNumber": "बिल्ड नंबर",
+    "Biometric.buttonTitle.logout": "पूरी तरह लॉग आउट करें",
+    "subscription.error_network": {
+      "value": "नेटवर्क त्रुटि हुई। कृपया अपना कनेक्शन जाँचें।",
+      "comment": "Subscription error messages"
+    },
+    "subscription.error_server": "सर्वर त्रुटि हुई। कृपया बाद में पुनः प्रयास करें।",
+    "subscription.error_invalid_product": "उत्पाद की जानकारी अमान्य है।",
+    "subscription.error_payment_failed": "भुगतान विफल। कृपया पुनः प्रयास करें।",
+    "subscription.error_validation_failed": "सत्यापन विफल। कृपया अपनी जानकारी सत्यापित करें।",
+    "subscription.error_product_fetch_failed": "उत्पाद की जानकारी प्राप्त नहीं की जा सकी।",
+    "subscription.error_restore_purchases_failed": "पिछली ख़रीदारियाँ पुनर्स्थापित करने में विफल।",
+    "Notification.Title": "Duality VPN",
+    "Notification.Message.Server_no_selected": "कृपया एक सर्वर चुनें",
+    "Notification.Switch.Description": "डेटा उपयोग, कनेक्शन स्थिति और महत्वपूर्ण सुरक्षा अलर्ट के बारे में समय पर अपडेट प्राप्त करें।",
+    "VPNError.file_writing_denied": "फ़ाइल लिखने की अनुमति अस्वीकृत है।",
+    "VPNError.explicitly_cancelled": "कार्रवाई रद्द कर दी गई।",
+    "VPNError.configurationVerificationFailed": "आंतरिक त्रुटि के कारण हम अभी अपनी सेवाएँ प्रदान नहीं कर सकते।",
+    "Routing.Custom_Routing.create_new_rule": "नया बनाएँ",
+    "Routing.EmptyState.Feature1.title": "देशों को बाहर रखें",
+    "Routing.EmptyState.Feature1.description": "विशिष्ट देशों के लिए VPN को बायपास करें ताकि स्थानीय सामग्री सीधे एक्सेस हो सके",
+    "Routing.EmptyState.Feature2.title": "सीधा ट्रैफ़िक",
+    "Routing.EmptyState.Feature2.description": "अनुकूलित एक्सेस के लिए विशिष्ट देशों को चुने गए सर्वरों के माध्यम से रूट करें",
+    "Routing.EmptyState.Feature3.title": "एकाधिक नियम",
+    "Routing.EmptyState.Feature3.description": "विभिन्न आवश्यकताओं के लिए असीमित कस्टम रूटिंग कॉन्फ़िगरेशन बनाएँ",
+    "Routing.EmptyState.Feature4.title": "पूर्ण नियंत्रण",
+    "Routing.EmptyState.Feature4.description": "हर गंतव्य के लिए अपने VPN ट्रैफ़िक को कैसे रूट किया जाता है, इसे प्रबंधित करें",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title": "ट्रैफ़िक की निगरानी",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description": "आप हमेशा जानेंगे कि कितना ट्रैफ़िक बचा है",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.title": "विफलताओं के बारे में तुरंत जानें",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.description": "अगर VPN अचानक डिस्कनेक्ट हो जाता है, तो आपको तुरंत सूचना मिलेगी",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.title": "महत्वपूर्ण अपडेट प्राप्त करें",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.description": "कोई सुरक्षा पैच या नई सुविधा नहीं छूटेगी",
+    "Routing.Custom_Routing.Tailor_VPN.Gift.title": {
+      "value": "%1$@ GB उपहार में",
+      "comment": "%1$@ = free welcome gift GB from plans.free.welcomeGb (1).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Routing.Custom_Routing.Tailor_VPN.Gift.description": "अगर आप अभी सूचनाएँ चालू करते हैं",
+    "Routing.Custom_Routing.your_rules.main_server": "मुख्य सर्वर:",
+    "Routing.Custom_Routing.your_rules.bypass": "बायपास:",
+    "Routing.Custom_Routing.your_rules.direction": "दिशा:",
+    "Routing.routing.title": "रूटिंग",
+    "RoutingOnboarding.ExcludeCountries.Description": "चुने गए देशों का स्थानीय ट्रैफ़िक VPN सुरंग के बाहर जाएगा",
+    "RoutingOnboarding.DirectTraffic.Description": "अपने पसंदीदा ऑनलाइन संसाधनों को अपने देश के माध्यम से रूट कर पास लाएँ",
+    "RoutingOnboarding.ExcludeEverything.Title": "सब कुछ बाहर रखें",
+    "RoutingOnboarding.ExcludeEverything.Description": "चुनें कि कौन-सी दिशाएँ VPN का उपयोग करें",
+    "RoutingOnboarding.Button.Title": "नया नियम बनाएँ",
+    "SelectedServer.upgradeButton.title": "Premium में अपग्रेड करें",
+    "NetworkError.noInternet": "कोई इंटरनेट कनेक्शन नहीं।",
+    "NetworkError.sslError": "सर्वर कनेक्शन त्रुटि, कृपया VPN डिस्कनेक्ट करें",
+    "NetworkError.timeout": "अनुरोध पूरा होने में बहुत समय लगा। कृपया अपना इंटरनेट कनेक्शन जाँचें और पुनः प्रयास करें",
+    "NetworkError.unknown": "कुछ ग़लत हो गया",
+    "WindowAction.close.title": "क्या आप वाकई Duality VPN से बाहर निकलना चाहते हैं? VPN कनेक्शन समाप्त हो जाएगा।",
+    "WindowAction.close.yesButton.title": "हाँ",
+    "WindowAction.close.noButton.title": "नहीं",
+    "Referral.Title": "मित्र को रेफ़र करें",
+    "Referral.Subtitle": "Duality VPN को मित्रों के साथ साझा करें और जब वे साइन अप करेंगे तो दोनों को मुफ़्त ट्रैफ़िक मिलेगा।",
+    "Referral.Free.Title": "ऐप की सिफ़ारिश करें और पाएँ",
+    "Referral.Free.GB": {
+      "value": "मुफ़्त %1$@ GB",
+      "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Referral.Share.Title": "साझा करने के लिए लिंक",
+    "Referral.Share.ShareLink": "लिंक साझा करें",
+    "Referral.Share.ShareQR": "QR साझा करें",
+    "Referral.Invited.Title": "आपने आमंत्रित किया",
+    "Referral.QR.Title": "QR कोड साझा करें",
+    "Referral.QR.Description": "मित्र को रेफ़र करने के लिए स्कैन करें",
+    "Referral.QR.ReferralLink": "आपका रेफ़रल लिंक",
+    "Referral.QR.LinkCopied": "लिंक कॉपी हो गया",
+    "Referral.QR.Share": "साझा करें",
+    "Referral.QR.Unavailable": "QR कोड उपलब्ध नहीं",
+    "Referral.QR.GenerationFailed": "QR कोड बनाने में विफल",
+    "Notification.Switch.Title": "अपनी ट्रैफ़िक स्थिति के बारे में\nसूचित रहें",
+    "ChangeLanguage.Arabic": "अरबी",
+    "ChangeLanguage.Armenian": "आर्मेनियाई",
+    "ChangeLanguage.Greek": "यूनानी",
+    "ChangeLanguage.Hindi": "हिन्दी",
+    "ChangeLanguage.Indonesian": "इंडोनेशियाई",
+    "ChangeLanguage.Italian": "इतालवी",
+    "ChangeLanguage.Kazakh": "कज़ाख़",
+    "ChangeLanguage.Kyrgyz": "किर्गिज़",
+    "ChangeLanguage.Polish": "पोलिश",
+    "ChangeLanguage.Portuguese": "पुर्तगाली",
+    "ChangeLanguage.Romanian": "रोमानियाई",
+    "ChangeLanguage.Turkish": "तुर्की",
+    "ChangeLanguage.Ukrainian": "यूक्रेनी",
+    "ChangeLanguage.Uzbek": "उज़बेक",
+    "ChangeLanguage.Vietnamese": "वियतनामी",
+    "Paywall.Onboarding.Title": "Duality Premium लें",
+    "Paywall.TrafficOut.Title": "आपका मुफ़्त ट्रैफ़िक ख़त्म हो गया",
+    "Paywall.Subtitle": "प्लान चुनें। कभी भी रद्द करें।",
+    "Paywall.Feature.1": "दुनिया भर में सर्वर",
+    "Paywall.Feature.2": "ट्रैफ़िक की कोई सीमा नहीं",
+    "Paywall.Feature.3": {
+      "value": "%1$@ डिवाइसों तक",
+      "comment": "%1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "premiumDevices",
+          "type": "int"
+        }
+      ]
+    },
+    "Paywall.Feature.4": "देश के अनुसार स्मार्ट रूटिंग",
+    "Paywall.Plan.Yearly": "वार्षिक",
+    "Paywall.Plan.Monthly": "मासिक",
+    "Paywall.Plan.PerYear": "प्रति वर्ष",
+    "Paywall.Plan.PerMonth": "प्रति माह",
+    "Paywall.Plan.Save": {
+      "value": "%1$@ की बचत",
+      "comment": "Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%).",
+      "parameters": [
+        {
+          "name": "percent",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.Trial.Line": {
+      "value": "%1$@ मुफ़्त, फिर %2$@ %3$@",
+      "comment": "%1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store.",
+      "parameters": [
+        {
+          "name": "duration",
+          "type": "string"
+        },
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.CTA.Trial": "मुफ़्त ट्रायल शुरू करें",
+    "Paywall.CTA.Subscribe": "सब्सक्राइब करें",
+    "Paywall.Renewal": "अपने आप रिन्यू होता है। सेटिंग्स में कभी भी रद्द करें।",
+    "Paywall.Restore": "ख़रीदारियाँ पुनर्स्थापित करें",
+    "Paywall.Terms": "सेवा की शर्तें",
+    "Paywall.Privacy": "गोपनीयता नीति",
+    "SignUp.WithEmail": "ई-मेल से साइन अप करें",
+    "SignUp.WithApple": "Apple से साइन अप करें",
+    "SignUp.WithGoogle": "Google से साइन अप करें",
+    "RecoverAccount.Resend.Prompt": "ई-मेल नहीं मिला?",
+    "RecoverAccount.Resend.Button": "ई-मेल फिर से भेजें",
+    "Dashboard.Welcome.Title": "Duality VPN में आपका स्वागत है",
+    "Notification.Recommendation.Title": "हम आपको सूचनाएँ चालू करने की दृढ़ता से सलाह देते हैं, क्योंकि:",
+    "Dashboard.Traffic.Available": "उपलब्ध",
+    "Dashboard.Traffic.NextResetInDays": {
+      "value": "अगला रीसेट {count} {count, plural, one {दिन} other {दिन}} में",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.Traffic.NextResetInHours": {
+      "value": "अगला रीसेट {count} {count, plural, one {घंटे} other {घंटे}} में",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.ButtonTitle.Disconnecting": "डिस्कनेक्ट हो रहा है",
+    "Account.Subscription.Description.Status": "स्थिति",
+    "Account.NotVerified": "खाता सत्यापित नहीं है",
+    "CustomRouting.name.placeholder": "नियम का नाम दर्ज करें",
+    "Routing.UnnamedRule": "बिना नाम का नियम",
+    "Routing.EmptyList": "सूची खाली है",
+    "Dashboard.ConnectedInformation.SpeedKbps": {
+      "value": "{speed} Kb/s",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "speed",
+          "type": "String"
+        }
+      ]
+    },
+    "Dashboard.ConnectedInformation.PingMs": {
+      "value": "{ping} ms",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "ping",
+          "type": "String"
+        }
+      ]
+    },
+    "NetworkError.Title": "कनेक्शन त्रुटि",
+    "NetworkError.invalidResponse": "सर्वर से ग़लत प्रतिक्रिया",
+    "NetworkError.unauthorized": "यह सुविधा केवल साइन इन किए गए उपयोगकर्ताओं के लिए उपलब्ध है",
+    "Errors.EmptySecureStorage": "सुरक्षित स्टोरेज में ऑब्जेक्ट नहीं मिला",
+    "Errors.EmptyServerList": "कोई उपलब्ध सर्वर नहीं मिला",
+    "Errors.TrafficNotAvailable": "VPN ट्रैफ़िक उपलब्ध नहीं है",
+    "Errors.NoVpnPrivacyPolicy": "कोई VPN गोपनीयता नीति नहीं",
+    "PolicyAcceptance.Vpn.Title": "VPN गोपनीयता नीति स्वीकार करें",
+    "Common.Decline": "अस्वीकार करें",
+    "Common.Retry": "फिर से कोशिश करें",
+    "Subscriptions.PurchasePending": "आपकी ख़रीदारी संसाधित हो रही है। भुगतान की पुष्टि होते ही इसे सक्रिय कर दिया जाएगा।",
+    "Referral.Share.InvitationTitle": "Duality VPN का आमंत्रण",
+    "Referral.Share.Subject": "Duality VPN आज़माएँ",
+    "Subscriptions.Feature.NoLogs": "कोई लॉग नहीं",
+    "PaywallBuilder.CTA.Trial": {
+      "value": "%1$@ दिन मुफ़्त",
+      "comment": "Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale.",
+      "parameters": [
+        {
+          "name": "days",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Title": "कोड डालें",
+    "Code.Description": "वाउचर की, किसी मित्र का रेफ़रल कोड या प्रोमो कोड: जैसा मिला है, वैसा ही लिखें।",
+    "Code.Placeholder": "आपका कोड",
+    "Code.Redeem": "रिडीम करें",
+    "Code.Voucher.Redeemed": {
+      "value": "कोड रिडीम हो गया: %1$@, %2$@ तक।",
+      "comment": "Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app.",
+      "parameters": [
+        {
+          "name": "plan",
+          "type": "string"
+        },
+        {
+          "name": "date",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Referral.Applied": "कोड लागू हो गया। बोनस ट्रैफ़िक आपके खाते में जोड़ दिया गया है।",
+    "Code.Error.NotFound": "यह कोड नहीं मिला। इसे जाँचकर फिर से कोशिश करें।",
+    "Code.Error.AlreadyRedeemed": "यह कोड पहले ही रिडीम हो चुका है।",
+    "Code.Error.Unavailable": "यह कोड अभी रिडीम नहीं हो सकता। यह मान्य बना रहेगा: सहायता टीम से संपर्क करें, हम मदद करेंगे।",
+    "Code.Error.ActiveSubscription": "आपके पास पहले से एक सक्रिय सदस्यता है। कोड संभालकर रखें: मौजूदा सदस्यता ख़त्म होने के बाद आप इसे रिडीम कर सकते हैं।",
+    "Code.Error.TooManyAttempts": "बहुत ज़्यादा कोशिशें हो गईं। कुछ देर बाद फिर कोशिश करें।",
+    "Code.Error.OwnCode": "यह आपका अपना रेफ़रल कोड है। इसे मित्रों के साथ साझा करें।",
+    "Code.Error.Expired": "इस कोड की अवधि ख़त्म हो गई है या इसके इस्तेमाल की सीमा पूरी हो चुकी है।",
+    "Code.Error.AlreadyUsed": "आपके खाते को यह बोनस पहले ही मिल चुका है।",
+    "Code.Error.UnlimitedTraffic": "आपके प्लान में पहले से असीमित ट्रैफ़िक है, इसलिए यह कोड कुछ नहीं जोड़ेगा।",
+    "Router.Title": "राउटर सेट अप करें",
+    "Router.Description": "VPN को अपने राउटर पर एक बार सेट अप करें, फिर घर का हर डिवाइस उसी से चलेगा, टीवी और गेम कंसोल भी।",
+    "Router.Supported": "फ़िलहाल यह OpenWrt वाले राउटर पर काम करता है।",
+    "Router.Computer": "राउटर कंप्यूटर से सेट अप किया जाता है। लिंक ख़ुद को भेजें और उसे वहाँ खोलें।",
+    "Router.OpenGuide": "गाइड खोलें",
+    "Router.SendLink": "लिंक ख़ुद को भेजें"
+  }
+}

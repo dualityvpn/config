@@ -1,0 +1,60 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "duality-config"
+dynamic = ["version"]
+description = "Duality VPN's catalogue reader and strings as a live-read package: products, plans and prices from a catalogue directory (an example ships), app and store copy in every locale."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-only" }
+authors = [{ name = "Duality VPN" }]
+keywords = ["duality", "config", "products", "pricing"]
+
+[project.urls]
+Repository = "https://github.com/dualityvpn/config"
+
+# ONE version for both packages and all data: package.json `version`.
+[tool.hatch.version]
+source = "regex"
+path = "package.json"
+pattern = '"version":\s*"(?P<version>[^"]+)"'
+
+# The importable package: the runtime API (`duality_config`, `.catalog`, `.strings`) and, shipped
+# deliberately with it, the tools a consumer or the operator's own catalogue CI runs
+# (`.rules`, `.tools`: `python -m duality_config.tools.validate`, `... .tools.generate`). Importing
+# `duality_config` imports neither; the tools import jsonschema themselves when they need it.
+# The npm twin of the API dump is a Node script of the repository's own checks, not of the wheel.
+[tool.hatch.build.targets.wheel]
+packages = ["duality_config"]
+exclude = ["duality_config/tools/dump_api.mjs"]
+
+# Bundle the data into the wheel under duality_config/_data/, with the same relative paths as in
+# the repo: the example catalogue (the default one), localizations/ and the schemas. The sources
+# stay where they are (no second copy in the repo); the package reads them live at runtime, and
+# from the repo root when there is no _data/ (a checkout).
+[tool.hatch.build.targets.wheel.force-include]
+"localizations" = "duality_config/_data/localizations"
+"package.json" = "duality_config/_data/package.json"
+"examples/minimal" = "duality_config/_data/examples/minimal"
+"schema" = "duality_config/_data/schema"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "duality_config",
+  "localizations",
+  "examples/minimal",
+  "package.json",
+  "schema",
+  "pyproject.toml",
+  "README.md",
+]
+
+[tool.pytest.ini_options]
+addopts = "--strict-markers"
+# The checkout's duality_config, and the helpers of conftest.py, as ordinary imports.
+pythonpath = [".", "tests"]
+markers = [
+  "catalogue: a rule every catalogue satisfies; passes on the example and on any catalogue named by DUALITY_CONFIG_CATALOG",
+]

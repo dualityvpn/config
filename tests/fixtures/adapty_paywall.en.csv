@@ -1,0 +1,46 @@
+id,name,value
+text-1-string,Header,</PW_TITLE/>
+text-1-string-adp-fallback,Header fallback,Get Duality Premium
+list-item-2-title-string,List item title,</PW_F1/>
+list-item-2-title-string-adp-fallback,List item title fallback,Servers around the world
+list-item-3-title-string,List item title,</PW_F2/>
+list-item-3-title-string-adp-fallback,List item title fallback,No traffic limit
+list-item-4-title-string,List item title,</PW_F3/>
+list-item-4-title-string-adp-fallback,List item title fallback,Up to 6 devices
+list-item-5-title-string,List item title,</PW_F4/>
+list-item-5-title-string-adp-fallback,List item title fallback,Smart routing by country
+PRODUCT_example-product-yearly_default_product-example-product-yearly-text1,Products P1 default text 1,</PW_YEARLY/>
+PRODUCT_example-product-yearly_default_product-example-product-yearly-text1-adp-fallback,Products P1 default text 1 fallback,Yearly
+PRODUCT_example-product-yearly_default_product-example-product-yearly-text3,Products P1 default text 3,</PRICE/>
+PRODUCT_example-product-yearly_default_product-example-product-yearly-text4,Products P1 default text 4,</PW_PER_YEAR/>
+PRODUCT_example-product-yearly_default_product-example-product-yearly-text4-adp-fallback,Products P1 default text 4 fallback,per year
+PRODUCT_example-product-yearly_free_trial_product-example-product-yearly-text1,Products P1 free trial text 1,</PW_YEARLY/>
+PRODUCT_example-product-yearly_free_trial_product-example-product-yearly-text1-adp-fallback,Products P1 free trial text 1 fallback,Yearly
+PRODUCT_example-product-yearly_free_trial_product-example-product-yearly-text2,Products P1 free trial text 2,"</OFFER_NUMBER_OF_PERIOD/> free, then </PRICE/> per year"
+PRODUCT_example-product-yearly_free_trial_product-example-product-yearly-text3,Products P1 free trial text 3,</PRICE/>
+PRODUCT_example-product-yearly_free_trial_product-example-product-yearly-text4,Products P1 free trial text 4,</PW_PER_YEAR/>
+PRODUCT_example-product-yearly_free_trial_product-example-product-yearly-text4-adp-fallback,Products P1 free trial text 4 fallback,per year
+PRODUCT_example-product-yearly_default_product-example-product-yearly-badge-text,Products P1 badge,</PW_SAVE/>
+PRODUCT_example-product-yearly_default_product-example-product-yearly-badge-text-adp-fallback,Products P1 badge fallback,SAVE 25%
+PRODUCT_example-product-monthly_default_product-example-product-monthly-text1,Products P2 default text 1,</PW_MONTHLY/>
+PRODUCT_example-product-monthly_default_product-example-product-monthly-text1-adp-fallback,Products P2 default text 1 fallback,Monthly
+PRODUCT_example-product-monthly_default_product-example-product-monthly-text3,Products P2 default text 3,</PRICE/> 
+PRODUCT_example-product-monthly_default_product-example-product-monthly-text4,Products P2 default text 4,</PW_PER_MONTH/>
+PRODUCT_example-product-monthly_default_product-example-product-monthly-text4-adp-fallback,Products P2 default text 4 fallback,per month
+PRODUCT_example-product-monthly_free_trial_product-example-product-monthly-text1,Products P2 free trial text 1,</PW_MONTHLY/>
+PRODUCT_example-product-monthly_free_trial_product-example-product-monthly-text1-adp-fallback,Products P2 free trial text 1 fallback,Monthly
+PRODUCT_example-product-monthly_free_trial_product-example-product-monthly-text2,Products P2 free trial text 2,"</OFFER_NUMBER_OF_PERIOD/> free, then </PRICE/> per month"
+PRODUCT_example-product-monthly_free_trial_product-example-product-monthly-text3,Products P2 free trial text 3,</PRICE/>
+PRODUCT_example-product-monthly_free_trial_product-example-product-monthly-text4,Products P2 free trial text 4,</PW_PER_MONTH/>
+PRODUCT_example-product-monthly_free_trial_product-example-product-monthly-text4-adp-fallback,Products P2 free trial text 4 fallback,per month
+text-6-string,Caption,</PW_RENEWAL/>
+text-6-string-adp-fallback,Caption fallback,Renews automatically. Cancel anytime in Settings.
+PRODUCT_default_button-7-primary,Purchase Button Default primary,</PW_CTA/>
+PRODUCT_default_button-7-primary-adp-fallback,Purchase Button Default primary fallback,Subscribe
+PRODUCT_free_trial_button-7-primary,Purchase Button Free trial primary,</PWB_CTA_TRIAL/>
+PRODUCT_free_trial_button-7-primary-adp-fallback,Purchase Button Free trial primary fallback,Start free trial
+links-8-terms-string,Terms text,Terms of service
+links-8-terms-url-string,Terms link,https://example.com/terms
+links-8-privacy-string,Privacy text,Privacy policy
+links-8-privacy-url-string,Privacy link,https://example.com/privacy
+links-8-restore-string,Restore text,Restore purchases

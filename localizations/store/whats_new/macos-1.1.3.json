@@ -1,0 +1,26 @@
+{
+  "description": "macOS 1.1.3",
+  "texts": {
+    "en-US": "Version 1.1.3 — Faster launch and more responsive controls on Mac. Smoother menu bar experience and stronger connection reliability. UI polish and minor fixes.",
+    "en-GB": "Version 1.1.3 — Faster launch and more responsive controls on Mac. Smoother menu bar experience and stronger connection reliability. UI polish and minor fixes.",
+    "es-ES": "Versión 1.1.3 — Arranque más rápido y controles más ágiles en Mac. Mejor experiencia en la barra de menús y conexión más fiable. Pulido de interfaz y correcciones menores.",
+    "es-MX": "Versión 1.1.3 — Inicio más rápido y controles más ágiles en Mac. Mejor experiencia en la barra de menús y conexión más confiable. Pulido de interfaz y correcciones menores.",
+    "fr-FR": "Version 1.1.3 — Lancement plus rapide et contrôles plus réactifs sur Mac. Barre de menus améliorée et connexion plus fiable. Interface peaufinée et corrections mineures.",
+    "fr-CA": "Version 1.1.3 — Lancement plus rapide et contrôles plus réactifs sur Mac. Barre de menus améliorée et connexion plus fiable. Interface peaufinée et corrections mineures.",
+    "de-DE": "Version 1.1.3 — Schnellerer Start und reaktionsfreudigere Bedienung auf dem Mac. Bessere Menüleisten-Erfahrung und zuverlässigere Verbindung. UI-Feinschliff und kleinere Fehlerbehebungen.",
+    "it": "Versione 1.1.3 — Avvio più rapido e controlli più reattivi su Mac. Esperienza nella barra dei menu migliorata e connessione più affidabile. UI rifinita e correzioni minori.",
+    "pt-BR": "Versão 1.1.3 — Inicialização mais rápida e controles mais responsivos no Mac. Experiência aprimorada na barra de menus e conexão mais confiável. Refinamento da interface e correções menores.",
+    "pt-PT": "Versão 1.1.3 — Arranque mais rápido e controlos mais reativos no Mac. Melhor experiência na barra de menus e ligação mais fiável. Refinamentos da interface e correções menores.",
+    "ru": "Версия 1.1.3 — Быстрый запуск и более отзывчивое управление на Mac. Улучшено меню в строке состояния, стабильнее соединение. Доработки интерфейса и мелкие исправления.",
+    "uk": "Версія 1.1.3 — Швидший запуск і чутливіше керування на Mac. Покращена робота в рядку меню та стабільніше з'єднання. Доопрацювання інтерфейсу та дрібні виправлення.",
+    "pl": "Wersja 1.1.3 — Szybsze uruchamianie i bardziej responsywne sterowanie na Macu. Lepsza obsługa paska menu i stabilniejsze połączenie. Dopracowanie interfejsu i drobne poprawki.",
+    "tr": "Sürüm 1.1.3 — Mac'te daha hızlı başlatma ve daha duyarlı kontroller. Menü çubuğu deneyimi iyileştirildi, bağlantı daha güvenilir. Arayüz rötuşları ve küçük düzeltmeler.",
+    "ja": "バージョン1.1.3 — Macでの起動が高速化し、操作の応答性が向上。メニューバーの使い勝手と接続の安定性が改善。UIの細部調整と軽微な不具合修正。",
+    "ar-SA": "الإصدار 1.1.3 — تشغيل أسرع وعناصر تحكم أكثر استجابة على Mac. تجربة محسّنة في شريط القوائم واتصال أكثر موثوقية. تحسينات في الواجهة وإصلاحات طفيفة.",
+    "hi": "वर्शन 1.1.3 — Mac पर तेज़ लॉन्च और अधिक रेस्पॉन्सिव कंट्रोल। बेहतर मेन्यू बार अनुभव और अधिक भरोसेमंद कनेक्शन। UI सुधार और छोटे बग फिक्स।",
+    "id": "Versi 1.1.3 — Peluncuran lebih cepat dan kontrol lebih responsif di Mac. Pengalaman bilah menu yang lebih halus dan koneksi yang lebih andal. Penyempurnaan UI dan perbaikan minor.",
+    "vi": "Phiên bản 1.1.3 — Khởi chạy nhanh hơn và điều khiển nhạy hơn trên Mac. Trải nghiệm thanh menu mượt mà hơn và kết nối ổn định hơn. Tinh chỉnh giao diện và sửa lỗi nhỏ.",
+    "ro": "Versiunea 1.1.3 — Pornire mai rapidă și controale mai reactive pe Mac. Experiență mai bună în bara de meniu și conexiune mai fiabilă. Rafinări de interfață și remedieri minore.",
+    "el": "Έκδοση 1.1.3 — Ταχύτερη εκκίνηση και πιο αποκρίσιμοι έλεγχοι στο Mac. Βελτιωμένη εμπειρία στη γραμμή μενού και πιο αξιόπιστη σύνδεση. Βελτιώσεις διεπαφής και μικρές διορθώσεις."
+  }
+}

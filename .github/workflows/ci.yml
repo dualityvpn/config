@@ -1,0 +1,44 @@
+name: CI
+
+# Every push and every pull request. Read-only: nothing is published from here;
+# a release is a git tag made by hand (see README, "Releasing").
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dev tools
+        run: python -m pip install -r requirements-dev.txt
+
+      - name: Validate the example catalogue and the strings (schemas, rules, generator output)
+        run: python -m duality_config.tools.validate --all
+
+      - name: Tests (includes Python/npm parity from the checkout, every generator)
+        run: python -m pytest tests -q
+
+      - name: Build the wheel and the npm tarball, compare the built packages
+        run: python -m duality_config.tools.check_packages

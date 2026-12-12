@@ -1,0 +1,510 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Subscription Plans Configuration",
+  "description": "The only version is the package version in package.json; data files carry no `version` or `lastUpdated` of their own (rejected here).",
+  "type": "object",
+  "properties": {
+    "version": false,
+    "lastUpdated": false,
+    "plans": {
+      "type": "object",
+      "properties": {
+        "free": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "accessLevel": {
+              "type": "string",
+              "const": "free"
+            },
+            "welcomeGb": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "One-time WELCOME grant in GB."
+            },
+            "recurringMb": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Recurring DEFAULT grant in MB."
+            },
+            "recurringTtlDays": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "TTL (days) for the recurring DEFAULT grant."
+            },
+            "enforcementEnabled": {
+              "type": "boolean",
+              "description": "Whether the free-tier volume cap is enforced by the backend."
+            },
+            "bandwidthModel": {
+              "type": "string",
+              "enum": [
+                "volume_capped",
+                "unlimited"
+              ]
+            },
+            "features": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "servers": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "maxDevices": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "name",
+            "accessLevel",
+            "welcomeGb",
+            "recurringMb",
+            "recurringTtlDays",
+            "features",
+            "servers",
+            "maxDevices"
+          ],
+          "additionalProperties": false
+        },
+        "basic": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "accessLevel": {
+              "type": "string",
+              "const": "basic"
+            },
+            "bandwidthModel": {
+              "type": "string",
+              "enum": [
+                "volume_capped",
+                "unlimited"
+              ]
+            },
+            "subscriptions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "period": {
+                    "type": "string",
+                    "enum": [
+                      "monthly",
+                      "yearly"
+                    ]
+                  },
+                  "productId": {
+                    "type": "string"
+                  },
+                  "gbPerMonth": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "description": "Monthly data grant in GB. null when unlimited (see 'unlimited')."
+                  },
+                  "unlimited": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "true when the subscription grants unlimited data (no volume cap)."
+                  }
+                },
+                "required": [
+                  "period",
+                  "productId"
+                ]
+              }
+            },
+            "features": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "maxDevices": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "name",
+            "accessLevel",
+            "subscriptions",
+            "features",
+            "maxDevices"
+          ]
+        },
+        "premium": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "accessLevel": {
+              "type": "string",
+              "const": "premium"
+            },
+            "bandwidthModel": {
+              "type": "string",
+              "enum": [
+                "volume_capped",
+                "unlimited"
+              ]
+            },
+            "subscriptions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "period": {
+                    "type": "string",
+                    "enum": [
+                      "monthly",
+                      "yearly"
+                    ]
+                  },
+                  "productId": {
+                    "type": "string"
+                  },
+                  "gbPerMonth": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "description": "Monthly data grant in GB. null when unlimited (see 'unlimited')."
+                  },
+                  "unlimited": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "true when the subscription grants unlimited data (no volume cap)."
+                  }
+                },
+                "required": [
+                  "period",
+                  "productId"
+                ]
+              }
+            },
+            "features": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "maxDevices": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "name",
+            "accessLevel",
+            "subscriptions",
+            "features",
+            "maxDevices"
+          ]
+        },
+        "oneTime": {
+          "type": "object",
+          "properties": {
+            "packages": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "productId": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "gb": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "accessLevel": {
+                    "type": "string",
+                    "enum": [
+                      "basic",
+                      "premium"
+                    ]
+                  },
+                  "neverExpires": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "productId",
+                  "name",
+                  "gb",
+                  "accessLevel",
+                  "neverExpires"
+                ]
+              }
+            }
+          },
+          "required": [
+            "packages"
+          ]
+        }
+      },
+      "required": [
+        "free",
+        "basic",
+        "premium",
+        "oneTime"
+      ]
+    },
+    "referral": {
+      "type": "object",
+      "description": "Referral / gift reward configuration (canonical single source).",
+      "properties": {
+        "rewardGb": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Canonical referral reward in GB (backend default reward package SMALL = 15)."
+        },
+        "referrerRewardGb": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "GB granted to the referrer (the inviter)."
+        },
+        "referredRewardGb": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "GB granted to the referred user (the invitee)."
+        },
+        "codeExpiryDays": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Days until a referral code expires."
+        },
+        "maxActiveCodesPerUser": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Maximum active referral codes a single user may hold."
+        },
+        "deferredRewardExpiryDays": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Days until a deferred (pending) referral reward expires."
+        }
+      },
+      "required": [
+        "rewardGb"
+      ]
+    },
+    "voucher": {
+      "type": "object",
+      "description": "How a voucher key's redemption is registered with Adapty.",
+      "properties": {
+        "reportedPrice": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Price of one redemption as Adapty records it."
+        },
+        "reportedCurrency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "ISO 4217 currency of reportedPrice."
+        }
+      },
+      "required": [
+        "reportedPrice",
+        "reportedCurrency"
+      ],
+      "additionalProperties": false
+    },
+    "paymentMethods": {
+      "type": "array",
+      "description": "Ways to pay outside the app stores and Stripe. A product sold with one names its id in stores.external with its price. Optional: none without it.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$",
+            "description": "Id of the method; only the catalogue gives it a meaning."
+          },
+          "adaptyStore": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$",
+            "description": "The Adapty custom store a payment with the method is registered in; it knows each product under its stores.customStore id."
+          },
+          "labels": {
+            "type": "object",
+            "propertyNames": {
+              "pattern": "^[a-z]{2}$"
+            },
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": ["en"],
+            "description": "The name a buyer sees, by locale; en is shown where the buyer's locale has none."
+          }
+        },
+        "required": ["id", "adaptyStore", "labels"],
+        "additionalProperties": false
+      }
+    },
+    "partners": {
+      "type": "object",
+      "description": "How a partner's (a promo campaign's) sales are counted and paid.",
+      "properties": {
+        "attributionWindowDays": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "An account is a partner's when it entered the partner's code at most this many days before its first paid purchase."
+        },
+        "campaignPrefix": {
+          "type": "string",
+          "description": "Promo campaigns whose id starts with it are partners."
+        },
+        "fullSharePayments": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "How many first payments of an account are shared at fullSharePercent."
+        },
+        "fullSharePercent": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Percent of the net revenue of each of an account's first fullSharePayments payments owed to its partner."
+        },
+        "laterSharePercent": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Percent of the net revenue of each later payment of the account owed to its partner."
+        },
+        "minimumPayoutUsd": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Least share, in USD, paid out to a partner at once."
+        },
+        "payoutDelayDays": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Days after a payment before its share is payable."
+        },
+        "payoutWithinDays": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Days within which a partner's payout request is paid."
+        },
+        "codeBonusPackage": {
+          "type": "string",
+          "minLength": 1,
+          "description": "internalPackageId of the one-time package an account gets for entering the code of a partner who signed up by himself, when it gets no followerPremiumTrial."
+        },
+        "followerDiscount": {
+          "type": "object",
+          "description": "The discount on the first paid purchase of an account that entered a partner's code, while that code would attribute the purchase to the partner. Without it no rail gives a discount.",
+          "properties": {
+            "percent": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 99,
+              "description": "Percent off the price of the account's first paid purchase."
+            },
+            "stripeCouponId": {
+              "type": ["string", "null"],
+              "minLength": 1,
+              "description": "Stripe coupon (percent_off = percent, duration once) the site's checkout applies; null: the site sells at the full price."
+            },
+            "appStoreOfferId": {
+              "type": ["string", "null"],
+              "minLength": 1,
+              "description": "App Store subscription offer a follower is given (an offer code), on each discounted subscription; null: the App Store sells at the full price."
+            },
+            "playOfferId": {
+              "type": ["string", "null"],
+              "minLength": 1,
+              "description": "Google Play developer-determined offer id, the same on each discounted base plan; null: Google Play sells at the full price."
+            },
+            "telegramStars": {
+              "type": "boolean",
+              "description": "The Mini App sells the first month for Stars at the discount, once, without renewal."
+            }
+          },
+          "required": [
+            "percent",
+            "stripeCouponId",
+            "appStoreOfferId",
+            "playOfferId",
+            "telegramStars"
+          ],
+          "additionalProperties": false
+        },
+        "followerPremiumTrial": {
+          "type": "object",
+          "description": "The subscription period an account gets free for entering a partner's code, once per account; registered with Adapty like a voucher redemption. Without it the code gives codeBonusPackage.",
+          "properties": {
+            "productId": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Config product id (id in products.json) of the subscription the period is of."
+            },
+            "days": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 366,
+              "description": "Length of the period, in days."
+            },
+            "reportedPrice": {
+              "type": "number",
+              "minimum": 0,
+              "description": "Price of the period as Adapty records it."
+            },
+            "reportedCurrency": {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$",
+              "description": "ISO 4217 currency of reportedPrice."
+            }
+          },
+          "required": [
+            "productId",
+            "days",
+            "reportedPrice",
+            "reportedCurrency"
+          ],
+          "additionalProperties": false
+        },
+        "termsVersion": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+$",
+          "description": "Version of the Partner Terms a partner accepts to get a code (major.minor, e.g. 1.0). Without it no acceptance is asked."
+        }
+      },
+      "required": [
+        "attributionWindowDays",
+        "campaignPrefix",
+        "fullSharePayments",
+        "fullSharePercent",
+        "laterSharePercent",
+        "minimumPayoutUsd",
+        "payoutDelayDays",
+        "payoutWithinDays",
+        "codeBonusPackage"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "plans",
+    "referral",
+    "voucher",
+    "partners"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "titleTag": "PW_TITLE",
+  "placements": [
+    {
+      "id": "example_onboarding",
+      "name": "onboarding",
+      "shownWhen": "The user taps Connect for the first time.",
+      "adaptyPaywallId": "example_paywall",
+      "titleKey": "Paywall.Onboarding.Title",
+      "products": [
+        {
+          "product": "premium_yearly",
+          "highlighted": true
+        },
+        {
+          "product": "premium_monthly",
+          "highlighted": false
+        }
+      ]
+    },
+    {
+      "id": "example_traffic_out",
+      "name": "trafficOut",
+      "shownWhen": "The free plan's traffic is used up.",
+      "adaptyPaywallId": null,
+      "titleKey": "Paywall.TrafficOut.Title",
+      "products": [
+        {
+          "product": "premium_yearly",
+          "highlighted": true
+        },
+        {
+          "product": "premium_monthly",
+          "highlighted": false
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "tag": "PW_SUBTITLE",
+      "key": "Paywall.Subtitle"
+    },
+    {
+      "tag": "PW_F1",
+      "key": "Paywall.Feature.1"
+    },
+    {
+      "tag": "PW_F2",
+      "key": "Paywall.Feature.2"
+    },
+    {
+      "tag": "PW_F3",
+      "key": "Paywall.Feature.3"
+    },
+    {
+      "tag": "PW_F4",
+      "key": "Paywall.Feature.4"
+    },
+    {
+      "tag": "PW_YEARLY",
+      "key": "Paywall.Plan.Yearly"
+    },
+    {
+      "tag": "PW_MONTHLY",
+      "key": "Paywall.Plan.Monthly"
+    },
+    {
+      "tag": "PW_PER_YEAR",
+      "key": "Paywall.Plan.PerYear"
+    },
+    {
+      "tag": "PW_PER_MONTH",
+      "key": "Paywall.Plan.PerMonth"
+    },
+    {
+      "tag": "PW_SAVE",
+      "key": "Paywall.Plan.Save",
+      "product": "premium_yearly"
+    },
+    {
+      "tag": "PW_TRIAL_YEARLY",
+      "key": "Paywall.Trial.Line",
+      "product": "premium_yearly"
+    },
+    {
+      "tag": "PW_TRIAL_MONTHLY",
+      "key": "Paywall.Trial.Line",
+      "product": "premium_monthly"
+    },
+    {
+      "tag": "PW_CTA_TRIAL",
+      "key": "Paywall.CTA.Trial"
+    },
+    {
+      "tag": "PW_CTA",
+      "key": "Paywall.CTA.Subscribe"
+    },
+    {
+      "tag": "PW_RENEWAL",
+      "key": "Paywall.Renewal"
+    },
+    {
+      "tag": "PW_RESTORE",
+      "key": "Paywall.Restore"
+    },
+    {
+      "tag": "PW_TERMS",
+      "key": "Paywall.Terms"
+    },
+    {
+      "tag": "PW_PRIVACY",
+      "key": "Paywall.Privacy"
+    }
+  ]
+}

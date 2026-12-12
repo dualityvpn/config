@@ -1,0 +1,46 @@
+{
+  "_comment": "What every store locale shares: the app name, the store character limits, and which {placeholder} of the store copy is filled from the config. The copy itself is in locales/<locale>.json (listing, and in-app purchase copy by config product id, one file per store locale, one key for both stores), whats_new/<app>-<version>.json (release notes) and promotional_text/<key>.json (promotional text per release). `description` is the App Store description and `googlePlay.fullDescription` the Google Play full description; `whatsNew` is the release note pushed with the App Store listing and `googlePlay.whatsNew` the Google Play one. duality_config.store_listing() / store_whats_new() / store_promotional_texts() and the npm twins fill the placeholders; the limits apply to the filled text (python -m duality_config.tools.validate); `overLimitAccepted` names the store locales whose in-app purchase descriptions are over the limit until the owner shortens them.",
+  "appName": "Duality - VPN & Proxy",
+  "limits": {
+    "appStore": {
+      "name": 30,
+      "subtitle": 30,
+      "keywords": 100,
+      "promotionalText": 170,
+      "description": 4000,
+      "whatsNew": 4000,
+      "inAppPurchaseName": 30,
+      "inAppPurchaseDescription": 45
+    },
+    "googlePlay": {
+      "title": 30,
+      "shortDescription": 80,
+      "fullDescription": 4000,
+      "whatsNew": 500
+    }
+  },
+  "placeholders": {
+    "basicDevices": "plans.basic.maxDevices (config)",
+    "premiumDevices": "plans.premium.maxDevices (config)",
+    "smallGb": "products.bandwidth_small.gbLimit (config)",
+    "mediumGb": "products.bandwidth_medium.gbLimit (config)",
+    "largeGb": "products.bandwidth_large.gbLimit (config)"
+  },
+  "bindings": {
+    "basicDevices": "plans.basic.maxDevices",
+    "premiumDevices": "plans.premium.maxDevices",
+    "smallGb": "products.bandwidth_small.gbLimit",
+    "mediumGb": "products.bandwidth_medium.gbLimit",
+    "largeGb": "products.bandwidth_large.gbLimit"
+  },
+  "overLimitAccepted": {
+    "inAppPurchaseDescription": [
+      "de-DE",
+      "en-GB",
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "ru-RU"
+    ]
+  }
+}

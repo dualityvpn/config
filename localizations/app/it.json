@@ -1,0 +1,488 @@
+{
+  "metadata": {
+    "language": "it",
+    "source": "iOS Localizable.strings"
+  },
+  "strings": {
+    "Navigation.Back": "Indietro",
+    "Common.Premium": "Premium",
+    "Common.Disconnected": "Disconnesso",
+    "Common.Connected": "Connesso",
+    "Common.Cancel": "Annulla",
+    "Common.Done": "Fine",
+    "Common.Update": "Aggiorna",
+    "Common.Delete": "Elimina",
+    "Common.MB": "MB",
+    "Common.GB": "GB",
+    "Common.Email": "E-mail",
+    "Common.Apple": "Apple",
+    "Common.Google": "Google",
+    "Common.Continue": "Continua",
+    "Dashboard.ButtonTitle.Disconnect": "Disconnetti",
+    "Dashboard.ButtonTitle.Connecting": "Connessione in corso",
+    "Dashboard.ButtonTitle.Connect": "Connetti",
+    "Dashboard.ButtonTitle.Change": "Modifica",
+    "Dashboard.ButtonTitle.TryItNow": "Provalo ora",
+    "Dashboard.ButtonTitle.Settings": "Impostazioni della regola corrente",
+    "Dashboard.Traffic.Used": "Utilizzato",
+    "Dashboard.Traffic.NextReset": "Prossimo reset tra",
+    "Dashboard.Traffic.NextReset.Days": "Giorni",
+    "Dashboard.Traffic.NextReset.Today": "Reset oggi",
+    "Dashboard.ConnectedInformation.MBS": "Mb/s",
+    "Dashboard.ConnectedInformation.Speed": "Velocità",
+    "Dashboard.ConnectedInformation.Ms": "Ms",
+    "Dashboard.ConnectedInformation.Ping": "Ping",
+    "Dashboard.LimitExhausted.Title": "Limite raggiunto",
+    "Dashboard.LimitExhausted.Description": "Hai esaurito il traffico gratuito. Si rinnova al prossimo reset, oppure passa a Premium: nessun limite di traffico.",
+    "Dashboard.LimitExhausted.Button.Title": "Passa a Premium",
+    "ClientVersion.alert.title": "La versione dell'app è obsoleta.\nAggiornala.",
+    "Menu.exit": "Esci",
+    "SignIn.Welcome": "Bentornato",
+    "SignIn.Welcome.Subtitle": "Accedi a Duality VPN",
+    "SignIn.NoAccount.Prompt": "Non hai un account?",
+    "SignIn.NoAccount.SignUp": "Registrati",
+    "SignIn.ForgotPassword": "Password dimenticata?",
+    "SignIn.TitleButton": "Accedi",
+    "SigIn.Or": "Oppure",
+    "SigIn.Continue": "Continua con",
+    "SignUp.Welcome": "Benvenuto",
+    "SignUp.Subtitle": "Crea un account per usare Duality VPN.",
+    "SignUp.Registration.Welcome": "Registrazione",
+    "SignUp.Account.Prompt": "Hai già un account?",
+    "SignUp.Account.SignIn": "Accedi",
+    "SignUp.Registration.ToC": {
+      "value": "Accetto i %1$@ e mi impegno a rispettare le leggi del paese in cui uso il servizio e a pagarlo.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.PrivacyPolicy": "Informativa sulla privacy",
+    "SignUp.Registration.Privacy": {
+      "value": "Accetto l'%1$@.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.BandwidthPolicy": "Informativa sulla raccolta dei dati di banda",
+    "SignUp.Registration.Bandwidth": {
+      "value": "Accetto l'%1$@: questi dati vengono raccolti per migliorare il servizio e la rete.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.TitleButton": "Registrati",
+    "PolicyAcceptance.Button.accept": "Accetta",
+    "PolicyAcceptance.Success.title": "Tutte le politiche accettate",
+    "PolicyAcceptance.Success.subtitle": "Grazie per aver accettato le nostre politiche. Puoi continuare a usare il servizio.",
+    "PolicyAcceptance.Error.title": "Politiche non accettate",
+    "PolicyAcceptance.Error.description": "Devi accettare tutte le politiche per continuare a usare il servizio.",
+    "RecoverAccount.Welcome": "Reimposta password",
+    "RecoverAccount.Prompt": "Inserisci il tuo indirizzo e-mail e ti invieremo un link per reimpostare la password",
+    "RecoverAccount.TitleButton": "Reimposta password",
+    "RecoverAccount.Success.Title": "Ti invieremo un link per cambiare la password.",
+    "Fields.Email.Title": "La tua e-mail",
+    "Fields.Password.Title": "La tua password",
+    "Fields.Password_Confirm.Title": "Ripeti la password",
+    "FieldsErrors.Email.IsEmpty": "Inserisci il tuo indirizzo e-mail",
+    "FieldsErrors.Email.RegexFailed": "Inserisci un indirizzo e-mail valido",
+    "FieldsErrors.Password.IsEmpty": "Inserisci la password",
+    "FieldsErrors.Password.TooLowPrivacy": "La password deve contenere almeno 8 caratteri",
+    "FieldsErrors.Password.PasswordsDontMatch": "Le password non coincidono. Inseriscile di nuovo",
+    "FieldsErrors.Password.TooLong": "Password troppo lunga",
+    "Settings.Title": "Impostazioni",
+    "Settings.Profile_Section": "Impostazioni profilo",
+    "Settings.Notifications": "Notifiche",
+    "Settings.SelectServer": "Seleziona un server",
+    "Settings.Subscriptions": "Abbonamenti",
+    "Settings.About_Section": "Informazioni",
+    "Settings.PrivacyPolicy": "Informativa sulla privacy",
+    "Settings.TermsOfService": "Termini di servizio",
+    "Settings.RateUs": "Valutaci",
+    "Settings.New": "Novità",
+    "Settings.KillSwitch.Title": "Kill switch",
+    "Settings.KillSwitch.Description": "Blocca tutto il traffico fuori dalla VPN mentre la VPN è attiva, anche se la connessione cade. I dispositivi della rete locale restano raggiungibili.",
+    "Settings.KillSwitch.SystemDescription": "Android blocca il traffico fuori dalla VPN solo se attivi «VPN sempre attiva» e «Blocca connessioni senza VPN» per Duality VPN nelle impostazioni VPN di sistema.",
+    "ChangeEmail.Title": "Cambia e-mail",
+    "ChangeEmail.Alert.EmailHadChanged.title": "Indirizzo e-mail cambiato con successo",
+    "ChangePassword.Title": "Cambia password",
+    "ChangePassword.NewPassword": "Nuova password",
+    "ChangePassword.RepeatPassword": "Ripeti la nuova password",
+    "ChangePassword.Alert.PasswordHadChanged.title": "La tua password è stata cambiata con successo",
+    "Account.Title": "Il mio account",
+    "Account.Change_Password": "Cambia password",
+    "Account.Delete_Account": "Elimina account",
+    "Account.Restore_Purchases": "Ripristina acquisti",
+    "Account.Your_New_Email": "La tua nuova e-mail",
+    "Account.Your_Current_Password": "La tua password attuale",
+    "Account.LogoutAlert.Title": "Vuoi uscire?",
+    "Account.LogoutAlert.Buttons.logout": "Esci",
+    "Account.DeleteAlert.Title": "Elimina account",
+    "Account.DeleteAlert.Description": "Vuoi davvero eliminare il tuo account?",
+    "Account.RestoreAlert.Title": "Acquisti ripristinati con successo",
+    "Account.Subscription.SubscriptionType.Free": "Gratuito",
+    "Account.Subscription.SubscriptionType.Basic": "Base",
+    "Account.Subscription.Description.SubscriptionPlan": "Piano di abbonamento",
+    "Account.Subscription.Description.Package": "Pacchetto",
+    "Account.Subscription.Description.NextReset": "Prossimo reset",
+    "Account.Subscription.Description.Remaining": "Rimanente",
+    "Account.Subscription.Description.RenewalDate": "Data di rinnovo",
+    "Account.Subscription.Button.Premium": "Prova Premium",
+    "ChangeLanguage.Title": "Lingua",
+    "ChangeLanguage.English": "Inglese",
+    "ChangeLanguage.Spanish": "Spagnolo",
+    "ChangeLanguage.French": "Francese",
+    "ChangeLanguage.German": "Tedesco",
+    "ChangeLanguage.Japanese": "Giapponese",
+    "ChangeLanguage.Russian": "Russo",
+    "ChangeLanguage.RestartRequired.Title": "Riavvio richiesto",
+    "ChangeLanguage.RestartRequired.Message": "Per applicare la lingua %@, è necessario riavviare l'app. Vuoi riavviare ora?",
+    "ChangeLanguage.RestartRequired.RestartNow": "Riavvia ora",
+    "Network.title": "Rete",
+    "Network.Routing.Title": "Non far passare dalla VPN il traffico del mio paese",
+    "Network.Routing.Description": "Se l'opzione è attiva, il traffico all'interno del tuo paese attuale non passa dalla VPN. Siti e servizi locali si caricano direttamente e spesso più in fretta; le connessioni verso l'estero restano protette dalla VPN.",
+    "Network.CustomRouting.Title": "Routing personalizzato",
+    "Network.CustomRouting.Description": "Scegli quale traffico passa da quale server",
+    "CustomRouting.name.title": "Nome",
+    "CustomRouting.mainServer.title": "Server principale",
+    "CustomRouting.mainServer.description": "Scegli il server predefinito",
+    "CustomRouting.mainServer.toast.description": "Il server principale trasporta il tuo traffico quando non si applica nessun'altra regola.",
+    "CustomRouting.mainServer.excludeAll.title": "Escludi tutto",
+    "CustomRouting.title": "Creazione regola",
+    "CustomRouting.FirstStep.Title": "Passo dopo passo",
+    "CustomRouting.FirstStep.Description": "Quando crei una regola, compila i campi in ordine: prima il nome e il server principale, poi il resto.",
+    "CustomRouting.settings.Button": "Impostazioni",
+    "CustomRouting.bypass.title": "Bypass",
+    "CustomRouting.bypass.description": "Seleziona i paesi che non devono essere instradati attraverso la VPN",
+    "CustomRouting.exclusion.toast.description": "Con la funzione «Bypass» scegli i paesi il cui traffico va diretto, senza passare dalla VPN",
+    "CustomRouting.direction.title": "Direzione",
+    "CustomRouting.direction.description": "Con la funzione «Direzione» scegli da quali server passa il traffico di determinati paesi",
+    "CustomRouting.direction.toast.description": "Crea regole per paese: scegli un paese di destinazione e il suo server",
+    "CustomRouting.addAnotherButton.title": "Aggiungi un'altra",
+    "CustomRouting.saveButton.title": "Salva modifiche",
+    "CustomRouting.createButton.title": "Crea",
+    "CustomRouting.selectedCountry": "Seleziona il paese",
+    "CustomRouting.selectedServer": "Seleziona il server",
+    "CustomRouting.allcountry": "Tutti i paesi",
+    "CustomRouting.rule": "Regola",
+    "Subscriptions.title": "Piani",
+    "Subscriptions.Free.RenewalDate": "Data di rinnovo:",
+    "Subscriptions.Free.ActiveUntil": "Attivo fino a:",
+    "Subscriptions.Free.LifetimeSubscription": "Abbonamento a vita:",
+    "Subscriptions.button.title": "Acquista",
+    "Subscriptions.Subscriptions.title": "Abbonamento",
+    "Subscriptions.Basic.description": "Accesso a server in tutto il mondo",
+    "Subscriptions.Basic.description2": "Velocità illimitata",
+    "Subscriptions.Basic.description3": "Numero limitato di utenti per server",
+    "Subscriptions.Premium.description": "Tutte le funzioni del piano Base",
+    "Subscriptions.Premium.description3": "Routing GeoIP",
+    "Subscriptions.Monthly.label": "al mese",
+    "Subscriptions.Yearly.label": "all'anno",
+    "Subscriptions.Segment.monthly": "Mensile",
+    "Subscriptions.Segment.yearly": "Annuale",
+    "Subscriptions.Package.Unlimited": {
+      "value": "Illimitato",
+      "comment": "Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited)."
+    },
+    "Subscriptions.Feature.UpTo": {
+      "value": "Fino a %1$@ dispositivi",
+      "comment": "%1$@ = maxDevices from plans (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "count",
+          "type": "int"
+        }
+      ]
+    },
+    "Subscriptions.RenewalTerms": {
+      "value": "%1$@ %2$@, rinnovo automatico. Annulla quando vuoi in Impostazioni.",
+      "comment": "%1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label.",
+      "parameters": [
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Debug.appVersion": "Versione app",
+    "Debug.buildNumber": "Numero build",
+    "Biometric.buttonTitle.logout": "Esci completamente",
+    "subscription.error_network": {
+      "value": "Si è verificato un errore di rete. Controlla la tua connessione.",
+      "comment": "Subscription error messages"
+    },
+    "subscription.error_server": "Si è verificato un errore del server. Riprova più tardi.",
+    "subscription.error_invalid_product": "Le informazioni sul prodotto non sono valide.",
+    "subscription.error_payment_failed": "Pagamento non riuscito. Riprova.",
+    "subscription.error_validation_failed": "Convalida non riuscita. Verifica le tue informazioni.",
+    "subscription.error_product_fetch_failed": "Impossibile recuperare le informazioni sul prodotto.",
+    "subscription.error_restore_purchases_failed": "Impossibile ripristinare gli acquisti precedenti.",
+    "Notification.Title": "Duality VPN",
+    "Notification.Message.Server_no_selected": "Seleziona un server",
+    "Notification.Switch.Description": "Avvisi su traffico, stato della connessione e sicurezza.",
+    "VPNError.file_writing_denied": "Permesso di scrittura file negato.",
+    "VPNError.explicitly_cancelled": "L'operazione è stata annullata.",
+    "VPNError.configurationVerificationFailed": "Non possiamo fornire i nostri servizi ora a causa di un errore interno.",
+    "Routing.Custom_Routing.create_new_rule": "Nuova regola",
+    "Routing.EmptyState.Feature1.title": "Escludi paesi",
+    "Routing.EmptyState.Feature1.description": "Escludi dalla VPN alcuni paesi e accedi direttamente ai contenuti locali",
+    "Routing.EmptyState.Feature2.title": "Indirizza il traffico",
+    "Routing.EmptyState.Feature2.description": "Fai passare il traffico di alcuni paesi dai server che scegli",
+    "Routing.EmptyState.Feature3.title": "Più regole",
+    "Routing.EmptyState.Feature3.description": "Crea tutte le regole di routing che ti servono",
+    "Routing.EmptyState.Feature4.title": "Pieno controllo",
+    "Routing.EmptyState.Feature4.description": "Scegli come instradare il traffico VPN per ogni destinazione",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title": "Monitora il traffico",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description": "Saprai sempre quanto traffico ti rimane",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.title": "Avviso immediato se la connessione cade",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.description": "Se la VPN si disconnette improvvisamente, riceverai una notifica immediata",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.title": "Ricevi aggiornamenti critici",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.description": "Non perderai patch di sicurezza né nuove funzioni",
+    "Routing.Custom_Routing.Tailor_VPN.Gift.title": {
+      "value": "%1$@ GB in regalo",
+      "comment": "%1$@ = free welcome gift GB from plans.free.welcomeGb (1).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Routing.Custom_Routing.Tailor_VPN.Gift.description": "Se attivi le notifiche ora",
+    "Routing.Custom_Routing.your_rules.main_server": "Server principale:",
+    "Routing.Custom_Routing.your_rules.bypass": "Bypass:",
+    "Routing.Custom_Routing.your_rules.direction": "Direzione:",
+    "Routing.routing.title": "Routing",
+    "RoutingOnboarding.ExcludeCountries.Description": "Il traffico locale dei paesi selezionati passa fuori dal tunnel VPN",
+    "RoutingOnboarding.DirectTraffic.Description": "Accedi ai tuoi servizi preferiti passando dal tuo paese",
+    "RoutingOnboarding.ExcludeEverything.Title": "Escludi tutto",
+    "RoutingOnboarding.ExcludeEverything.Description": "Scegli quali destinazioni passano dalla VPN",
+    "RoutingOnboarding.Button.Title": "Crea nuova regola",
+    "SelectedServer.upgradeButton.title": "Passa a Premium",
+    "NetworkError.noInternet": "Nessuna connessione Internet.",
+    "NetworkError.sslError": "Errore di connessione al server. Disconnetti la VPN",
+    "NetworkError.timeout": "La richiesta ha impiegato troppo tempo. Controlla la connessione Internet e riprova",
+    "NetworkError.unknown": "Qualcosa è andato storto",
+    "WindowAction.close.title": "Vuoi davvero uscire da Duality VPN? La connessione VPN verrà terminata.",
+    "WindowAction.close.yesButton.title": "Sì",
+    "WindowAction.close.noButton.title": "No",
+    "Referral.Title": "Invita un amico",
+    "Referral.Subtitle": "Condividi Duality VPN con i tuoi amici: quando si registrano, ricevete entrambi traffico gratuito.",
+    "Referral.Free.Title": "Consiglia l'app e ricevi",
+    "Referral.Free.GB": {
+      "value": "%1$@ GB gratis",
+      "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Referral.Share.Title": "Link da condividere",
+    "Referral.Share.ShareLink": "Condividi link",
+    "Referral.Share.ShareQR": "Condividi QR",
+    "Referral.Invited.Title": "Hai invitato",
+    "Referral.QR.Title": "Condividi codice QR",
+    "Referral.QR.Description": "Scansiona per invitare un amico",
+    "Referral.QR.ReferralLink": "Il tuo link di invito",
+    "Referral.QR.LinkCopied": "Link copiato",
+    "Referral.QR.Share": "Condividi",
+    "Referral.QR.Unavailable": "Codice QR non disponibile",
+    "Referral.QR.GenerationFailed": "Generazione codice QR non riuscita",
+    "Notification.Switch.Title": "Tieni d'occhio lo stato\ndel tuo traffico",
+    "ChangeLanguage.Arabic": "Arabo",
+    "ChangeLanguage.Armenian": "Armeno",
+    "ChangeLanguage.Greek": "Greco",
+    "ChangeLanguage.Hindi": "Hindi",
+    "ChangeLanguage.Indonesian": "Indonesiano",
+    "ChangeLanguage.Italian": "Italiano",
+    "ChangeLanguage.Kazakh": "Kazako",
+    "ChangeLanguage.Kyrgyz": "Kirghiso",
+    "ChangeLanguage.Polish": "Polacco",
+    "ChangeLanguage.Portuguese": "Portoghese",
+    "ChangeLanguage.Romanian": "Rumeno",
+    "ChangeLanguage.Turkish": "Turco",
+    "ChangeLanguage.Ukrainian": "Ucraino",
+    "ChangeLanguage.Uzbek": "Uzbeko",
+    "ChangeLanguage.Vietnamese": "Vietnamita",
+    "Paywall.Onboarding.Title": "Passa a Duality Premium",
+    "Paywall.TrafficOut.Title": "Hai esaurito il traffico gratuito",
+    "Paywall.Subtitle": "Scegli un piano. Annulla quando vuoi.",
+    "Paywall.Feature.1": "Server in tutto il mondo",
+    "Paywall.Feature.2": "Nessun limite di traffico",
+    "Paywall.Feature.3": {
+      "value": "Fino a %1$@ dispositivi",
+      "comment": "%1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "premiumDevices",
+          "type": "int"
+        }
+      ]
+    },
+    "Paywall.Feature.4": "Routing intelligente per paese",
+    "Paywall.Plan.Yearly": "Annuale",
+    "Paywall.Plan.Monthly": "Mensile",
+    "Paywall.Plan.PerYear": "all'anno",
+    "Paywall.Plan.PerMonth": "al mese",
+    "Paywall.Plan.Save": {
+      "value": "Risparmia %1$@",
+      "comment": "Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%).",
+      "parameters": [
+        {
+          "name": "percent",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.Trial.Line": {
+      "value": "%1$@ gratis, poi %2$@ %3$@",
+      "comment": "%1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store.",
+      "parameters": [
+        {
+          "name": "duration",
+          "type": "string"
+        },
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.CTA.Trial": "Prova gratis",
+    "Paywall.CTA.Subscribe": "Abbonati",
+    "Paywall.Renewal": "Rinnovo automatico. Annulla quando vuoi in Impostazioni.",
+    "Paywall.Restore": "Ripristina acquisti",
+    "Paywall.Terms": "Termini di servizio",
+    "Paywall.Privacy": "Informativa sulla privacy",
+    "SignUp.WithEmail": "Registrati con e-mail",
+    "SignUp.WithApple": "Registrati con Apple",
+    "SignUp.WithGoogle": "Registrati con Google",
+    "RecoverAccount.Resend.Prompt": "Non hai ricevuto l'e-mail?",
+    "RecoverAccount.Resend.Button": "Invia di nuovo",
+    "Dashboard.Welcome.Title": "Benvenuto su Duality VPN",
+    "Notification.Recommendation.Title": "Ti consigliamo vivamente di attivare le notifiche perché:",
+    "Dashboard.Traffic.Available": "Disponibile",
+    "Dashboard.Traffic.NextResetInDays": {
+      "value": "Prossimo reset tra {count} {count, plural, one {giorno} other {giorni}}",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.Traffic.NextResetInHours": {
+      "value": "Prossimo reset tra {count} {count, plural, one {ora} other {ore}}",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.ButtonTitle.Disconnecting": "Disconnessione in corso",
+    "Account.Subscription.Description.Status": "Stato",
+    "Account.NotVerified": "L'account non è stato verificato",
+    "CustomRouting.name.placeholder": "Inserisci il nome della regola",
+    "Routing.UnnamedRule": "Regola senza nome",
+    "Routing.EmptyList": "L'elenco è vuoto",
+    "Dashboard.ConnectedInformation.SpeedKbps": {
+      "value": "{speed} Kb/s",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "speed",
+          "type": "String"
+        }
+      ]
+    },
+    "Dashboard.ConnectedInformation.PingMs": {
+      "value": "{ping} ms",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "ping",
+          "type": "String"
+        }
+      ]
+    },
+    "NetworkError.Title": "Errore di connessione",
+    "NetworkError.invalidResponse": "Risposta del server non valida",
+    "NetworkError.unauthorized": "La funzione è disponibile solo per gli utenti autenticati",
+    "Errors.EmptySecureStorage": "Oggetto non trovato nell'archivio sicuro",
+    "Errors.EmptyServerList": "Nessun server disponibile",
+    "Errors.TrafficNotAvailable": "Il traffico VPN non è disponibile",
+    "Errors.NoVpnPrivacyPolicy": "Nessuna informativa sulla privacy VPN",
+    "PolicyAcceptance.Vpn.Title": "Accetta l'informativa sulla privacy VPN",
+    "Common.Decline": "Rifiuta",
+    "Common.Retry": "Riprova",
+    "Subscriptions.PurchasePending": "Il tuo acquisto è in elaborazione. Verrà attivato non appena il pagamento sarà confermato.",
+    "Referral.Share.InvitationTitle": "Invito a Duality VPN",
+    "Referral.Share.Subject": "Prova Duality VPN",
+    "Subscriptions.Feature.NoLogs": "Nessun log",
+    "PaywallBuilder.CTA.Trial": {
+      "value": "Prova %1$@ giorni gratis",
+      "comment": "Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale.",
+      "parameters": [
+        {
+          "name": "days",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Title": "Inserisci un codice",
+    "Code.Description": "Una chiave voucher, il codice invito di un amico o un codice promozionale: scrivilo così come l’hai ricevuto.",
+    "Code.Placeholder": "Il tuo codice",
+    "Code.Redeem": "Riscatta",
+    "Code.Voucher.Redeemed": {
+      "value": "Codice riscattato: %1$@ fino al %2$@.",
+      "comment": "Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app.",
+      "parameters": [
+        {
+          "name": "plan",
+          "type": "string"
+        },
+        {
+          "name": "date",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Referral.Applied": "Codice applicato. Il traffico bonus è stato aggiunto al tuo account.",
+    "Code.Error.NotFound": "Non abbiamo trovato questo codice. Controllalo e riprova.",
+    "Code.Error.AlreadyRedeemed": "Questo codice è già stato riscattato.",
+    "Code.Error.Unavailable": "Al momento questo codice non può essere riscattato. Resta valido: contatta l’assistenza e ti aiuteremo.",
+    "Code.Error.ActiveSubscription": "Hai già un abbonamento attivo. Conserva il codice: potrai riscattarlo quando l’abbonamento attuale sarà terminato.",
+    "Code.Error.TooManyAttempts": "Troppi tentativi. Riprova più tardi.",
+    "Code.Error.OwnCode": "Questo è il tuo codice invito. Condividilo con i tuoi amici.",
+    "Code.Error.Expired": "Questo codice è scaduto o non ha più utilizzi disponibili.",
+    "Code.Error.AlreadyUsed": "Il tuo account ha già ricevuto questo bonus.",
+    "Code.Error.UnlimitedTraffic": "Il tuo piano ha già traffico illimitato, quindi questo codice non aggiunge nulla.",
+    "Router.Title": "Configura un router",
+    "Router.Description": "Configura la VPN sul router una volta sola e tutti i dispositivi di casa la usano, anche TV e console di gioco.",
+    "Router.Supported": "Per ora funziona con i router che usano OpenWrt.",
+    "Router.Computer": "Il router si configura da un computer. Inviati il link e aprilo lì.",
+    "Router.OpenGuide": "Apri la guida",
+    "Router.SendLink": "Inviami il link"
+  }
+}

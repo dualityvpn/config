@@ -1,0 +1,488 @@
+{
+  "metadata": {
+    "language": "ky",
+    "source": "iOS Localizable.strings"
+  },
+  "strings": {
+    "Navigation.Back": "Артка",
+    "Common.Premium": "Premium",
+    "Common.Disconnected": "Ажыратылган",
+    "Common.Connected": "Туташкан",
+    "Common.Cancel": "Жокко чыгаруу",
+    "Common.Done": "Даяр",
+    "Common.Update": "Жаңылоо",
+    "Common.Delete": "Өчүрүү",
+    "Common.MB": "МБ",
+    "Common.GB": "ГБ",
+    "Common.Email": "Электрондук почта",
+    "Common.Apple": "Apple",
+    "Common.Google": "Google",
+    "Common.Continue": "Улантуу",
+    "Dashboard.ButtonTitle.Disconnect": "Ажыратуу",
+    "Dashboard.ButtonTitle.Connecting": "Туташууда",
+    "Dashboard.ButtonTitle.Connect": "Туташуу",
+    "Dashboard.ButtonTitle.Change": "Өзгөртүү",
+    "Dashboard.ButtonTitle.TryItNow": "Азыр сынап көрүңүз",
+    "Dashboard.ButtonTitle.Settings": "Учурдагы эреже параметрлери",
+    "Dashboard.Traffic.Used": "Колдонулду",
+    "Dashboard.Traffic.NextReset": "Кийинки калыбына келтирүүгө чейин",
+    "Dashboard.Traffic.NextReset.Days": "Күн",
+    "Dashboard.Traffic.NextReset.Today": "Кийинки калыбына келтирүү бүгүн",
+    "Dashboard.ConnectedInformation.MBS": "Мб/с",
+    "Dashboard.ConnectedInformation.Speed": "Ылдамдык",
+    "Dashboard.ConnectedInformation.Ms": "мс",
+    "Dashboard.ConnectedInformation.Ping": "Пинг",
+    "Dashboard.LimitExhausted.Title": "Чек түгөндү",
+    "Dashboard.LimitExhausted.Description": "Акысыз трафик түгөндү. Ал кийинки калыбына келтирүүдө кайра берилет же трафик лимити жок Premium алыңыз.",
+    "Dashboard.LimitExhausted.Button.Title": "Premium-га өтүү",
+    "ClientVersion.alert.title": "Колдонмо версияңыз эскирген.\nЖаңылаңыз.",
+    "Menu.exit": "Чыгуу",
+    "SignIn.Welcome": "Кош келдиңиз",
+    "SignIn.Welcome.Subtitle": "Duality VPN-ге кириңиз",
+    "SignIn.NoAccount.Prompt": "Аккаунтуңуз жокпу?",
+    "SignIn.NoAccount.SignUp": "Катталуу",
+    "SignIn.ForgotPassword": "Сырсөздү унуттуңузбу?",
+    "SignIn.TitleButton": "Кирүү",
+    "SigIn.Or": "Же",
+    "SigIn.Continue": "Бул менен улантуу",
+    "SignUp.Welcome": "Кош келдиңиз",
+    "SignUp.Subtitle": "Duality VPN-ди колдонуу үчүн аккаунт түзүңүз.",
+    "SignUp.Registration.Welcome": "Катталуу",
+    "SignUp.Account.Prompt": "Аккаунтуңуз барбы?",
+    "SignUp.Account.SignIn": "Кирүү",
+    "SignUp.Registration.ToC": {
+      "value": "%1$@га макулмун: кызматты колдонгон өлкөнүн мыйзамдарын бузбайм жана кызмат үчүн төлөйм.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.PrivacyPolicy": "Купуялык саясаты",
+    "SignUp.Registration.Privacy": {
+      "value": "%1$@на макулмун.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.BandwidthPolicy": "Өткөрүү жөндөмдүүлүгүн чогултуу саясаты",
+    "SignUp.Registration.Bandwidth": {
+      "value": "%1$@на макулмун: бул маалыматтар кызматты жана тармакты жакшыртуу үчүн чогултулат.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.TitleButton": "Катталуу",
+    "PolicyAcceptance.Button.accept": "Кабыл алуу",
+    "PolicyAcceptance.Success.title": "Бардык саясаттар кабыл алынды",
+    "PolicyAcceptance.Success.subtitle": "Биздин саясаттарды кабыл алганыңыз үчүн рахмат. Кызматты колдонууну улантсаңыз болот.",
+    "PolicyAcceptance.Error.title": "Саясаттар кабыл алынган жок",
+    "PolicyAcceptance.Error.description": "Кызматты колдонуу үчүн бардык саясаттарды кабыл алуу керек.",
+    "RecoverAccount.Welcome": "Сырсөздү калыбына келтирүү",
+    "RecoverAccount.Prompt": "Электрондук почта дарегиңизди киргизиңиз, биз сизге сырсөздү калыбына келтирүү шилтемесин жөнөтөбүз",
+    "RecoverAccount.TitleButton": "Сырсөздү калыбына келтирүү",
+    "RecoverAccount.Success.Title": "Биз сизге сырсөздү өзгөртө турган шилтемени жөнөтөбүз.",
+    "Fields.Email.Title": "Электрондук почтаңыз",
+    "Fields.Password.Title": "Сырсөзүңүз",
+    "Fields.Password_Confirm.Title": "Сырсөздү кайталаңыз",
+    "FieldsErrors.Email.IsEmpty": "Электрондук почта дарегин киргизиңиз",
+    "FieldsErrors.Email.RegexFailed": "Жарактуу электрондук почта дарегин киргизиңиз",
+    "FieldsErrors.Password.IsEmpty": "Сырсөздү киргизиңиз",
+    "FieldsErrors.Password.TooLowPrivacy": "Сырсөз кеминде 8 белгиден турушу керек",
+    "FieldsErrors.Password.PasswordsDontMatch": "Сырсөздөр дал келген жок",
+    "FieldsErrors.Password.TooLong": "Сырсөз өтө узун",
+    "Settings.Title": "Параметрлер",
+    "Settings.Profile_Section": "Профиль параметрлери",
+    "Settings.Notifications": "Билдирмелер",
+    "Settings.SelectServer": "Сервер тандоо",
+    "Settings.Subscriptions": "Жазылуулар",
+    "Settings.About_Section": "Колдонмо жөнүндө",
+    "Settings.PrivacyPolicy": "Купуялык саясаты",
+    "Settings.TermsOfService": "Шарттар жана талаптар",
+    "Settings.RateUs": "Бизди баалаңыз",
+    "Settings.New": "Жаңы",
+    "Settings.KillSwitch.Title": "Kill switch",
+    "Settings.KillSwitch.Description": "VPN күйүп турганда, байланыш үзүлсө да, VPN'ден тышкаркы бардык трафикти бөгөттөйт. Жергиликтүү тармактагы түзмөктөр жеткиликтүү бойдон калат.",
+    "Settings.KillSwitch.SystemDescription": "Android VPN'ден тышкаркы трафикти системанын VPN параметрлеринде Duality VPN үчүн «Дайыма күйүк VPN» жана «VPN'сиз туташууларды бөгөттөө» күйгүзүлгөндө гана бөгөттөйт.",
+    "ChangeEmail.Title": "Электрондук почтаны өзгөртүү",
+    "ChangeEmail.Alert.EmailHadChanged.title": "Электрондук почта дарегиңиз ийгиликтүү өзгөрдү",
+    "ChangePassword.Title": "Сырсөздү өзгөртүү",
+    "ChangePassword.NewPassword": "Жаңы сырсөз",
+    "ChangePassword.RepeatPassword": "Жаңы сырсөздү кайталаңыз",
+    "ChangePassword.Alert.PasswordHadChanged.title": "Сырсөзүңүз ийгиликтүү өзгөртүлдү",
+    "Account.Title": "Менин аккаунтум",
+    "Account.Change_Password": "Сырсөздү өзгөртүү",
+    "Account.Delete_Account": "Аккаунтту өчүрүү",
+    "Account.Restore_Purchases": "Сатып алууларды калыбына келтирүү",
+    "Account.Your_New_Email": "Жаңы электрондук почтаңыз",
+    "Account.Your_Current_Password": "Учурдагы сырсөзүңүз",
+    "Account.LogoutAlert.Title": "Чыгууну ырастайсызбы?",
+    "Account.LogoutAlert.Buttons.logout": "Чыгуу",
+    "Account.DeleteAlert.Title": "Аккаунтту өчүрүү",
+    "Account.DeleteAlert.Description": "Чындап эле аккаунтуңузду өчүргүңүз келеби?",
+    "Account.RestoreAlert.Title": "Сатып алуулар ийгиликтүү калыбына келтирилди",
+    "Account.Subscription.SubscriptionType.Free": "Акысыз",
+    "Account.Subscription.SubscriptionType.Basic": "Негизги",
+    "Account.Subscription.Description.SubscriptionPlan": "Тариф",
+    "Account.Subscription.Description.Package": "Пакет",
+    "Account.Subscription.Description.NextReset": "Кийинки калыбына келтирүү",
+    "Account.Subscription.Description.Remaining": "Калды",
+    "Account.Subscription.Description.RenewalDate": "Жаңыртуу күнү",
+    "Account.Subscription.Button.Premium": "Premium-ду сынап көрүү",
+    "ChangeLanguage.Title": "Тил",
+    "ChangeLanguage.English": "Англисче",
+    "ChangeLanguage.Spanish": "Испанча",
+    "ChangeLanguage.French": "Французча",
+    "ChangeLanguage.German": "Немисче",
+    "ChangeLanguage.Japanese": "Жапонча",
+    "ChangeLanguage.Russian": "Орусча",
+    "ChangeLanguage.RestartRequired.Title": "Кайра ишке киргизүү талап кылынат",
+    "ChangeLanguage.RestartRequired.Message": "%@ тилин колдонуу үчүн колдонмо кайра ишке киргизилиши керек. Азыр кайра ишке киргизесизби?",
+    "ChangeLanguage.RestartRequired.RestartNow": "Азыр кайра ишке киргизүү",
+    "Network.title": "Тармак",
+    "Network.Routing.Title": "Учурдагы өлкөмдөгү трафикти VPN аркылуу багыттабоо",
+    "Network.Routing.Description": "Күйгүзүлгөндө, азыркы өлкөңүздөгү сайттарга жана кызматтарга баруучу трафик VPN аркылуу өтпөйт. Жергиликтүү кызматтар тезирээк ачылат, ал эми башка өлкөлөргө баруучу трафик мурдагыдай эле VPN аркылуу өтөт.",
+    "Network.CustomRouting.Title": "Ыңгайлаштырылган багыттоо",
+    "Network.CustomRouting.Description": "Кайсы трафик VPN аркылуу өтөрүн тандаңыз",
+    "CustomRouting.name.title": "Аталышы",
+    "CustomRouting.mainServer.title": "Негизги сервер",
+    "CustomRouting.mainServer.description": "Демейки шлюз серверин тандаңыз",
+    "CustomRouting.mainServer.toast.description": "Демейки сервер тандооңуз дайындарды өткөрүү үчүн негизги байланышты аныктайт.",
+    "CustomRouting.mainServer.excludeAll.title": "Бардыгын чыгаруу",
+    "CustomRouting.title": "Эреже түзүү",
+    "CustomRouting.FirstStep.Title": "Кадамдап",
+    "CustomRouting.FirstStep.Description": "Эреже түзгөндө талааларды кадам-кадам толтурууну сунуштайбыз — ат жана негизги сервер менен баштаңыз, андан кийин ирети менен улантыңыз",
+    "CustomRouting.settings.Button": "Параметрлер",
+    "CustomRouting.bypass.title": "Айланып өтүү",
+    "CustomRouting.bypass.description": "VPN аркылуу багытталбай турган өлкөлөрдү тандаңыз",
+    "CustomRouting.exclusion.toast.description": "«Айланып өтүү» функциясы менен трафиги VPN-ди айланып өтүп түз кетчү өлкөлөрдү тандай аласыз",
+    "CustomRouting.direction.title": "Багыт",
+    "CustomRouting.direction.description": "«Багыт» функциясы менен белгилүү өлкөлөрдү жана алардын трафиги үчүн серверлерди тандай аласыз",
+    "CustomRouting.direction.toast.description": "Максаттуу өлкөнү жана анын дайындалган шлюзун тандоо менен өзүңүздүн гео эрежелериңизди түзүңүз",
+    "CustomRouting.addAnotherButton.title": "Дагы бирин кошуу",
+    "CustomRouting.saveButton.title": "Өзгөртүүлөрдү сактоо",
+    "CustomRouting.createButton.title": "Түзүү",
+    "CustomRouting.selectedCountry": "Өлкөнү тандаңыз",
+    "CustomRouting.selectedServer": "Серверди тандаңыз",
+    "CustomRouting.allcountry": "Бардык өлкөлөр",
+    "CustomRouting.rule": "Эреже",
+    "Subscriptions.title": "Тарифтер",
+    "Subscriptions.Free.RenewalDate": "Жаңыртуу күнү:",
+    "Subscriptions.Free.ActiveUntil": "Активдүү:",
+    "Subscriptions.Free.LifetimeSubscription": "Өмүр бою жазылуу:",
+    "Subscriptions.button.title": "Сатып алуу",
+    "Subscriptions.Subscriptions.title": "Жазылуу",
+    "Subscriptions.Basic.description": "Дүйнө жүзүндөгү серверлерге кирүү",
+    "Subscriptions.Basic.description2": "Чексиз ылдамдык",
+    "Subscriptions.Basic.description3": "1 серверде чектелген колдонуучулар саны",
+    "Subscriptions.Premium.description": "Бардык негизги функциялар",
+    "Subscriptions.Premium.description3": "GeoIP багыттоо",
+    "Subscriptions.Monthly.label": "айына",
+    "Subscriptions.Yearly.label": "жылына",
+    "Subscriptions.Segment.monthly": "Айлык",
+    "Subscriptions.Segment.yearly": "Жылдык",
+    "Subscriptions.Package.Unlimited": {
+      "value": "Чексиз трафик",
+      "comment": "Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited)."
+    },
+    "Subscriptions.Feature.UpTo": {
+      "value": "%1$@ түзмөккө чейин",
+      "comment": "%1$@ = maxDevices from plans (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "count",
+          "type": "int"
+        }
+      ]
+    },
+    "Subscriptions.RenewalTerms": {
+      "value": "%1$@ %2$@, автоматтык түрдө узартылат. Параметрлерден каалаган убакта жокко чыгарсаңыз болот.",
+      "comment": "%1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label.",
+      "parameters": [
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Debug.appVersion": "Колдонмо версиясы",
+    "Debug.buildNumber": "Build номери",
+    "Biometric.buttonTitle.logout": "Толук чыгуу",
+    "subscription.error_network": {
+      "value": "Тармак катасы келип чыкты. Байланышыңызды текшериңиз.",
+      "comment": "Subscription error messages"
+    },
+    "subscription.error_server": "Сервер катасы келип чыкты. Кийинчерээк аракет кылыңыз.",
+    "subscription.error_invalid_product": "Продукт маалыматы туура эмес.",
+    "subscription.error_payment_failed": "Төлөм ишке ашпады. Кайра аракет кылыңыз.",
+    "subscription.error_validation_failed": "Текшерүү ишке ашпады. Маалыматыңызды текшериңиз.",
+    "subscription.error_product_fetch_failed": "Продукт маалыматын алуу мүмкүн эмес.",
+    "subscription.error_restore_purchases_failed": "Мурунку сатып алууларды калыбына келтирүү ишке ашпады.",
+    "Notification.Title": "Duality VPN",
+    "Notification.Message.Server_no_selected": "Сервер тандаңыз",
+    "Notification.Switch.Description": "Трафикти колдонуу, байланыш абалы жана маанилүү коопсуздук эскертүүлөрү тууралуу убагында кабар алыңыз.",
+    "VPNError.file_writing_denied": "Файл жазуу уруксаты четке кагылды.",
+    "VPNError.explicitly_cancelled": "Иш-аракет жокко чыгарылды.",
+    "VPNError.configurationVerificationFailed": "Ички катадан улам учурда кызматтарыбызды бере албайбыз.",
+    "Routing.Custom_Routing.create_new_rule": "Жаңы түзүү",
+    "Routing.EmptyState.Feature1.title": "Өлкөлөрдү чыгаруу",
+    "Routing.EmptyState.Feature1.description": "Жергиликтүү мазмунга түз кирүү үчүн белгилүү өлкөлөр үчүн VPN-ди айланып өтүү",
+    "Routing.EmptyState.Feature2.title": "Түз трафик",
+    "Routing.EmptyState.Feature2.description": "Оптималдаштырылган кирүү үчүн белгилүү өлкөлөрдү тандалган серверлер аркылуу багыттаңыз",
+    "Routing.EmptyState.Feature3.title": "Бир нече эреже",
+    "Routing.EmptyState.Feature3.description": "Ар кандай муктаждыктар үчүн чексиз ыңгайлаштырылган багыттоо конфигурацияларын түзүңүз",
+    "Routing.EmptyState.Feature4.title": "Толук көзөмөл",
+    "Routing.EmptyState.Feature4.description": "VPN трафигиңиз ар бир дайындалган орунга кантип багытталганын башкарыңыз",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title": "Трафикти көзөмөлдөө",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description": "Канча трафик калганын дайыма билесиз",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.title": "Каталар жөнүндө дароо билиңиз",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.description": "Эгер VPN кокусунан ажыраса, дароо эскертүү аласыз",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.title": "Маанилүү жаңылоолорду алыңыз",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.description": "Коопсуздук оңдоолорун жана жаңы функцияларды өткөрүп жибербейсиз",
+    "Routing.Custom_Routing.Tailor_VPN.Gift.title": {
+      "value": "Белек катары %1$@ГБ",
+      "comment": "%1$@ = free welcome gift GB from plans.free.welcomeGb (1).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Routing.Custom_Routing.Tailor_VPN.Gift.description": "Эгер билдирмелерди азыр иштетсеңиз",
+    "Routing.Custom_Routing.your_rules.main_server": "Негизги сервер:",
+    "Routing.Custom_Routing.your_rules.bypass": "Айланып өтүү:",
+    "Routing.Custom_Routing.your_rules.direction": "Багыт:",
+    "Routing.routing.title": "Багыттоо",
+    "RoutingOnboarding.ExcludeCountries.Description": "Тандалган өлкөлөрдөн жергиликтүү трафик VPN туннелинен сыртка чыгат",
+    "RoutingOnboarding.DirectTraffic.Description": "Сүйүктүү онлайн ресурстарыңызды өз өлкөңүз аркылуу багыттоо менен жакындатыңыз",
+    "RoutingOnboarding.ExcludeEverything.Title": "Бардыгын чыгаруу",
+    "RoutingOnboarding.ExcludeEverything.Description": "Кайсы багыттар VPN-ди колдонорун ыңгайлаштырыңыз",
+    "RoutingOnboarding.Button.Title": "Жаңы эреже түзүү",
+    "SelectedServer.upgradeButton.title": "Premium-га өтүү",
+    "NetworkError.noInternet": "Интернет байланышы жок.",
+    "NetworkError.sslError": "Сервер байланыш катасы, VPN-ди ажыратыңыз",
+    "NetworkError.timeout": "Сурам өтө көп убакыт алды. Интернет байланышыңызды текшерип кайра аракет кылыңыз",
+    "NetworkError.unknown": "Бирдеме туура эмес болду",
+    "WindowAction.close.title": "Чындап Duality VPN-ден чыккыңыз келеби? VPN байланышы токтотулат.",
+    "WindowAction.close.yesButton.title": "Ооба",
+    "WindowAction.close.noButton.title": "Жок",
+    "Referral.Title": "Дос сунуштоо",
+    "Referral.Subtitle": "Duality VPN-ди досторуңуз менен бөлүшүңүз, алар катталганда экөөңүз тең акысыз трафик аласыз.",
+    "Referral.Free.Title": "Колдонмону сунуштаңыз жана алыңыз",
+    "Referral.Free.GB": {
+      "value": "Акысыз %1$@ ГБ",
+      "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Referral.Share.Title": "Бөлүшүү шилтемелери",
+    "Referral.Share.ShareLink": "Шилтемени бөлүшүү",
+    "Referral.Share.ShareQR": "QR-ды бөлүшүү",
+    "Referral.Invited.Title": "Сиз чакырдыңыз",
+    "Referral.QR.Title": "QR кодду бөлүшүү",
+    "Referral.QR.Description": "Дос сунуштоо үчүн скандаңыз",
+    "Referral.QR.ReferralLink": "Сиздин сунуш шилтемеңиз",
+    "Referral.QR.LinkCopied": "Шилтеме көчүрүлдү",
+    "Referral.QR.Share": "Бөлүшүү",
+    "Referral.QR.Unavailable": "QR код жеткиликсиз",
+    "Referral.QR.GenerationFailed": "QR код түзүү ишке ашпады",
+    "Notification.Switch.Title": "Трафик абалыңыз тууралуу\nмаалыматтуу болуңуз",
+    "ChangeLanguage.Arabic": "Арабча",
+    "ChangeLanguage.Armenian": "Армянча",
+    "ChangeLanguage.Greek": "Грекче",
+    "ChangeLanguage.Hindi": "Хинди",
+    "ChangeLanguage.Indonesian": "Индонезияча",
+    "ChangeLanguage.Italian": "Италянча",
+    "ChangeLanguage.Kazakh": "Казакча",
+    "ChangeLanguage.Kyrgyz": "Кыргызча",
+    "ChangeLanguage.Polish": "Полякча",
+    "ChangeLanguage.Portuguese": "Португалча",
+    "ChangeLanguage.Romanian": "Румынча",
+    "ChangeLanguage.Turkish": "Түркчө",
+    "ChangeLanguage.Ukrainian": "Украинче",
+    "ChangeLanguage.Uzbek": "Өзбекче",
+    "ChangeLanguage.Vietnamese": "Вьетнамча",
+    "Paywall.Onboarding.Title": "Duality Premium алыңыз",
+    "Paywall.TrafficOut.Title": "Акысыз трафик түгөндү",
+    "Paywall.Subtitle": "Тарифти тандаңыз. Каалаган убакта жокко чыгарсаңыз болот.",
+    "Paywall.Feature.1": "Дүйнө жүзүндөгү серверлер",
+    "Paywall.Feature.2": "Трафик лимити жок",
+    "Paywall.Feature.3": {
+      "value": "%1$@ түзмөккө чейин",
+      "comment": "%1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "premiumDevices",
+          "type": "int"
+        }
+      ]
+    },
+    "Paywall.Feature.4": "Өлкөлөр боюнча акылдуу багыттоо",
+    "Paywall.Plan.Yearly": "Жылдык",
+    "Paywall.Plan.Monthly": "Айлык",
+    "Paywall.Plan.PerYear": "жылына",
+    "Paywall.Plan.PerMonth": "айына",
+    "Paywall.Plan.Save": {
+      "value": "%1$@ үнөмдөө",
+      "comment": "Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%).",
+      "parameters": [
+        {
+          "name": "percent",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.Trial.Line": {
+      "value": "%1$@ акысыз, андан кийин %3$@ %2$@",
+      "comment": "%1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store.",
+      "parameters": [
+        {
+          "name": "duration",
+          "type": "string"
+        },
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.CTA.Trial": "Акысыз сынап көрүү",
+    "Paywall.CTA.Subscribe": "Жазылуу",
+    "Paywall.Renewal": "Автоматтык түрдө узартылат. Параметрлерден каалаган убакта жокко чыгарсаңыз болот.",
+    "Paywall.Restore": "Сатып алууларды калыбына келтирүү",
+    "Paywall.Terms": "Шарттар жана талаптар",
+    "Paywall.Privacy": "Купуялык саясаты",
+    "SignUp.WithEmail": "Электрондук почта менен катталуу",
+    "SignUp.WithApple": "Apple аркылуу катталуу",
+    "SignUp.WithGoogle": "Google аркылуу катталуу",
+    "RecoverAccount.Resend.Prompt": "Кат келген жокпу?",
+    "RecoverAccount.Resend.Button": "Кайра жөнөтүү",
+    "Dashboard.Welcome.Title": "Duality VPN-ге кош келдиңиз",
+    "Notification.Recommendation.Title": "Билдирмелерди иштетүүнү сунуштайбыз, анткени:",
+    "Dashboard.Traffic.Available": "Жеткиликтүү",
+    "Dashboard.Traffic.NextResetInDays": {
+      "value": "Кийинки калыбына келтирүү {count} {count, plural, one {күндөн} other {күндөн}} кийин",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.Traffic.NextResetInHours": {
+      "value": "Кийинки калыбына келтирүү {count} {count, plural, one {сааттан} other {сааттан}} кийин",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.ButtonTitle.Disconnecting": "Ажыратылууда",
+    "Account.Subscription.Description.Status": "Абалы",
+    "Account.NotVerified": "Аккаунт ырасталган эмес",
+    "CustomRouting.name.placeholder": "Эреженин атын киргизиңиз",
+    "Routing.UnnamedRule": "Аталышы жок эреже",
+    "Routing.EmptyList": "Тизме бош",
+    "Dashboard.ConnectedInformation.SpeedKbps": {
+      "value": "{speed} Кб/с",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "speed",
+          "type": "String"
+        }
+      ]
+    },
+    "Dashboard.ConnectedInformation.PingMs": {
+      "value": "{ping} мс",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "ping",
+          "type": "String"
+        }
+      ]
+    },
+    "NetworkError.Title": "Туташуу катасы",
+    "NetworkError.invalidResponse": "Сервердин жообу туура эмес",
+    "NetworkError.unauthorized": "Бул ыкма авторизацияланган колдонуучуларга гана жеткиликтүү",
+    "Errors.EmptySecureStorage": "Корголгон сактагычтан объект табылган жок",
+    "Errors.EmptyServerList": "Жеткиликтүү серверлер табылган жок",
+    "Errors.TrafficNotAvailable": "VPN трафиги жеткиликсиз",
+    "Errors.NoVpnPrivacyPolicy": "VPN купуялык саясаты жок",
+    "PolicyAcceptance.Vpn.Title": "VPN купуялык саясатын кабыл алуу",
+    "Common.Decline": "Четке кагуу",
+    "Common.Retry": "Кайталоо",
+    "Subscriptions.PurchasePending": "Сатып алууңуз иштетилүүдө. Төлөм ырасталгандан кийин ал иштетилет.",
+    "Referral.Share.InvitationTitle": "Duality VPN-ге чакыруу",
+    "Referral.Share.Subject": "Duality VPN-ди сынап көрүңүз",
+    "Subscriptions.Feature.NoLogs": "Логсуз",
+    "PaywallBuilder.CTA.Trial": {
+      "value": "%1$@ күн акысыз",
+      "comment": "Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale.",
+      "parameters": [
+        {
+          "name": "days",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Title": "Кодду киргизүү",
+    "Code.Description": "Ваучер ачкычы, досуңуздун реферал коду же промокод: аны алган түрүндө киргизиңиз.",
+    "Code.Placeholder": "Сиздин кодуңуз",
+    "Code.Redeem": "Активдештирүү",
+    "Code.Voucher.Redeemed": {
+      "value": "Код активдештирилди: %1$@, %2$@ чейин.",
+      "comment": "Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app.",
+      "parameters": [
+        {
+          "name": "plan",
+          "type": "string"
+        },
+        {
+          "name": "date",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Referral.Applied": "Код колдонулду. Бонус трафик аккаунтуңузга кошулду.",
+    "Code.Error.NotFound": "Мындай код табылган жок. Текшерип, кайра аракет кылыңыз.",
+    "Code.Error.AlreadyRedeemed": "Бул код мурун эле активдештирилген.",
+    "Code.Error.Unavailable": "Бул кодду азыр активдештирүү мүмкүн эмес. Ал жарактуу бойдон калат: колдоо кызматына жазыңыз, биз жардам беребиз.",
+    "Code.Error.ActiveSubscription": "Сизде активдүү жазылуу бар. Кодду сактап коюңуз: учурдагы жазылуу бүткөндөн кийин аны активдештире аласыз.",
+    "Code.Error.TooManyAttempts": "Аракет өтө көп болду. Кийинчерээк кайра аракет кылыңыз.",
+    "Code.Error.OwnCode": "Бул сиздин өзүңүздүн реферал кодуңуз. Аны досторуңуз менен бөлүшүңүз.",
+    "Code.Error.Expired": "Бул коддун мөөнөтү бүткөн же колдонуу лимити түгөнгөн.",
+    "Code.Error.AlreadyUsed": "Аккаунтуңуз бул бонусту мурун эле алган.",
+    "Code.Error.UnlimitedTraffic": "Тарифиңизде трафик чексиз, ошондуктан бул код эч нерсе кошпойт.",
+    "Router.Title": "Роутерди орнотуу",
+    "Router.Description": "VPN'ди роутерге бир жолу орнотуңуз, ошондо үйдөгү бардык түзмөктөр, анын ичинде телевизорлор жана оюн консолдору, ал аркылуу иштейт.",
+    "Router.Supported": "Азырынча OpenWrt орнотулган роутерлер менен иштейт.",
+    "Router.Computer": "Роутер компьютерден орнотулат. Шилтемени өзүңүзгө жөнөтүп, аны ошол жерден ачыңыз.",
+    "Router.OpenGuide": "Нускаманы ачуу",
+    "Router.SendLink": "Шилтемени өзүмө жөнөтүү"
+  }
+}
