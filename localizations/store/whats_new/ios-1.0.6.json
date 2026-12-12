@@ -1,0 +1,12 @@
+{
+  "description": "iOS 1.0.6",
+  "texts": {
+    "en-GB": "Version 1.0.6 — Improved connection stability and faster server switching. Performance optimizations for smoother browsing. Enhanced split tunneling reliability. Minor bug fixes.",
+    "en-US": "Version 1.0.6 — Improved connection stability and faster server switching. Performance optimizations for smoother browsing. Enhanced split tunneling reliability. Minor bug fixes.",
+    "es-ES": "Versión 1.0.6 — Estabilidad de conexión mejorada y cambio de servidor más rápido. Optimizaciones de rendimiento para una navegación más fluida. Mayor fiabilidad del túnel dividido. Correcciones menores.",
+    "fr-FR": "Version 1.0.6 — Stabilité de connexion améliorée et changement de serveur plus rapide. Optimisations de performance pour une navigation plus fluide. Fiabilité accrue du tunneling fractionné. Corrections mineures.",
+    "de-DE": "Version 1.0.6 — Verbesserte Verbindungsstabilität und schnellerer Serverwechsel. Leistungsoptimierungen für flüssigeres Surfen. Erhöhte Split-Tunneling-Zuverlässigkeit. Kleinere Fehlerbehebungen.",
+    "ru": "Версия 1.0.6 — Улучшена стабильность соединения и ускорено переключение серверов. Оптимизация производительности для более плавного сёрфинга. Повышена надёжность раздельного туннелирования. Мелкие исправления.",
+    "ja": "バージョン1.0.6 — 接続の安定性向上とサーバー切り替えの高速化。よりスムーズなブラウジングのためのパフォーマンス最適化。スプリットトンネリングの信頼性強化。軽微なバグ修正。"
+  }
+}

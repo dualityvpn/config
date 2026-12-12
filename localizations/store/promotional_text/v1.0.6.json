@@ -1,0 +1,12 @@
+{
+  "description": "Promotional text pushed with iOS 1.0.6",
+  "texts": {
+    "en-GB": "Blazing-fast VPN with split tunneling & zero logs. Browse privately. Protect {premiumDevices} devices — try Premium free for 7 days.",
+    "en-US": "Blazing-fast VPN with split tunneling & zero logs. Browse privately. Protect {premiumDevices} devices — try Premium free for 7 days.",
+    "es-ES": "VPN ultrarrápido con túnel dividido y cero registros. Navega en privado. Protege {premiumDevices} dispositivos — prueba Premium gratis 7 días.",
+    "fr-FR": "VPN ultra-rapide avec tunneling fractionné et zéro log. Naviguez en privé. Protégez {premiumDevices} appareils — essai Premium gratuit 7 jours.",
+    "de-DE": "Blitzschnelles VPN mit Split-Tunneling & null Protokollierung. Privat surfen. {premiumDevices} Geräte schützen — Premium 7 Tage gratis testen.",
+    "ru": "Быстрый VPN с раздельным туннелированием и без логов. Приватный сёрфинг. Защита {premiumDevices} устройств — Premium 7 дней бесплатно.",
+    "ja": "超高速VPN。スプリットトンネリング、ゼロログで安心。プライベートに閲覧。{premiumDevices}台保護 — Premium7日間無料お試し。"
+  }
+}

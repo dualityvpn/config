@@ -1,0 +1,73 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Localization Strings",
+  "description": "The only version is the package version in package.json; data files carry no `version` or `lastUpdated` of their own (rejected here). Every locale has every key, so there is no `fallback` locale (rejected here).",
+  "type": "object",
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "version": false,
+        "lastUpdated": false,
+        "language": {
+          "type": "string",
+          "pattern": "^[a-z]{2}$",
+          "description": "ISO 639-1 two-letter language code"
+        },
+        "fallback": false,
+        "source": {
+          "type": "string",
+          "description": "Source of the localizations (e.g., 'iOS Localizable.strings')"
+        }
+      },
+      "required": ["language"]
+    },
+    "strings": {
+      "type": "object",
+      "patternProperties": {
+        "^[A-Za-z0-9._-]+$": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "Simple string value"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string",
+                  "description": "The localized string value"
+                },
+                "comment": {
+                  "type": "string",
+                  "description": "Developer comment explaining context or usage"
+                },
+                "parameters": {
+                  "type": "array",
+                  "description": "Parameters that can be interpolated into the string",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string",
+                        "description": "Parameter name"
+                      },
+                      "type": {
+                        "type": "string",
+                        "enum": ["string", "int", "float", "date"],
+                        "description": "Parameter type"
+                      }
+                    },
+                    "required": ["name", "type"]
+                  }
+                }
+              },
+              "required": ["value"]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "required": ["metadata", "strings"]
+}

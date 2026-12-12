@@ -1,0 +1,26 @@
+{
+  "description": "iOS 1.0.10: stability only, the standard App Store phrase in each store locale.",
+  "texts": {
+    "en-US": "Bug fixes and stability improvements.",
+    "en-GB": "Bug fixes and stability improvements.",
+    "ar-SA": "إصلاحات للأخطاء وتحسينات في الثبات.",
+    "de-DE": "Fehlerbehebungen und Stabilitätsverbesserungen.",
+    "el": "Διορθώσεις σφαλμάτων και βελτιώσεις σταθερότητας.",
+    "es-ES": "Correcciones de errores y mejoras de estabilidad.",
+    "es-MX": "Correcciones de errores y mejoras de estabilidad.",
+    "fr-CA": "Corrections de bogues et améliorations de la stabilité.",
+    "fr-FR": "Corrections de bugs et améliorations de la stabilité.",
+    "hi": "बग फिक्स और स्थिरता में सुधार।",
+    "id": "Perbaikan bug dan peningkatan stabilitas.",
+    "it": "Correzioni di bug e miglioramenti della stabilità.",
+    "ja": "バグの修正と安定性の向上。",
+    "pl": "Poprawki błędów i ulepszenia stabilności.",
+    "pt-BR": "Correções de bugs e melhorias de estabilidade.",
+    "pt-PT": "Correções de erros e melhorias de estabilidade.",
+    "ro": "Remedieri de erori și îmbunătățiri de stabilitate.",
+    "ru": "Исправления ошибок и улучшения стабильности.",
+    "tr": "Hata düzeltmeleri ve kararlılık iyileştirmeleri.",
+    "uk": "Виправлення помилок і покращення стабільності.",
+    "vi": "Sửa lỗi và cải thiện độ ổn định."
+  }
+}

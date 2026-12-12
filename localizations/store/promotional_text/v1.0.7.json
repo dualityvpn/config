@@ -1,0 +1,26 @@
+{
+  "description": "Promotional text shared by iOS 1.0.7 / macOS 1.1.3",
+  "texts": {
+    "en-US": "Lightning-fast VPN with split tunneling & zero logs. Browse privately. {premiumDevices} devices included — try Premium free for 7 days.",
+    "en-GB": "Lightning-fast VPN with split tunnelling & zero logs. Browse privately. {premiumDevices} devices included — try Premium free for 7 days.",
+    "es-ES": "VPN ultrarrápido con túnel dividido y cero registros. Navega en privado. {premiumDevices} dispositivos — prueba Premium gratis 7 días.",
+    "es-MX": "VPN ultrarrápido con túnel dividido y cero registros. Navega en privado. {premiumDevices} dispositivos — prueba Premium gratis 7 días.",
+    "fr-FR": "VPN ultra-rapide : tunneling fractionné, zéro log. Naviguez en privé. {premiumDevices} appareils — essai Premium gratuit 7 jours.",
+    "fr-CA": "VPN ultra-rapide : tunnel fractionné, zéro journal. Naviguez en privé. {premiumDevices} appareils — essai Premium 7 jours gratuit.",
+    "de-DE": "Blitzschneller VPN mit Split-Tunneling & null Logs. Privat surfen. {premiumDevices} Geräte inklusive — Premium 7 Tage gratis testen.",
+    "it": "VPN fulmineo con split tunneling e zero log. Navigazione privata. {premiumDevices} dispositivi — prova Premium gratis per 7 giorni.",
+    "pt-BR": "VPN ultrarrápido com túnel dividido e zero logs. Navegue com privacidade. {premiumDevices} dispositivos — teste o Premium grátis por 7 dias.",
+    "pt-PT": "VPN ultrarrápido com túnel dividido e zero registos. Navegue em privado. {premiumDevices} dispositivos — Premium grátis 7 dias.",
+    "ru": "Молниеносный VPN: раздельный туннель, без логов. Приватный сёрфинг. {premiumDevices} устройств — Premium 7 дней бесплатно.",
+    "uk": "Блискавичний VPN: роздільний тунель, без логів. Приватний серфінг. {premiumDevices} пристроїв — Premium 7 днів безкоштовно.",
+    "pl": "Błyskawiczny VPN ze split tunnelingiem i zero logów. Surfuj prywatnie. {premiumDevices} urządzeń — Premium gratis 7 dni.",
+    "tr": "Şimşek hızında VPN: bölünmüş tünel, sıfır kayıt. Gizlice gez. {premiumDevices} cihaz — Premium 7 gün ücretsiz dene.",
+    "ja": "超高速VPN。スプリットトンネリング、ゼロログ。プライベートに閲覧。{premiumDevices}台対応 — Premium 7日間無料お試し。",
+    "ar-SA": "VPN فائق السرعة مع النفق المنقسم وبدون سجلات. تصفح خاص. {premiumDevices} أجهزة — جرّب Premium مجانًا 7 أيام.",
+    "hi": "बिजली-तेज़ VPN: स्प्लिट टनलिंग, ज़ीरो लॉग्स। निजी ब्राउज़िंग। {premiumDevices} डिवाइस — Premium 7 दिन फ्री ट्रायल।",
+    "id": "VPN super cepat: split tunneling, tanpa log. Jelajah privat. {premiumDevices} perangkat — coba Premium gratis 7 hari.",
+    "vi": "VPN siêu tốc: chia luồng, không nhật ký. Lướt riêng tư. {premiumDevices} thiết bị — dùng thử Premium miễn phí 7 ngày.",
+    "ro": "VPN ultrarapid cu split tunneling și zero log-uri. Navigare privată. {premiumDevices} dispozitive — Premium gratis 7 zile.",
+    "el": "Αστραπιαίο VPN με split tunneling και μηδέν αρχεία. Ιδιωτική περιήγηση. {premiumDevices} συσκευές — Premium δωρεάν 7 ημέρες."
+  }
+}

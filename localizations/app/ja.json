@@ -1,0 +1,488 @@
+{
+  "metadata": {
+    "language": "ja",
+    "source": "iOS Localizable.strings"
+  },
+  "strings": {
+    "Navigation.Back": "戻る",
+    "Common.Premium": "プレミアム",
+    "Common.Disconnected": "切断済み",
+    "Common.Connected": "接続済み",
+    "Common.Cancel": "キャンセル",
+    "Common.Done": "完了",
+    "Common.Update": "更新",
+    "Common.Delete": "削除",
+    "Common.MB": "MB",
+    "Common.GB": "GB",
+    "Common.Email": "メールアドレス",
+    "Common.Apple": "Apple",
+    "Common.Google": "Google",
+    "Common.Continue": "続ける",
+    "Dashboard.ButtonTitle.Disconnect": "切断",
+    "Dashboard.ButtonTitle.Connecting": "接続中",
+    "Dashboard.ButtonTitle.Connect": "接続",
+    "Dashboard.ButtonTitle.Change": "変更",
+    "Dashboard.ButtonTitle.TryItNow": "今すぐ試す",
+    "Dashboard.ButtonTitle.Settings": "現在のルールの設定",
+    "Dashboard.Traffic.Used": "使用済み",
+    "Dashboard.Traffic.NextReset": "次回リセットまで",
+    "Dashboard.Traffic.NextReset.Days": "日",
+    "Dashboard.Traffic.NextReset.Today": "本日リセット",
+    "Dashboard.ConnectedInformation.MBS": "Mb/s",
+    "Dashboard.ConnectedInformation.Speed": "速度",
+    "Dashboard.ConnectedInformation.Ms": "ms",
+    "Dashboard.ConnectedInformation.Ping": "Ping",
+    "Dashboard.LimitExhausted.Title": "通信量の上限に達しました",
+    "Dashboard.LimitExhausted.Description": "無料の通信量を使い切りました。次回リセットで再び使えるようになります。プレミアムなら通信量の上限はありません。",
+    "Dashboard.LimitExhausted.Button.Title": "今すぐアップグレード",
+    "ClientVersion.alert.title": "アプリのバージョンが古くなっています。\nアップデートしてください。",
+    "Menu.exit": "終了",
+    "SignIn.Welcome": "おかえりなさい",
+    "SignIn.Welcome.Subtitle": "Duality VPNにログインしましょう",
+    "SignIn.NoAccount.Prompt": "アカウントをお持ちでない方は",
+    "SignIn.NoAccount.SignUp": "新規登録",
+    "SignIn.ForgotPassword": "パスワードを忘れた場合",
+    "SignIn.TitleButton": "ログイン",
+    "SigIn.Or": "または",
+    "SigIn.Continue": "次の方法で続ける",
+    "SignUp.Welcome": "ようこそ",
+    "SignUp.Subtitle": "Duality VPNを使うにはアカウントを作成してください。",
+    "SignUp.Registration.Welcome": "新規登録",
+    "SignUp.Account.Prompt": "すでにアカウントをお持ちの方は",
+    "SignUp.Account.SignIn": "ログイン",
+    "SignUp.Registration.ToC": {
+      "value": "%1$@に同意します。利用する国の法律に違反せず、サービスの料金を支払います。",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.PrivacyPolicy": "プライバシーポリシー",
+    "SignUp.Registration.Privacy": {
+      "value": "%1$@に同意します。",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.BandwidthPolicy": "帯域幅収集ポリシー",
+    "SignUp.Registration.Bandwidth": {
+      "value": "%1$@に同意します。帯域幅データは、サービスとネットワークの改善のために収集されます。",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.TitleButton": "新規登録",
+    "PolicyAcceptance.Button.accept": "同意する",
+    "PolicyAcceptance.Success.title": "すべてのポリシーに同意しました",
+    "PolicyAcceptance.Success.subtitle": "ポリシーに同意いただきありがとうございます。サービスのご利用を続けられます。",
+    "PolicyAcceptance.Error.title": "ポリシーに同意されていません",
+    "PolicyAcceptance.Error.description": "サービスを利用するには、すべてのポリシーに同意する必要があります。",
+    "RecoverAccount.Welcome": "パスワードをリセット",
+    "RecoverAccount.Prompt": "メールアドレスを入力してください。パスワードをリセットするためのリンクをお送りします",
+    "RecoverAccount.TitleButton": "パスワードをリセット",
+    "RecoverAccount.Success.Title": "パスワード変更用のリンクをお送りします。",
+    "Fields.Email.Title": "メールアドレス",
+    "Fields.Password.Title": "パスワード",
+    "Fields.Password_Confirm.Title": "パスワードを再入力",
+    "FieldsErrors.Email.IsEmpty": "メールアドレスを入力してください",
+    "FieldsErrors.Email.RegexFailed": "有効なメールアドレスを入力してください",
+    "FieldsErrors.Password.IsEmpty": "パスワードを入力してください",
+    "FieldsErrors.Password.TooLowPrivacy": "パスワードは8文字以上である必要があります",
+    "FieldsErrors.Password.PasswordsDontMatch": "パスワードが一致しません。再入力してください",
+    "FieldsErrors.Password.TooLong": "パスワードが長すぎます",
+    "Settings.Title": "設定",
+    "Settings.Profile_Section": "プロフィール設定",
+    "Settings.Notifications": "通知",
+    "Settings.SelectServer": "サーバーを選択",
+    "Settings.Subscriptions": "サブスクリプション",
+    "Settings.About_Section": "情報",
+    "Settings.PrivacyPolicy": "プライバシーポリシー",
+    "Settings.TermsOfService": "利用規約",
+    "Settings.RateUs": "評価する",
+    "Settings.New": "新規",
+    "Settings.KillSwitch.Title": "キルスイッチ",
+    "Settings.KillSwitch.Description": "VPNがオンの間は、接続が切れたときも含め、VPNを通らない通信をすべてブロックします。ローカルネットワーク上のデバイスには引き続きアクセスできます。",
+    "Settings.KillSwitch.SystemDescription": "Androidでは、システムのVPN設定でDuality VPNの「常時接続VPN」と「VPNなしの接続をブロック」をオンにした場合にのみ、VPNを通らない通信がブロックされます。",
+    "ChangeEmail.Title": "メールアドレスを変更",
+    "ChangeEmail.Alert.EmailHadChanged.title": "メールアドレスが正常に変更されました",
+    "ChangePassword.Title": "パスワードを変更",
+    "ChangePassword.NewPassword": "新しいパスワード",
+    "ChangePassword.RepeatPassword": "新しいパスワードを再入力",
+    "ChangePassword.Alert.PasswordHadChanged.title": "パスワードが正常に変更されました",
+    "Account.Title": "マイアカウント",
+    "Account.Change_Password": "パスワードを変更",
+    "Account.Delete_Account": "アカウントを削除",
+    "Account.Restore_Purchases": "購入を復元",
+    "Account.Your_New_Email": "新しいメールアドレス",
+    "Account.Your_Current_Password": "現在のパスワード",
+    "Account.LogoutAlert.Title": "ログアウトしますか？",
+    "Account.LogoutAlert.Buttons.logout": "ログアウト",
+    "Account.DeleteAlert.Title": "アカウントを削除",
+    "Account.DeleteAlert.Description": "本当にアカウントを削除しますか？",
+    "Account.RestoreAlert.Title": "購入が正常に復元されました",
+    "Account.Subscription.SubscriptionType.Free": "無料",
+    "Account.Subscription.SubscriptionType.Basic": "ベーシック",
+    "Account.Subscription.Description.SubscriptionPlan": "サブスクリプションプラン",
+    "Account.Subscription.Description.Package": "パッケージ",
+    "Account.Subscription.Description.NextReset": "次回リセット",
+    "Account.Subscription.Description.Remaining": "残量",
+    "Account.Subscription.Description.RenewalDate": "更新日",
+    "Account.Subscription.Button.Premium": "プレミアムを試す",
+    "ChangeLanguage.Title": "言語",
+    "ChangeLanguage.English": "英語",
+    "ChangeLanguage.Spanish": "スペイン語",
+    "ChangeLanguage.French": "フランス語",
+    "ChangeLanguage.German": "ドイツ語",
+    "ChangeLanguage.Japanese": "日本語",
+    "ChangeLanguage.Russian": "ロシア語",
+    "Network.title": "ネットワーク",
+    "Network.Routing.Title": "現在いる国の通信にはVPNを使わない",
+    "Network.Routing.Description": "オンにすると、現在いる国のサイトやサービスへの通信はVPNを経由しません。国内のサービスは速く開き、他の国への通信は引き続きVPNを経由します。",
+    "Network.CustomRouting.Title": "カスタムルーティング",
+    "Network.CustomRouting.Description": "VPNを経由させる通信を選択",
+    "CustomRouting.name.title": "名前",
+    "CustomRouting.mainServer.title": "メインサーバー",
+    "CustomRouting.mainServer.description": "デフォルトゲートウェイサーバーを選択",
+    "CustomRouting.mainServer.toast.description": "デフォルトサーバーの選択により、データ転送の主要な接続が決定されます。",
+    "CustomRouting.mainServer.excludeAll.title": "すべて除外",
+    "CustomRouting.title": "ルール作成",
+    "CustomRouting.FirstStep.Title": "ステップバイステップ",
+    "CustomRouting.FirstStep.Description": "ルールを作成する際は、フィールドをステップバイステップで入力することをお勧めします。名前とメインサーバーから始めて、順番に続けてください",
+    "CustomRouting.settings.Button": "設定",
+    "CustomRouting.bypass.title": "バイパス",
+    "CustomRouting.bypass.description": "VPNを経由しない国を選択",
+    "CustomRouting.exclusion.toast.description": "「バイパス」機能を使用すると、VPNをバイパスして直接接続される国を選択できます",
+    "CustomRouting.direction.title": "方向",
+    "CustomRouting.direction.description": "「方向」機能を使用すると、特定の国とそのルーティング用のサーバーを選択できます",
+    "CustomRouting.direction.toast.description": "対象国と指定されたゲートウェイを選択して、独自のジオルールを作成します",
+    "CustomRouting.addAnotherButton.title": "もう1つ追加",
+    "CustomRouting.saveButton.title": "変更を保存",
+    "CustomRouting.createButton.title": "作成",
+    "CustomRouting.selectedCountry": "国を選択",
+    "CustomRouting.selectedServer": "サーバーを選択",
+    "CustomRouting.allcountry": "すべての国",
+    "CustomRouting.rule": "ルール",
+    "Subscriptions.title": "プラン",
+    "Subscriptions.Free.RenewalDate": "更新日：",
+    "Subscriptions.Free.ActiveUntil": "有効期限：",
+    "Subscriptions.Free.LifetimeSubscription": "買い切りプラン：",
+    "Subscriptions.button.title": "購入",
+    "Subscriptions.Subscriptions.title": "サブスクリプション",
+    "Subscriptions.Basic.description": "世界中のサーバー",
+    "Subscriptions.Basic.description2": "速度無制限",
+    "Subscriptions.Basic.description3": "1台のサーバーを利用できるユーザー数に上限あり",
+    "Subscriptions.Premium.description": "ベーシックのすべての機能",
+    "Subscriptions.Premium.description3": "GeoIPルーティング",
+    "Subscriptions.Monthly.label": "月額",
+    "Subscriptions.Yearly.label": "年額",
+    "Subscriptions.Segment.monthly": "月額",
+    "Subscriptions.Segment.yearly": "年額",
+    "Subscriptions.Package.Unlimited": {
+      "value": "無制限",
+      "comment": "Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited)."
+    },
+    "Subscriptions.Feature.UpTo": {
+      "value": "最大%1$@台のデバイス",
+      "comment": "%1$@ = maxDevices from plans (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "count",
+          "type": "int"
+        }
+      ]
+    },
+    "Subscriptions.RenewalTerms": {
+      "value": "%2$@ %1$@、自動更新。「設定」からいつでも解約できます。",
+      "comment": "%1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label.",
+      "parameters": [
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Debug.appVersion": "アプリバージョン",
+    "Debug.buildNumber": "ビルド番号",
+    "Biometric.buttonTitle.logout": "完全にログアウト",
+    "subscription.error_network": {
+      "value": "ネットワークエラーが発生しました。接続を確認してください。",
+      "comment": "Subscription error messages"
+    },
+    "subscription.error_server": "サーバーエラーが発生しました。後でもう一度お試しください。",
+    "subscription.error_invalid_product": "製品情報が無効です。",
+    "subscription.error_payment_failed": "支払いに失敗しました。もう一度お試しください。",
+    "subscription.error_validation_failed": "検証に失敗しました。情報を確認してください。",
+    "subscription.error_product_fetch_failed": "製品情報を取得できません。",
+    "subscription.error_restore_purchases_failed": "以前の購入を復元できませんでした。",
+    "Notification.Title": "Duality VPN",
+    "Notification.Message.Server_no_selected": "サーバーを選択してください",
+    "Notification.Switch.Title": "トラフィックの状態を\n常に把握しましょう",
+    "Notification.Switch.Description": "通信量、接続状態、重要なセキュリティ情報をすぐにお知らせします。",
+    "VPNError.file_writing_denied": "ファイル書き込み権限が拒否されました。",
+    "VPNError.explicitly_cancelled": "操作が明示的にキャンセルされました。",
+    "VPNError.configurationVerificationFailed": "内部エラーのため、現在サービスを提供できません。",
+    "Routing.Custom_Routing.create_new_rule": "新規作成",
+    "Routing.EmptyState.Feature1.title": "国を除外",
+    "Routing.EmptyState.Feature1.description": "特定の国でVPNをバイパスして、ローカルコンテンツに直接アクセス",
+    "Routing.EmptyState.Feature2.title": "トラフィックを誘導",
+    "Routing.EmptyState.Feature2.description": "特定の国を選択したサーバー経由でルーティングして最適化されたアクセスを実現",
+    "Routing.EmptyState.Feature3.title": "複数のルール",
+    "Routing.EmptyState.Feature3.description": "さまざまなニーズに合わせて無制限のカスタムルーティング設定を作成",
+    "Routing.EmptyState.Feature4.title": "完全な制御",
+    "Routing.EmptyState.Feature4.description": "各宛先に対してVPNトラフィックのルーティング方法を管理",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title": "トラフィックを監視",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description": "残りの通信量をいつでも確認できます",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.title": "障害を即座に把握",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.description": "VPNが突然切断された場合、即座に通知を受け取ります",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.title": "重要な更新を受信",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.description": "セキュリティパッチや新機能を見逃しません",
+    "Routing.Custom_Routing.Tailor_VPN.Gift.title": {
+      "value": "%1$@GBのギフト",
+      "comment": "%1$@ = free welcome gift GB from plans.free.welcomeGb (1).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Routing.Custom_Routing.Tailor_VPN.Gift.description": "今すぐ通知をオンにすると",
+    "Routing.Custom_Routing.your_rules.main_server": "メインサーバー：",
+    "Routing.Custom_Routing.your_rules.bypass": "バイパス：",
+    "Routing.Custom_Routing.your_rules.direction": "方向：",
+    "Routing.routing.title": "ルーティング",
+    "RoutingOnboarding.ExcludeCountries.Description": "選択した国からのローカルトラフィックはVPNトンネルの外を通ります",
+    "RoutingOnboarding.DirectTraffic.Description": "自国を経由してルーティングすることで、お気に入りのオンラインリソースを近づけます",
+    "RoutingOnboarding.ExcludeEverything.Title": "すべてを除外",
+    "RoutingOnboarding.ExcludeEverything.Description": "VPNを使用する方向をカスタマイズ",
+    "RoutingOnboarding.Button.Title": "新しいルールを作成",
+    "SelectedServer.upgradeButton.title": "プレミアムにアップグレード",
+    "NetworkError.noInternet": "インターネットに接続されていません。",
+    "NetworkError.sslError": "サーバー接続エラーです。VPNを切断してください",
+    "NetworkError.timeout": "リクエストの完了に時間がかかりすぎました。インターネット接続を確認して再試行してください",
+    "NetworkError.unknown": "問題が発生しました",
+    "WindowAction.close.title": "本当にDuality VPNを終了しますか？VPN接続は切断されます。",
+    "WindowAction.close.yesButton.title": "はい",
+    "WindowAction.close.noButton.title": "いいえ",
+    "Referral.Title": "友達を招待",
+    "Referral.Subtitle": "Duality VPNを友達と共有しましょう。友達が登録すると、お互いに無料の通信量がもらえます。",
+    "Referral.Free.Title": "アプリを紹介して獲得",
+    "Referral.Free.GB": {
+      "value": "無料%1$@ GB",
+      "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Referral.Share.Title": "共有用リンク",
+    "Referral.Share.ShareLink": "リンクを共有",
+    "Referral.Share.ShareQR": "QRコードを共有",
+    "Referral.Invited.Title": "招待した人数",
+    "Referral.QR.Title": "QRコードを共有",
+    "Referral.QR.Description": "スキャンして友達を紹介",
+    "Referral.QR.ReferralLink": "あなたの紹介リンク",
+    "Referral.QR.LinkCopied": "リンクをコピーしました",
+    "Referral.QR.Share": "共有",
+    "Referral.QR.Unavailable": "QRコードは利用できません",
+    "Referral.QR.GenerationFailed": "QRコードの生成に失敗しました",
+    "ChangeLanguage.RestartRequired.Title": "再起動が必要です",
+    "ChangeLanguage.RestartRequired.Message": "%@に切り替えるには、アプリの再起動が必要です。今すぐ再起動しますか？",
+    "ChangeLanguage.RestartRequired.RestartNow": "今すぐ再起動",
+    "ChangeLanguage.Arabic": "アラビア語",
+    "ChangeLanguage.Armenian": "アルメニア語",
+    "ChangeLanguage.Greek": "ギリシャ語",
+    "ChangeLanguage.Hindi": "ヒンディー語",
+    "ChangeLanguage.Indonesian": "インドネシア語",
+    "ChangeLanguage.Italian": "イタリア語",
+    "ChangeLanguage.Kazakh": "カザフ語",
+    "ChangeLanguage.Kyrgyz": "キルギス語",
+    "ChangeLanguage.Polish": "ポーランド語",
+    "ChangeLanguage.Portuguese": "ポルトガル語",
+    "ChangeLanguage.Romanian": "ルーマニア語",
+    "ChangeLanguage.Turkish": "トルコ語",
+    "ChangeLanguage.Ukrainian": "ウクライナ語",
+    "ChangeLanguage.Uzbek": "ウズベク語",
+    "ChangeLanguage.Vietnamese": "ベトナム語",
+    "SignUp.WithEmail": "メールで登録",
+    "SignUp.WithApple": "Appleで登録",
+    "SignUp.WithGoogle": "Googleで登録",
+    "RecoverAccount.Resend.Prompt": "メールが届きませんか？",
+    "RecoverAccount.Resend.Button": "メールを再送信",
+    "Dashboard.Welcome.Title": "Duality VPNへようこそ",
+    "Notification.Recommendation.Title": "通知を有効にすることを強くお勧めします。理由：",
+    "Dashboard.Traffic.Available": "利用可能",
+    "Dashboard.Traffic.NextResetInDays": {
+      "value": "次のリセットまで{count}{count, plural, one {日} other {日}}",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.Traffic.NextResetInHours": {
+      "value": "次のリセットまで{count}{count, plural, one {時間} other {時間}}",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.ButtonTitle.Disconnecting": "切断中",
+    "Account.Subscription.Description.Status": "ステータス",
+    "Account.NotVerified": "アカウントが確認されていません",
+    "CustomRouting.name.placeholder": "ルール名を入力",
+    "Routing.UnnamedRule": "名前のないルール",
+    "Routing.EmptyList": "リストが空です",
+    "Subscriptions.Feature.NoLogs": "ログなし",
+    "Dashboard.ConnectedInformation.SpeedKbps": {
+      "value": "{speed} Kb/s",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "speed",
+          "type": "String"
+        }
+      ]
+    },
+    "Dashboard.ConnectedInformation.PingMs": {
+      "value": "{ping} ms",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "ping",
+          "type": "String"
+        }
+      ]
+    },
+    "NetworkError.unauthorized": "ログインしているユーザーのみ利用できます",
+    "NetworkError.invalidResponse": "サーバーの応答が正しくありません",
+    "Errors.EmptySecureStorage": "セキュアストレージにオブジェクトが見つかりません",
+    "NetworkError.Title": "接続エラー",
+    "Errors.EmptyServerList": "利用可能なサーバーが見つかりません",
+    "Errors.TrafficNotAvailable": "VPNトラフィックを利用できません",
+    "Errors.NoVpnPrivacyPolicy": "VPNプライバシーポリシーがありません",
+    "PolicyAcceptance.Vpn.Title": "VPNプライバシーポリシーに同意",
+    "Common.Decline": "同意しない",
+    "Referral.Share.InvitationTitle": "Duality VPNへの招待",
+    "Referral.Share.Subject": "Duality VPNを試す",
+    "Common.Retry": "再試行",
+    "Subscriptions.PurchasePending": "購入を処理中です。お支払いが確認され次第、有効になります。",
+    "Paywall.Onboarding.Title": "Duality Premiumにアップグレード",
+    "Paywall.TrafficOut.Title": "無料の通信量を使い切りました",
+    "Paywall.Subtitle": "プランを選択。いつでも解約できます。",
+    "Paywall.Feature.1": "世界各地のサーバー",
+    "Paywall.Feature.2": "通信量の上限なし",
+    "Paywall.Feature.3": {
+      "value": "最大%1$@台のデバイス",
+      "comment": "%1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "premiumDevices",
+          "type": "int"
+        }
+      ]
+    },
+    "Paywall.Feature.4": "国別のスマートルーティング",
+    "Paywall.Plan.Yearly": "年額プラン",
+    "Paywall.Plan.Monthly": "月額プラン",
+    "Paywall.Plan.PerYear": "/年",
+    "Paywall.Plan.PerMonth": "/月",
+    "Paywall.Plan.Save": {
+      "value": "%1$@お得",
+      "comment": "Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%).",
+      "parameters": [
+        {
+          "name": "percent",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.Trial.Line": {
+      "value": "%1$@無料、その後%2$@%3$@",
+      "comment": "%1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store.",
+      "parameters": [
+        {
+          "name": "duration",
+          "type": "string"
+        },
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.CTA.Trial": "無料で試す",
+    "Paywall.CTA.Subscribe": "登録する",
+    "Paywall.Renewal": "自動更新されます。「設定」からいつでも解約できます。",
+    "Paywall.Restore": "購入を復元",
+    "Paywall.Terms": "利用規約",
+    "Paywall.Privacy": "プライバシーポリシー",
+    "PaywallBuilder.CTA.Trial": {
+      "value": "%1$@日間無料で試す",
+      "comment": "Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale.",
+      "parameters": [
+        {
+          "name": "days",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Title": "コードを入力",
+    "Code.Description": "バウチャーキー、友達の招待コード、プロモーションコードのいずれかを、受け取ったとおりに入力してください。",
+    "Code.Placeholder": "コード",
+    "Code.Redeem": "適用",
+    "Code.Voucher.Redeemed": {
+      "value": "コードを適用しました：%2$@まで%1$@をご利用いただけます。",
+      "comment": "Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app.",
+      "parameters": [
+        {
+          "name": "plan",
+          "type": "string"
+        },
+        {
+          "name": "date",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Referral.Applied": "コードを適用しました。ボーナスの通信量がアカウントに追加されました。",
+    "Code.Error.NotFound": "このコードは見つかりませんでした。確認してもう一度お試しください。",
+    "Code.Error.AlreadyRedeemed": "このコードはすでに使用されています。",
+    "Code.Error.Unavailable": "このコードは現在ご利用いただけません。コードは引き続き有効ですので、サポートまでお問い合わせください。",
+    "Code.Error.ActiveSubscription": "すでに有効なサブスクリプションがあります。コードは保管しておき、現在のサブスクリプションが終了した後にご利用ください。",
+    "Code.Error.TooManyAttempts": "試行回数が多すぎます。しばらくしてからもう一度お試しください。",
+    "Code.Error.OwnCode": "これはご自身の招待コードです。友達に共有してください。",
+    "Code.Error.Expired": "このコードは有効期限が切れているか、利用回数の上限に達しています。",
+    "Code.Error.AlreadyUsed": "このアカウントはすでにこの特典を受け取っています。",
+    "Code.Error.UnlimitedTraffic": "ご利用のプランはすでに通信量無制限のため、このコードで追加されるものはありません。",
+    "Router.Title": "ルーターを設定",
+    "Router.Description": "ルーターにVPNを一度設定すれば、テレビやゲーム機を含め、家のすべてのデバイスがVPN経由になります。",
+    "Router.Supported": "現在はOpenWrtを搭載したルーターに対応しています。",
+    "Router.Computer": "ルーターの設定はパソコンから行います。リンクを自分に送って、パソコンで開いてください。",
+    "Router.OpenGuide": "ガイドを開く",
+    "Router.SendLink": "リンクを自分に送る"
+  }
+}

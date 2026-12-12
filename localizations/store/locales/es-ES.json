@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "language": "Spanish (Spain)"
+  },
+  "description": "Duality - VPN & Proxy te ofrece acceso a internet rápido, seguro y privado — empieza con el plan gratuito. Ya sea que navegues en Wi-Fi público, trabajes en remoto o simplemente quieras tranquilidad, Duality mantiene tus datos protegidos y tu conexión veloz.\n\n¿Qué hace diferente a Duality? Túnel dividido y enrutamiento personalizado. Elige qué aplicaciones y sitios web pasan por la VPN y cuáles se conectan directamente. Excluye el tráfico local dentro de tu propio país para obtener velocidades locales ultrarrápidas mientras mantienes la protección VPN completa para todo lo demás. Con el enrutamiento GeoIP (Premium), obtienes conexiones inteligentes basadas en ubicación que optimizan tanto la velocidad como la privacidad.\n\nCaracterísticas:\n\t•\tPlan gratuito — sin configuración complicada, conéctate en segundos\n\t•\tAjuste de kill switch — bloquea el tráfico fuera de la VPN mientras la VPN está activada\n\t•\tTúnel dividido — enruta solo el tráfico que elijas a través de la VPN\n\t•\tEnrutamiento GeoIP (Premium) — selección inteligente de servidor basada en ubicación\n\t•\tPolítica estricta de no registros — nunca rastreamos, almacenamos ni vendemos tu actividad\n\t•\tHasta {basicDevices} dispositivos en Básico, hasta {premiumDevices} en Premium\n\t•\tDisponible en iPhone, iPad y Mac\n\t•\tFace ID y autenticación biométrica para acceso rápido y seguro\n\t•\tMonitoreo de tráfico y alertas — mantente informado sobre tu uso de datos\n\t•\tAcceso a red local mientras estás conectado — usa impresoras, dispositivos inteligentes y más\n\t•\tConexión con un toque — protégete al instante\n\t•\tAlta velocidad, sin ralentizaciones — transmite, descarga y navega\n\nPlanes flexibles para tus necesidades:\n\t•\tGratis — prueba las funciones Premium gratis durante 7 días\n\t•\tBásico — protege hasta {basicDevices} dispositivos con todas las funciones VPN\n\t•\tPremium — hasta {premiumDevices} dispositivos y enrutamiento GeoIP\n\nDescarga Duality - VPN & Proxy hoy y toma el control de tu privacidad en línea. Rápido, diseñado para la forma en que navegas y con un plan gratuito para empezar.\n\nLa aplicación utiliza los Términos de Uso estándar de Apple (CLUF) https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "whatsNew": "Versión 1.0.7 — ¡Duality ahora está disponible en 14 nuevos idiomas! Hemos añadido árabe, hindi, indonesio, italiano, polaco, griego, rumano, turco, ucraniano, vietnamita, portugués (Portugal y Brasil), español (México) y francés (Canadá). Mejoras de rendimiento y estabilidad.",
+  "appStore": {
+    "subtitle": "Rápido y seguro, plan gratuito",
+    "keywords": "iphone,ilimitado,privacidad,wifi,seguridad,cambiar,ip,anónimo,navegación,privada,españa",
+    "promotionalText": "VPN ultrarrápido con túnel dividido y cero registros. Navega en privado. Protege {premiumDevices} dispositivos — prueba Premium gratis 7 días."
+  },
+  "googlePlay": {
+    "title": "Duality VPN: rápida y segura",
+    "shortDescription": "VPN rápida y segura con plan gratis. Navegación privada y Wi-Fi seguro.",
+    "fullDescription": "Duality - VPN & Proxy te ofrece acceso a internet rápido, seguro y privado — empieza con el plan gratuito. Ya sea que navegues en Wi-Fi público, trabajes en remoto o simplemente quieras tranquilidad, Duality mantiene tus datos protegidos y tu conexión veloz.\n\n¿Qué hace diferente a Duality? Túnel dividido y enrutamiento personalizado. Elige qué aplicaciones y sitios web pasan por la VPN y cuáles se conectan directamente. Excluye el tráfico local dentro de tu propio país para obtener velocidades locales ultrarrápidas mientras mantienes la protección VPN completa para todo lo demás. Con el enrutamiento GeoIP (Premium), obtienes conexiones inteligentes basadas en ubicación que optimizan tanto la velocidad como la privacidad.\n\nCaracterísticas:\n\t•\tPlan gratuito — sin configuración complicada, conéctate en segundos\n\t•\tCompatible con la VPN siempre activada de Android y su opción de bloquear conexiones sin VPN\n\t•\tTúnel dividido — enruta solo el tráfico que elijas a través de la VPN\n\t•\tEnrutamiento GeoIP (Premium) — selección inteligente de servidor basada en ubicación\n\t•\tPolítica estricta de no registros — nunca rastreamos, almacenamos ni vendemos tu actividad\n\t•\tHasta {basicDevices} dispositivos en Básico, hasta {premiumDevices} en Premium\n\t•\tDisponible en móviles y tabletas Android y en Meta Quest\n\t•\tMonitoreo de tráfico y alertas — mantente informado sobre tu uso de datos\n\t•\tAcceso a red local mientras estás conectado — usa impresoras, dispositivos inteligentes y más\n\t•\tConexión con un toque — protégete al instante\n\t•\tAlta velocidad, sin ralentizaciones — transmite, descarga y navega\n\nPlanes flexibles para tus necesidades:\n\t•\tGratis — empieza sin pagar nada\n\t•\tBásico — protege hasta {basicDevices} dispositivos con todas las funciones VPN\n\t•\tPremium — hasta {premiumDevices} dispositivos y enrutamiento GeoIP\n\nDescarga Duality - VPN & Proxy hoy y toma el control de tu privacidad en línea. Rápido, diseñado para la forma en que navegas y con un plan gratuito para empezar.",
+    "whatsNew": "Mejoras de rendimiento y estabilidad."
+  },
+  "inAppPurchases": {
+    "bandwidth_small": {
+      "name": "Paquete de {smallGb} GB",
+      "description": "Consigue {smallGb} GB de datos seguros para los servicios de Duality - VPN & Proxy"
+    },
+    "bandwidth_medium": {
+      "name": "Paquete de {mediumGb} GB",
+      "description": "Consigue {mediumGb} GB de datos seguros para los servicios de Duality - VPN & Proxy"
+    },
+    "bandwidth_large": {
+      "name": "Paquete de {largeGb} GB",
+      "description": "Consigue {largeGb} GB de datos seguros para los servicios de Duality - VPN & Proxy"
+    },
+    "premium_monthly": {
+      "name": "Premium por 1 mes",
+      "description": "Acceso premium a Duality - VPN & Proxy durante 1 mes"
+    },
+    "basic_monthly": {
+      "name": "Básico por 1 mes",
+      "description": "Acceso básico a Duality - VPN & Proxy durante 1 mes"
+    },
+    "basic_yearly": {
+      "name": "Básico por 1 año",
+      "description": "Acceso básico a Duality - VPN & Proxy durante 1 año - ¡Mejor oferta!"
+    },
+    "premium_yearly": {
+      "name": "Premium por 1 año",
+      "description": "Acceso premium a todas las funciones de Duality - VPN & Proxy durante 1 año"
+    }
+  }
+}

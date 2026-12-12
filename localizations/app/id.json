@@ -1,0 +1,488 @@
+{
+  "metadata": {
+    "language": "id",
+    "source": "iOS Localizable.strings"
+  },
+  "strings": {
+    "Navigation.Back": "Kembali",
+    "Common.Premium": "Premium",
+    "Common.Disconnected": "Terputus",
+    "Common.Connected": "Tersambung",
+    "Common.Cancel": "Batal",
+    "Common.Done": "Selesai",
+    "Common.Update": "Perbarui",
+    "Common.Delete": "Hapus",
+    "Common.MB": "MB",
+    "Common.GB": "GB",
+    "Common.Email": "E-mail",
+    "Common.Apple": "Apple",
+    "Common.Google": "Google",
+    "Common.Continue": "Lanjutkan",
+    "Dashboard.ButtonTitle.Disconnect": "Putuskan",
+    "Dashboard.ButtonTitle.Connecting": "Menyambungkan",
+    "Dashboard.ButtonTitle.Connect": "Sambungkan",
+    "Dashboard.ButtonTitle.Change": "Ubah",
+    "Dashboard.ButtonTitle.TryItNow": "Coba sekarang",
+    "Dashboard.ButtonTitle.Settings": "Pengaturan untuk aturan ini",
+    "Dashboard.Traffic.Used": "Terpakai",
+    "Dashboard.Traffic.NextReset": "Reset berikutnya dalam",
+    "Dashboard.Traffic.NextReset.Days": "Hari",
+    "Dashboard.Traffic.NextReset.Today": "Reset berikutnya hari ini",
+    "Dashboard.ConnectedInformation.MBS": "Mb/s",
+    "Dashboard.ConnectedInformation.Speed": "Kecepatan",
+    "Dashboard.ConnectedInformation.Ms": "ms",
+    "Dashboard.ConnectedInformation.Ping": "Ping",
+    "Dashboard.LimitExhausted.Title": "Batas kuota tercapai",
+    "Dashboard.LimitExhausted.Description": "Kuota gratis Anda sudah habis. Kuota akan diperbarui saat reset berikutnya, atau pilih Premium yang tidak memiliki batas kuota.",
+    "Dashboard.LimitExhausted.Button.Title": "Tingkatkan sekarang",
+    "ClientVersion.alert.title": "Versi aplikasi Anda sudah usang.\nMohon perbarui aplikasi.",
+    "Menu.exit": "Keluar",
+    "SignIn.Welcome": "Selamat datang kembali",
+    "SignIn.Welcome.Subtitle": "Mari masuk ke Duality VPN",
+    "SignIn.NoAccount.Prompt": "Belum punya akun?",
+    "SignIn.NoAccount.SignUp": "Daftar",
+    "SignIn.ForgotPassword": "Lupa kata sandi?",
+    "SignIn.TitleButton": "Masuk",
+    "SigIn.Or": "Atau",
+    "SigIn.Continue": "Lanjutkan dengan",
+    "SignUp.Welcome": "Selamat datang",
+    "SignUp.Subtitle": "Buat akun untuk menggunakan Duality VPN.",
+    "SignUp.Registration.Welcome": "Pendaftaran",
+    "SignUp.Account.Prompt": "Sudah punya akun?",
+    "SignUp.Account.SignIn": "Masuk",
+    "SignUp.Registration.ToC": {
+      "value": "Saya menyetujui %1$@: saya tidak akan melanggar hukum negara tempat saya menggunakan layanan ini dan akan membayarnya.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.PrivacyPolicy": "Kebijakan Privasi",
+    "SignUp.Registration.Privacy": {
+      "value": "Saya menyetujui %1$@.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.BandwidthPolicy": "Kebijakan Pengumpulan Bandwidth",
+    "SignUp.Registration.Bandwidth": {
+      "value": "Saya menyetujui %1$@: data bandwidth dikumpulkan untuk meningkatkan layanan dan jaringan.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.TitleButton": "Daftar",
+    "PolicyAcceptance.Button.accept": "Terima",
+    "PolicyAcceptance.Success.title": "Semua kebijakan diterima",
+    "PolicyAcceptance.Success.subtitle": "Terima kasih telah menerima kebijakan kami. Sekarang Anda dapat terus menggunakan layanan.",
+    "PolicyAcceptance.Error.title": "Kebijakan tidak diterima",
+    "PolicyAcceptance.Error.description": "Anda harus menerima semua kebijakan untuk terus menggunakan layanan.",
+    "RecoverAccount.Welcome": "Atur ulang kata sandi",
+    "RecoverAccount.Prompt": "Masukkan alamat e-mail Anda dan kami akan mengirimkan tautan untuk mengatur ulang kata sandi",
+    "RecoverAccount.TitleButton": "Atur ulang kata sandi",
+    "RecoverAccount.Success.Title": "Kami akan mengirimkan tautan untuk mengubah kata sandi Anda.",
+    "Fields.Email.Title": "E-mail Anda",
+    "Fields.Password.Title": "Kata sandi Anda",
+    "Fields.Password_Confirm.Title": "Ulangi kata sandi Anda",
+    "FieldsErrors.Email.IsEmpty": "Masukkan alamat e-mail Anda",
+    "FieldsErrors.Email.RegexFailed": "Mohon masukkan e-mail yang valid",
+    "FieldsErrors.Password.IsEmpty": "Masukkan kata sandi Anda",
+    "FieldsErrors.Password.TooLowPrivacy": "Kata sandi minimal 8 karakter",
+    "FieldsErrors.Password.PasswordsDontMatch": "Kata sandi tidak cocok",
+    "FieldsErrors.Password.TooLong": "Kata sandi terlalu panjang",
+    "Settings.Title": "Pengaturan",
+    "Settings.Profile_Section": "Pengaturan profil",
+    "Settings.Notifications": "Notifikasi",
+    "Settings.SelectServer": "Pilih server",
+    "Settings.Subscriptions": "Langganan",
+    "Settings.About_Section": "Tentang",
+    "Settings.PrivacyPolicy": "Kebijakan Privasi",
+    "Settings.TermsOfService": "Ketentuan Layanan",
+    "Settings.RateUs": "Beri nilai",
+    "Settings.New": "Baru",
+    "Settings.KillSwitch.Title": "Kill switch",
+    "Settings.KillSwitch.Description": "Memblokir semua lalu lintas di luar VPN selama VPN aktif, termasuk saat koneksi terputus. Perangkat di jaringan lokal Anda tetap dapat dijangkau.",
+    "Settings.KillSwitch.SystemDescription": "Android hanya memblokir lalu lintas di luar VPN jika \"VPN selalu aktif\" dan \"Blokir koneksi tanpa VPN\" diaktifkan untuk Duality VPN di setelan VPN sistem.",
+    "ChangeEmail.Title": "Ubah e-mail",
+    "ChangeEmail.Alert.EmailHadChanged.title": "Alamat e-mail Anda berhasil diubah",
+    "ChangePassword.Title": "Ubah kata sandi",
+    "ChangePassword.NewPassword": "Kata sandi baru",
+    "ChangePassword.RepeatPassword": "Ulangi kata sandi baru",
+    "ChangePassword.Alert.PasswordHadChanged.title": "Kata sandi Anda berhasil diubah",
+    "Account.Title": "Akun saya",
+    "Account.Change_Password": "Ubah kata sandi",
+    "Account.Delete_Account": "Hapus akun",
+    "Account.Restore_Purchases": "Pulihkan pembelian",
+    "Account.Your_New_Email": "E-mail baru Anda",
+    "Account.Your_Current_Password": "Kata sandi saat ini",
+    "Account.LogoutAlert.Title": "Keluar dari akun?",
+    "Account.LogoutAlert.Buttons.logout": "Keluar",
+    "Account.DeleteAlert.Title": "Hapus akun",
+    "Account.DeleteAlert.Description": "Apakah Anda yakin ingin menghapus akun?",
+    "Account.RestoreAlert.Title": "Pembelian berhasil dipulihkan",
+    "Account.Subscription.SubscriptionType.Free": "Gratis",
+    "Account.Subscription.SubscriptionType.Basic": "Basic",
+    "Account.Subscription.Description.SubscriptionPlan": "Paket langganan",
+    "Account.Subscription.Description.Package": "Paket",
+    "Account.Subscription.Description.NextReset": "Reset berikutnya",
+    "Account.Subscription.Description.Remaining": "Tersisa",
+    "Account.Subscription.Description.RenewalDate": "Tanggal perpanjangan",
+    "Account.Subscription.Button.Premium": "Coba Premium",
+    "ChangeLanguage.Title": "Bahasa",
+    "ChangeLanguage.English": "Inggris",
+    "ChangeLanguage.Spanish": "Spanyol",
+    "ChangeLanguage.French": "Prancis",
+    "ChangeLanguage.German": "Jerman",
+    "ChangeLanguage.Japanese": "Jepang",
+    "ChangeLanguage.Russian": "Rusia",
+    "ChangeLanguage.RestartRequired.Title": "Perlu dimulai ulang",
+    "ChangeLanguage.RestartRequired.Message": "Untuk beralih ke %@, aplikasi perlu dimulai ulang. Mulai ulang sekarang?",
+    "ChangeLanguage.RestartRequired.RestartNow": "Mulai ulang sekarang",
+    "Network.title": "Jaringan",
+    "Network.Routing.Title": "Jangan gunakan VPN untuk lalu lintas di negara saya saat ini",
+    "Network.Routing.Description": "Jika diaktifkan, lalu lintas ke situs dan layanan di negara Anda saat ini tidak melalui VPN. Layanan lokal terbuka lebih cepat, dan lalu lintas ke negara lain tetap melalui VPN.",
+    "Network.CustomRouting.Title": "Perutean kustom",
+    "Network.CustomRouting.Description": "Pilih lalu lintas yang melalui VPN",
+    "CustomRouting.name.title": "Nama",
+    "CustomRouting.mainServer.title": "Server utama",
+    "CustomRouting.mainServer.description": "Pilih server gateway default",
+    "CustomRouting.mainServer.toast.description": "Server default Anda menentukan koneksi utama untuk transfer data.",
+    "CustomRouting.mainServer.excludeAll.title": "Kecualikan semua",
+    "CustomRouting.title": "Buat aturan",
+    "CustomRouting.FirstStep.Title": "Langkah demi langkah",
+    "CustomRouting.FirstStep.Description": "Saat membuat aturan, kami menyarankan mengisi kolom secara berurutan — mulai dengan nama dan server utama, lalu lanjutkan",
+    "CustomRouting.settings.Button": "Pengaturan",
+    "CustomRouting.bypass.title": "Lewati",
+    "CustomRouting.bypass.description": "Pilih negara yang tidak akan diarahkan melalui VPN",
+    "CustomRouting.exclusion.toast.description": "Dengan fitur «Lewati», Anda dapat memilih negara yang lalu lintasnya tidak melalui VPN dan terhubung langsung",
+    "CustomRouting.direction.title": "Arah",
+    "CustomRouting.direction.description": "Dengan fitur «Arah», Anda dapat memilih negara dan server tertentu untuk peruteannya",
+    "CustomRouting.direction.toast.description": "Buat aturan geo sendiri: pilih negara dan server yang dilalui lalu lintasnya",
+    "CustomRouting.addAnotherButton.title": "Tambah lagi",
+    "CustomRouting.saveButton.title": "Simpan perubahan",
+    "CustomRouting.createButton.title": "Buat",
+    "CustomRouting.selectedCountry": "Pilih negara",
+    "CustomRouting.selectedServer": "Pilih server",
+    "CustomRouting.allcountry": "Semua negara",
+    "CustomRouting.rule": "Aturan",
+    "Subscriptions.title": "Paket",
+    "Subscriptions.Free.RenewalDate": "Tanggal perpanjangan:",
+    "Subscriptions.Free.ActiveUntil": "Aktif hingga:",
+    "Subscriptions.Free.LifetimeSubscription": "Langganan seumur hidup:",
+    "Subscriptions.button.title": "Beli",
+    "Subscriptions.Subscriptions.title": "Langganan",
+    "Subscriptions.Basic.description": "Server di seluruh dunia",
+    "Subscriptions.Basic.description2": "Kecepatan tanpa batas",
+    "Subscriptions.Basic.description3": "Jumlah pengguna per server terbatas",
+    "Subscriptions.Premium.description": "Semua fitur Basic",
+    "Subscriptions.Premium.description3": "Perutean GeoIP",
+    "Subscriptions.Monthly.label": "per bulan",
+    "Subscriptions.Yearly.label": "per tahun",
+    "Subscriptions.Segment.monthly": "Bulanan",
+    "Subscriptions.Segment.yearly": "Tahunan",
+    "Subscriptions.Package.Unlimited": {
+      "value": "Tanpa batas",
+      "comment": "Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited)."
+    },
+    "Subscriptions.Feature.UpTo": {
+      "value": "Hingga %1$@ perangkat",
+      "comment": "%1$@ = maxDevices from plans (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "count",
+          "type": "int"
+        }
+      ]
+    },
+    "Subscriptions.RenewalTerms": {
+      "value": "%1$@ %2$@, diperpanjang otomatis. Batalkan kapan saja di Pengaturan.",
+      "comment": "%1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label.",
+      "parameters": [
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Debug.appVersion": "Versi aplikasi",
+    "Debug.buildNumber": "Nomor build",
+    "Biometric.buttonTitle.logout": "Keluar sepenuhnya",
+    "subscription.error_network": {
+      "value": "Terjadi kesalahan jaringan. Mohon periksa koneksi Anda.",
+      "comment": "Subscription error messages"
+    },
+    "subscription.error_server": "Terjadi kesalahan server. Mohon coba lagi nanti.",
+    "subscription.error_invalid_product": "Informasi produk tidak valid.",
+    "subscription.error_payment_failed": "Pembayaran gagal. Mohon coba lagi.",
+    "subscription.error_validation_failed": "Validasi gagal. Mohon periksa informasi Anda.",
+    "subscription.error_product_fetch_failed": "Tidak dapat mengambil informasi produk.",
+    "subscription.error_restore_purchases_failed": "Gagal memulihkan pembelian sebelumnya.",
+    "Notification.Title": "Duality VPN",
+    "Notification.Message.Server_no_selected": "Mohon pilih server",
+    "Notification.Switch.Description": "Dapatkan info tepat waktu tentang penggunaan kuota, status koneksi, dan peringatan keamanan penting.",
+    "VPNError.file_writing_denied": "Izin menulis file ditolak.",
+    "VPNError.explicitly_cancelled": "Operasi dibatalkan secara eksplisit.",
+    "VPNError.configurationVerificationFailed": "Kami tidak dapat memberikan layanan saat ini karena kesalahan internal.",
+    "Routing.Custom_Routing.create_new_rule": "Buat baru",
+    "Routing.EmptyState.Feature1.title": "Kecualikan negara",
+    "Routing.EmptyState.Feature1.description": "Jangan gunakan VPN untuk negara tertentu agar konten lokal terbuka langsung",
+    "Routing.EmptyState.Feature2.title": "Arahkan lalu lintas",
+    "Routing.EmptyState.Feature2.description": "Arahkan negara tertentu melalui server pilihan untuk akses optimal",
+    "Routing.EmptyState.Feature3.title": "Banyak aturan",
+    "Routing.EmptyState.Feature3.description": "Buat konfigurasi perutean kustom tanpa batas untuk berbagai kebutuhan",
+    "Routing.EmptyState.Feature4.title": "Kontrol penuh",
+    "Routing.EmptyState.Feature4.description": "Atur rute lalu lintas VPN untuk setiap tujuan",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title": "Pantau kuota",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description": "Anda selalu tahu sisa kuota",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.title": "Langsung tahu jika ada gangguan",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.description": "Jika VPN tiba-tiba terputus, Anda akan menerima notifikasi langsung",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.title": "Terima pembaruan penting",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.description": "Tidak ketinggalan patch keamanan atau fitur baru",
+    "Routing.Custom_Routing.Tailor_VPN.Gift.title": {
+      "value": "Hadiah %1$@ GB",
+      "comment": "%1$@ = free welcome gift GB from plans.free.welcomeGb (1).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Routing.Custom_Routing.Tailor_VPN.Gift.description": "Jika Anda mengaktifkan notifikasi sekarang",
+    "Routing.Custom_Routing.your_rules.main_server": "Server utama:",
+    "Routing.Custom_Routing.your_rules.bypass": "Lewati:",
+    "Routing.Custom_Routing.your_rules.direction": "Arah:",
+    "Routing.routing.title": "Perutean",
+    "RoutingOnboarding.ExcludeCountries.Description": "Lalu lintas lokal dari negara yang dipilih tidak akan melalui terowongan VPN",
+    "RoutingOnboarding.DirectTraffic.Description": "Dekatkan sumber daya online favorit Anda dengan merutekan melalui negara Anda sendiri",
+    "RoutingOnboarding.ExcludeEverything.Title": "Kecualikan semua",
+    "RoutingOnboarding.ExcludeEverything.Description": "Pilih arah yang menggunakan VPN",
+    "RoutingOnboarding.Button.Title": "Buat aturan baru",
+    "SelectedServer.upgradeButton.title": "Tingkatkan ke Premium",
+    "NetworkError.noInternet": "Tidak ada koneksi internet.",
+    "NetworkError.sslError": "Kesalahan koneksi server, mohon putuskan VPN",
+    "NetworkError.timeout": "Permintaan terlalu lama. Mohon periksa koneksi internet dan coba lagi",
+    "NetworkError.unknown": "Terjadi kesalahan",
+    "WindowAction.close.title": "Yakin ingin keluar dari Duality VPN? Koneksi VPN akan diputus.",
+    "WindowAction.close.yesButton.title": "Ya",
+    "WindowAction.close.noButton.title": "Tidak",
+    "Referral.Title": "Ajak teman",
+    "Referral.Subtitle": "Bagikan Duality VPN ke teman. Saat mereka mendaftar, Anda dan teman sama-sama mendapat kuota gratis.",
+    "Referral.Free.Title": "Rekomendasikan aplikasi dan dapatkan",
+    "Referral.Free.GB": {
+      "value": "%1$@ GB gratis",
+      "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Referral.Share.Title": "Tautan untuk dibagikan",
+    "Referral.Share.ShareLink": "Bagikan tautan",
+    "Referral.Share.ShareQR": "Bagikan QR",
+    "Referral.Invited.Title": "Anda mengundang",
+    "Referral.QR.Title": "Bagikan kode QR",
+    "Referral.QR.Description": "Pindai untuk mengajak teman",
+    "Referral.QR.ReferralLink": "Tautan referral Anda",
+    "Referral.QR.LinkCopied": "Tautan disalin",
+    "Referral.QR.Share": "Bagikan",
+    "Referral.QR.Unavailable": "Kode QR tidak tersedia",
+    "Referral.QR.GenerationFailed": "Gagal membuat kode QR",
+    "Notification.Switch.Title": "Selalu tahu status\nkuota Anda",
+    "ChangeLanguage.Arabic": "Arab",
+    "ChangeLanguage.Armenian": "Armenia",
+    "ChangeLanguage.Greek": "Yunani",
+    "ChangeLanguage.Hindi": "Hindi",
+    "ChangeLanguage.Indonesian": "Indonesia",
+    "ChangeLanguage.Italian": "Italia",
+    "ChangeLanguage.Kazakh": "Kazakh",
+    "ChangeLanguage.Kyrgyz": "Kirgistan",
+    "ChangeLanguage.Polish": "Polandia",
+    "ChangeLanguage.Portuguese": "Portugis",
+    "ChangeLanguage.Romanian": "Rumania",
+    "ChangeLanguage.Turkish": "Turki",
+    "ChangeLanguage.Ukrainian": "Ukraina",
+    "ChangeLanguage.Uzbek": "Uzbekistan",
+    "ChangeLanguage.Vietnamese": "Vietnam",
+    "Paywall.Onboarding.Title": "Dapatkan Duality Premium",
+    "Paywall.TrafficOut.Title": "Kuota gratis Anda sudah habis",
+    "Paywall.Subtitle": "Pilih paket. Batalkan kapan saja.",
+    "Paywall.Feature.1": "Server di seluruh dunia",
+    "Paywall.Feature.2": "Tidak ada batas kuota",
+    "Paywall.Feature.3": {
+      "value": "Hingga %1$@ perangkat",
+      "comment": "%1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "premiumDevices",
+          "type": "int"
+        }
+      ]
+    },
+    "Paywall.Feature.4": "Perutean pintar berdasarkan negara",
+    "Paywall.Plan.Yearly": "Tahunan",
+    "Paywall.Plan.Monthly": "Bulanan",
+    "Paywall.Plan.PerYear": "per tahun",
+    "Paywall.Plan.PerMonth": "per bulan",
+    "Paywall.Plan.Save": {
+      "value": "Hemat %1$@",
+      "comment": "Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%).",
+      "parameters": [
+        {
+          "name": "percent",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.Trial.Line": {
+      "value": "%1$@ gratis, lalu %2$@ %3$@",
+      "comment": "%1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store.",
+      "parameters": [
+        {
+          "name": "duration",
+          "type": "string"
+        },
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.CTA.Trial": "Coba gratis",
+    "Paywall.CTA.Subscribe": "Berlangganan",
+    "Paywall.Renewal": "Diperpanjang otomatis. Batalkan kapan saja di Pengaturan.",
+    "Paywall.Restore": "Pulihkan pembelian",
+    "Paywall.Terms": "Ketentuan Layanan",
+    "Paywall.Privacy": "Kebijakan Privasi",
+    "SignUp.WithEmail": "Daftar dengan e-mail",
+    "SignUp.WithApple": "Daftar dengan Apple",
+    "SignUp.WithGoogle": "Daftar dengan Google",
+    "RecoverAccount.Resend.Prompt": "Tidak menerima e-mail?",
+    "RecoverAccount.Resend.Button": "Kirim ulang e-mail",
+    "Dashboard.Welcome.Title": "Selamat datang di Duality VPN",
+    "Notification.Recommendation.Title": "Kami sangat menyarankan Anda mengaktifkan notifikasi karena:",
+    "Dashboard.Traffic.Available": "Tersedia",
+    "Dashboard.Traffic.NextResetInDays": {
+      "value": "Reset berikutnya dalam {count} {count, plural, other {hari}}",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.Traffic.NextResetInHours": {
+      "value": "Reset berikutnya dalam {count} {count, plural, other {jam}}",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.ButtonTitle.Disconnecting": "Memutuskan",
+    "Account.Subscription.Description.Status": "Status",
+    "Account.NotVerified": "Akun belum diverifikasi",
+    "CustomRouting.name.placeholder": "Masukkan nama aturan",
+    "Routing.UnnamedRule": "Aturan tanpa nama",
+    "Routing.EmptyList": "Daftar kosong",
+    "Dashboard.ConnectedInformation.SpeedKbps": {
+      "value": "{speed} Kb/s",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "speed",
+          "type": "String"
+        }
+      ]
+    },
+    "Dashboard.ConnectedInformation.PingMs": {
+      "value": "{ping} ms",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "ping",
+          "type": "String"
+        }
+      ]
+    },
+    "NetworkError.Title": "Kesalahan koneksi",
+    "NetworkError.invalidResponse": "Respons server tidak valid",
+    "NetworkError.unauthorized": "Hanya tersedia untuk pengguna yang sudah masuk",
+    "Errors.EmptySecureStorage": "Objek tidak ditemukan di penyimpanan aman",
+    "Errors.EmptyServerList": "Tidak ada server yang tersedia",
+    "Errors.TrafficNotAvailable": "Kuota VPN tidak tersedia",
+    "Errors.NoVpnPrivacyPolicy": "Tidak ada kebijakan privasi VPN",
+    "PolicyAcceptance.Vpn.Title": "Terima kebijakan privasi VPN",
+    "Common.Decline": "Tolak",
+    "Common.Retry": "Coba lagi",
+    "Subscriptions.PurchasePending": "Pembelian Anda sedang diproses. Pembelian akan diaktifkan setelah pembayaran dikonfirmasi.",
+    "Referral.Share.InvitationTitle": "Undangan ke Duality VPN",
+    "Referral.Share.Subject": "Coba Duality VPN",
+    "Subscriptions.Feature.NoLogs": "Tanpa log",
+    "PaywallBuilder.CTA.Trial": {
+      "value": "Coba %1$@ hari gratis",
+      "comment": "Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale.",
+      "parameters": [
+        {
+          "name": "days",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Title": "Masukkan kode",
+    "Code.Description": "Kunci voucher, kode referral dari teman, atau kode promo: ketik persis seperti yang Anda terima.",
+    "Code.Placeholder": "Kode Anda",
+    "Code.Redeem": "Tukarkan",
+    "Code.Voucher.Redeemed": {
+      "value": "Kode berhasil ditukarkan: %1$@ hingga %2$@.",
+      "comment": "Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app.",
+      "parameters": [
+        {
+          "name": "plan",
+          "type": "string"
+        },
+        {
+          "name": "date",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Referral.Applied": "Kode diterapkan. Kuota bonus sudah ditambahkan ke akun Anda.",
+    "Code.Error.NotFound": "Kode ini tidak ditemukan. Periksa lalu coba lagi.",
+    "Code.Error.AlreadyRedeemed": "Kode ini sudah pernah ditukarkan.",
+    "Code.Error.Unavailable": "Kode ini belum bisa ditukarkan saat ini. Kode tetap berlaku: hubungi dukungan dan kami akan membantu.",
+    "Code.Error.ActiveSubscription": "Anda sudah memiliki langganan aktif. Simpan kodenya: Anda bisa menukarkannya setelah langganan saat ini berakhir.",
+    "Code.Error.TooManyAttempts": "Terlalu banyak percobaan. Coba lagi nanti.",
+    "Code.Error.OwnCode": "Ini kode referral Anda sendiri. Bagikan ke teman-teman Anda.",
+    "Code.Error.Expired": "Kode ini sudah kedaluwarsa atau batas penggunaannya sudah habis.",
+    "Code.Error.AlreadyUsed": "Akun Anda sudah menerima bonus ini.",
+    "Code.Error.UnlimitedTraffic": "Paket Anda sudah memiliki kuota tanpa batas, jadi kode ini tidak menambahkan apa pun.",
+    "Router.Title": "Siapkan router",
+    "Router.Description": "Siapkan VPN di router Anda sekali, lalu semua perangkat di rumah memakainya, termasuk TV dan konsol game.",
+    "Router.Supported": "Untuk saat ini, berfungsi di router yang menjalankan OpenWrt.",
+    "Router.Computer": "Router disiapkan dari komputer. Kirim tautannya ke diri sendiri dan buka di sana.",
+    "Router.OpenGuide": "Buka panduan",
+    "Router.SendLink": "Kirim tautan ke saya"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Paywalls",
+  "description": "The Adapty placements the apps show a paywall on, and the custom tags of the paywall layouts. A layout holds no text of its own: every text element is a custom tag `<TAG/>` that the app fills at runtime from the app string the tag maps to. Prices come from Adapty's built-in product tags (`<PROD_PRICE/>`), never from here. The only version is the package version in package.json.",
+  "type": "object",
+  "definitions": {
+    "tag": {
+      "type": "string",
+      "pattern": "^PW_[A-Z0-9_]+$",
+      "description": "Custom tag name as written in the Adapty layout, without the brackets: `PW_F1` is `<PW_F1/>` there."
+    },
+    "key": {
+      "type": "string",
+      "pattern": "^Paywall\\.[A-Za-z0-9._]+$",
+      "description": "An app string key of localizations/app; only the Paywall namespace."
+    }
+  },
+  "properties": {
+    "version": false,
+    "lastUpdated": false,
+    "titleTag": {
+      "$ref": "#/definitions/tag",
+      "description": "The tag of the paywall title. Each placement maps it to its own `titleKey`."
+    },
+    "placements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Adapty placement id, as the apps request it."
+          },
+          "name": {
+            "type": "string",
+            "pattern": "^[a-z][A-Za-z0-9]*$",
+            "description": "The placement's name in the generated code (`DualityConfig.Paywall.Placement.onboarding`, `ConfigPaywallPlacement.onboarding`)."
+          },
+          "shownWhen": {
+            "type": "string",
+            "description": "When the app shows this placement."
+          },
+          "adaptyPaywallId": {
+            "type": ["string", "null"],
+            "description": "Id of the Adapty paywall currently assigned to the placement; null until the tag-only layout exists."
+          },
+          "titleKey": {
+            "$ref": "#/definitions/key",
+            "description": "The string the title tag shows on this placement."
+          },
+          "products": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "properties": {
+                "product": {
+                  "type": "string",
+                  "description": "Config product id (config/products.json)."
+                },
+                "highlighted": {
+                  "type": "boolean",
+                  "description": "The product the paywall selects and highlights first; exactly one per placement."
+                }
+              },
+              "required": ["product", "highlighted"],
+              "additionalProperties": false
+            },
+            "description": "The products of the paywall in display order."
+          }
+        },
+        "required": ["id", "name", "shownWhen", "adaptyPaywallId", "titleKey", "products"],
+        "additionalProperties": false
+      }
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "tag": {"$ref": "#/definitions/tag"},
+          "key": {"$ref": "#/definitions/key"},
+          "product": {
+            "type": "string",
+            "description": "Set when the string has runtime placeholders filled from a product in the store (trial duration, price, saving): the config product id. The app fills the tag from that product and resolves it to an empty string when the product has no such offer in its store."
+          }
+        },
+        "required": ["tag", "key"],
+        "additionalProperties": false
+      },
+      "description": "Every tag a layout contains besides the title tag, with the app string it shows."
+    }
+  },
+  "required": ["titleTag", "placements", "tags"],
+  "additionalProperties": false
+}

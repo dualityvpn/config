@@ -1,0 +1,29 @@
+{
+  "name": "duality-config",
+  "version": "9.0.0",
+  "description": "Duality VPN's catalogue reader and strings as a live-read package: products, plans and prices from a catalogue directory (an example ships), app and store copy in every locale.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.mjs"
+    }
+  },
+  "types": "./index.d.ts",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "examples/minimal",
+    "localizations"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dualityvpn/config.git"
+  },
+  "license": "GPL-3.0-only",
+  "private": false
+}

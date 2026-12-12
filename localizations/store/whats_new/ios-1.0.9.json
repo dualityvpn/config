@@ -1,0 +1,26 @@
+{
+  "description": "iOS 1.0.9: fast reconnect between Wi-Fi and cellular",
+  "texts": {
+    "en-US": "Faster, more reliable connections — the VPN now reconnects almost instantly when you switch between Wi‑Fi and cellular, so you stay protected without interruption. Plus stability improvements.",
+    "en-GB": "Faster, more reliable connections — the VPN now reconnects almost instantly when you switch between Wi‑Fi and cellular, so you stay protected without interruption. Plus stability improvements.",
+    "vi": "Kết nối nhanh và ổn định hơn — VPN giờ tự kết nối lại gần như tức thì khi bạn chuyển giữa Wi‑Fi và mạng di động, giúp bạn luôn được bảo vệ mà không bị gián đoạn. Cùng các cải thiện về độ ổn định.",
+    "pt-PT": "Ligações mais rápidas e fiáveis — a VPN reconecta-se agora quase instantaneamente ao alternar entre Wi‑Fi e dados móveis, mantendo-o protegido sem interrupções. Além de melhorias de estabilidade.",
+    "ru": "Соединение стало быстрее и надёжнее: VPN теперь почти мгновенно переподключается при переходе между Wi‑Fi и мобильной сетью, и вы остаётесь под защитой без перерывов. А также улучшения стабильности.",
+    "pt-BR": "Conexões mais rápidas e confiáveis — a VPN agora se reconecta quase instantaneamente ao alternar entre Wi‑Fi e dados móveis, mantendo você protegido sem interrupções. Além de melhorias de estabilidade.",
+    "fr-FR": "Des connexions plus rapides et plus fiables — le VPN se reconnecte désormais presque instantanément lorsque vous passez du Wi‑Fi aux données mobiles, pour rester protégé sans interruption. Ainsi que des améliorations de stabilité.",
+    "pl": "Szybsze i bardziej niezawodne połączenia — VPN łączy się teraz ponownie niemal natychmiast przy przełączaniu między Wi‑Fi a siecią komórkową, dzięki czemu pozostajesz chroniony bez przerw. Do tego poprawki stabilności.",
+    "es-MX": "Conexiones más rápidas y confiables — la VPN ahora se reconecta casi al instante al cambiar entre Wi‑Fi y datos móviles, para que sigas protegido sin interrupciones. Además de mejoras de estabilidad.",
+    "ar-SA": "اتصالات أسرع وأكثر موثوقية — تعيد شبكة VPN الاتصال الآن على الفور تقريبًا عند التبديل بين Wi‑Fi وبيانات الجوّال، لتبقى محميًا دون انقطاع. بالإضافة إلى تحسينات في الاستقرار.",
+    "el": "Ταχύτερες και πιο αξιόπιστες συνδέσεις — το VPN επανασυνδέεται πλέον σχεδόν ακαριαία όταν εναλλάσσεστε μεταξύ Wi‑Fi και δεδομένων κινητής, ώστε να παραμένετε προστατευμένοι χωρίς διακοπές. Επιπλέον βελτιώσεις σταθερότητας.",
+    "fr-CA": "Des connexions plus rapides et plus fiables — le VPN se reconnecte maintenant presque instantanément lorsque vous passez du Wi‑Fi aux données cellulaires, pour rester protégé sans interruption. En plus d'améliorations de la stabilité.",
+    "uk": "Швидші та надійніші з'єднання — VPN тепер перепідключається майже миттєво під час переходу між Wi‑Fi і мобільною мережею, тож ви залишаєтесь під захистом без перерв. А також покращення стабільності.",
+    "tr": "Daha hızlı ve daha güvenilir bağlantılar — VPN artık Wi‑Fi ile hücresel ağ arasında geçiş yaparken neredeyse anında yeniden bağlanır, böylece kesintisiz olarak korunmaya devam edersiniz. Ayrıca kararlılık iyileştirmeleri.",
+    "de-DE": "Schnellere und zuverlässigere Verbindungen — das VPN verbindet sich jetzt beim Wechsel zwischen WLAN und Mobilfunk nahezu sofort wieder, sodass du ohne Unterbrechung geschützt bleibst. Dazu Verbesserungen der Stabilität.",
+    "ja": "接続がより速く、より安定しました — Wi‑Fiとモバイル通信を切り替えるときも、VPNがほぼ瞬時に再接続するので、途切れることなく保護され続けます。さらに安定性も向上しました。",
+    "ro": "Conexiuni mai rapide și mai fiabile — VPN-ul se reconectează acum aproape instantaneu când comuți între Wi‑Fi și rețeaua mobilă, astfel încât rămâi protejat fără întreruperi. În plus, îmbunătățiri de stabilitate.",
+    "id": "Koneksi lebih cepat dan andal — VPN kini tersambung kembali hampir seketika saat Anda beralih antara Wi‑Fi dan seluler, sehingga Anda tetap terlindungi tanpa gangguan. Plus peningkatan stabilitas.",
+    "it": "Connessioni più rapide e affidabili — la VPN ora si riconnette quasi istantaneamente quando passi tra Wi‑Fi e rete cellulare, così resti protetto senza interruzioni. In più, miglioramenti della stabilità.",
+    "es-ES": "Conexiones más rápidas y fiables — la VPN ahora se reconecta casi al instante al cambiar entre Wi‑Fi y datos móviles, para que sigas protegido sin interrupciones. Además de mejoras de estabilidad.",
+    "hi": "तेज़ और अधिक भरोसेमंद कनेक्शन — अब जब आप Wi‑Fi और मोबाइल नेटवर्क के बीच स्विच करते हैं, तो VPN लगभग तुरंत फिर से कनेक्ट हो जाता है, ताकि आप बिना किसी रुकावट के सुरक्षित रहें। साथ ही स्थिरता में सुधार।"
+  }
+}

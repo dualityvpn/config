@@ -1,0 +1,255 @@
+{
+  "products": [
+    {
+      "id": "basic_yearly",
+      "name": "Basic Yearly",
+      "accessLevel": "basic",
+      "internalPackageId": "RECCURENT_BASIC",
+      "productType": "subscription",
+      "priceUSD": 30.0,
+      "periodMonths": 12,
+      "trial": {
+        "appStore": null,
+        "playStore": "P14D",
+        "playStoreOfferId": "example-offer-basic-year"
+      },
+      "ttlDays": 30,
+      "fallbackPackageId": "DEFAULT",
+      "features": [
+        "unlimited_speed",
+        "all_premium_servers",
+        "no_logging",
+        "up_to_3_devices"
+      ],
+      "gbLimit": null,
+      "unlimited": true,
+      "stores": {
+        "appStore": "example.basic.year",
+        "playStore": "example.basic.year",
+        "stripe": {
+          "productId": "prod_example_basic_year",
+          "priceId": "price_example_basic_year",
+          "supersededPriceIds": []
+        },
+        "customStore": "example.basic.year",
+        "external": {
+          "example_method": {
+            "price": 32,
+            "currency": "EUR"
+          }
+        }
+      }
+    },
+    {
+      "id": "premium_monthly",
+      "name": "Premium Monthly",
+      "accessLevel": "premium",
+      "internalPackageId": "RECURRENT_MEDIUM",
+      "productType": "subscription",
+      "priceUSD": 6.0,
+      "periodMonths": 1,
+      "trial": {
+        "appStore": "P14D",
+        "playStore": "P14D",
+        "playStoreOfferId": "example-offer-premium-month"
+      },
+      "ttlDays": 30,
+      "fallbackPackageId": "GRACE_PERIOD",
+      "features": [
+        "unlimited_speed",
+        "all_premium_servers",
+        "no_logging",
+        "geoip_routing",
+        "up_to_6_devices"
+      ],
+      "gbLimit": null,
+      "unlimited": true,
+      "stores": {
+        "appStore": "example.premium.month",
+        "playStore": "example.premium.month",
+        "stripe": {
+          "productId": "prod_example_premium_month",
+          "priceId": "price_example_premium_month",
+          "supersededPriceIds": [],
+          "testMode": {
+            "productId": "prod_example_test_premium_month",
+            "priceId": "price_example_test_premium_month"
+          }
+        },
+        "customStore": "example.premium.month",
+        "adapty": "example_manual_grant_premium",
+        "external": {
+          "example_method": {
+            "price": 6.5,
+            "currency": "EUR"
+          }
+        }
+      }
+    },
+    {
+      "id": "basic_monthly",
+      "name": "Basic Monthly",
+      "accessLevel": "basic",
+      "internalPackageId": "RECCURENT_BASIC",
+      "productType": "subscription",
+      "priceUSD": 4.0,
+      "periodMonths": 1,
+      "trial": {
+        "appStore": null,
+        "playStore": "P14D",
+        "playStoreOfferId": "example-offer-basic-month"
+      },
+      "ttlDays": 30,
+      "fallbackPackageId": "DEFAULT",
+      "features": [
+        "unlimited_speed",
+        "all_premium_servers",
+        "no_logging",
+        "up_to_3_devices"
+      ],
+      "gbLimit": null,
+      "unlimited": true,
+      "stores": {
+        "appStore": "example.basic.month",
+        "playStore": "example.basic.month",
+        "stripe": {
+          "productId": "prod_example_basic_month",
+          "priceId": "price_example_basic_month",
+          "supersededPriceIds": [
+            "price_example_basic_month_superseded"
+          ]
+        },
+        "customStore": "example.basic.month",
+        "telegramStars": {
+          "priceStars": 308
+        },
+        "adapty": "example_manual_grant_basic",
+        "external": {
+          "example_method": {
+            "price": 4.5,
+            "currency": "EUR"
+          }
+        }
+      }
+    },
+    {
+      "id": "premium_yearly",
+      "name": "Premium Yearly",
+      "accessLevel": "premium",
+      "internalPackageId": "RECURRENT_LARGE",
+      "productType": "subscription",
+      "priceUSD": 48.0,
+      "periodMonths": 12,
+      "trial": {
+        "appStore": "P14D",
+        "playStore": "P14D",
+        "playStoreOfferId": "example-offer-premium-year"
+      },
+      "ttlDays": 30,
+      "fallbackPackageId": "GRACE_PERIOD",
+      "features": [
+        "unlimited_speed",
+        "all_premium_servers",
+        "no_logging",
+        "geoip_routing",
+        "up_to_6_devices"
+      ],
+      "gbLimit": null,
+      "unlimited": true,
+      "stores": {
+        "appStore": "example.premium.year",
+        "playStore": "example.premium.year",
+        "stripe": {
+          "productId": "prod_example_premium_year",
+          "priceId": "price_example_premium_year",
+          "supersededPriceIds": []
+        },
+        "customStore": "example.premium.year",
+        "external": {
+          "example_method": {
+            "price": 52,
+            "currency": "EUR"
+          }
+        }
+      }
+    },
+    {
+      "id": "bandwidth_large",
+      "name": "Large Package",
+      "accessLevel": "premium",
+      "internalPackageId": "LARGE",
+      "productType": "consumable",
+      "priceUSD": 3.0,
+      "periodMonths": 0,
+      "trial": null,
+      "ttlDays": null,
+      "features": [
+        "one_time",
+        "never_expires"
+      ],
+      "gbLimit": 100,
+      "stores": {
+        "appStore": "example.data.large",
+        "playStore": "example.data.large",
+        "stripe": {
+          "productId": "prod_example_data_large",
+          "priceId": "price_example_data_large",
+          "supersededPriceIds": []
+        },
+        "customStore": "example.data.large"
+      }
+    },
+    {
+      "id": "bandwidth_small",
+      "name": "Small Package",
+      "accessLevel": "premium",
+      "internalPackageId": "SMALL",
+      "productType": "consumable",
+      "priceUSD": 1.0,
+      "periodMonths": 0,
+      "trial": null,
+      "ttlDays": null,
+      "features": [
+        "one_time",
+        "never_expires"
+      ],
+      "gbLimit": 10,
+      "stores": {
+        "appStore": "example.data.small",
+        "playStore": "example.data.small",
+        "stripe": {
+          "productId": "prod_example_data_small",
+          "priceId": "price_example_data_small",
+          "supersededPriceIds": []
+        },
+        "customStore": "example.data.small"
+      }
+    },
+    {
+      "id": "bandwidth_medium",
+      "name": "Medium Package",
+      "accessLevel": "premium",
+      "internalPackageId": "MEDIUM",
+      "productType": "consumable",
+      "priceUSD": 2.0,
+      "periodMonths": 0,
+      "trial": null,
+      "ttlDays": null,
+      "features": [
+        "one_time",
+        "never_expires"
+      ],
+      "gbLimit": 50,
+      "stores": {
+        "appStore": "example.data.medium",
+        "playStore": "example.data.medium",
+        "stripe": {
+          "productId": "prod_example_data_medium",
+          "priceId": "price_example_data_medium",
+          "supersededPriceIds": []
+        },
+        "customStore": "example.data.medium"
+      }
+    }
+  ]
+}

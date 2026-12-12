@@ -1,0 +1,191 @@
+{
+  "_comment": "What every Paywall.* string must satisfy, in every app locale (duality_config.rules). `maxLength`: the longest each string may be, in characters of the template (a placeholder counts as written, `%1$@` is four), so it fits a phone layout; every Paywall.* key has one. `forbiddenClaims`: phrases the copy must not hold, per app locale, matched in lower case; every app locale has a list. The free plan is capped, so nothing is \"unlimited\" or \"without limits\" in general (Premium has no traffic limit, and the copy says exactly that); there is no \"free VPN\" on a paywall; Premium covers up to plans.premium.maxDevices devices, not all of them. Numbers are not allowed at all: a number the config holds is a placeholder.",
+  "maxLength": {
+    "Paywall.Onboarding.Title": 40,
+    "Paywall.TrafficOut.Title": 40,
+    "Paywall.Subtitle": 60,
+    "Paywall.Feature.1": 40,
+    "Paywall.Feature.2": 40,
+    "Paywall.Feature.3": 40,
+    "Paywall.Feature.4": 40,
+    "Paywall.Plan.Yearly": 16,
+    "Paywall.Plan.Monthly": 16,
+    "Paywall.Plan.PerYear": 16,
+    "Paywall.Plan.PerMonth": 16,
+    "Paywall.Plan.Save": 20,
+    "Paywall.Trial.Line": 60,
+    "Paywall.CTA.Trial": 24,
+    "Paywall.CTA.Subscribe": 24,
+    "Paywall.Renewal": 100,
+    "Paywall.Restore": 36,
+    "Paywall.Terms": 36,
+    "Paywall.Privacy": 36
+  },
+  "forbiddenClaims": {
+    "en": [
+      "unlimited",
+      "without limits",
+      "no limits",
+      "limitless",
+      "free vpn",
+      "all devices",
+      "all your devices",
+      "any device"
+    ],
+    "ar": [
+      "غير محدود",
+      "بلا حدود",
+      "دون حدود",
+      "vpn مجاني",
+      "جميع الأجهزة",
+      "كل الأجهزة"
+    ],
+    "de": [
+      "unbegrenzt",
+      "unlimitiert",
+      "ohne limit",
+      "ohne grenzen",
+      "gratis-vpn",
+      "kostenloses vpn",
+      "kostenlose vpn",
+      "alle geräte",
+      "alle ihre geräte"
+    ],
+    "el": [
+      "απεριόριστ",
+      "χωρίς όρια",
+      "δωρεάν vpn",
+      "όλες τις συσκευές",
+      "όλες οι συσκευές"
+    ],
+    "es": [
+      "ilimitad",
+      "sin límites",
+      "vpn gratis",
+      "vpn gratuita",
+      "todos los dispositivos",
+      "todos tus dispositivos"
+    ],
+    "fr": [
+      "illimité",
+      "sans limites",
+      "vpn gratuit",
+      "tous les appareils",
+      "tous vos appareils"
+    ],
+    "hi": [
+      "असीमित",
+      "अनलिमिटेड",
+      "बिना सीमा",
+      "मुफ़्त vpn",
+      "मुफ्त vpn",
+      "सभी डिवाइस"
+    ],
+    "hy": [
+      "անսահմանափակ",
+      "առանց սահմանափակումների",
+      "անվճար vpn",
+      "բոլոր սարքեր"
+    ],
+    "id": [
+      "tanpa batas",
+      "tidak terbatas",
+      "unlimited",
+      "vpn gratis",
+      "semua perangkat"
+    ],
+    "it": [
+      "illimitat",
+      "senza limiti",
+      "vpn gratis",
+      "vpn gratuita",
+      "tutti i dispositivi"
+    ],
+    "ja": [
+      "無制限",
+      "制限なし",
+      "無料vpn",
+      "無料のvpn",
+      "すべてのデバイス",
+      "全デバイス"
+    ],
+    "kk": [
+      "шексіз",
+      "шектеусіз",
+      "тегін vpn",
+      "барлық құрылғы"
+    ],
+    "ky": [
+      "чексиз",
+      "чектөөсүз",
+      "акысыз vpn",
+      "бардык түзмөк"
+    ],
+    "pl": [
+      "nieograniczon",
+      "bez limitów",
+      "bez ograniczeń",
+      "darmowy vpn",
+      "darmowa vpn",
+      "wszystkie urządzenia",
+      "wszystkich urządze"
+    ],
+    "pt": [
+      "ilimitad",
+      "sem limites",
+      "vpn grátis",
+      "vpn gratuita",
+      "todos os dispositivos"
+    ],
+    "ro": [
+      "nelimitat",
+      "fără limite",
+      "vpn gratuit",
+      "toate dispozitivele"
+    ],
+    "ru": [
+      "безлимит",
+      "неограничен",
+      "без ограничений",
+      "без лимитов",
+      "бесплатный vpn",
+      "бесплатный впн",
+      "все устройства",
+      "всех устройств",
+      "всех ваших устройств"
+    ],
+    "tr": [
+      "sınırsız",
+      "limitsiz",
+      "ücretsiz vpn",
+      "bedava vpn",
+      "tüm cihaz"
+    ],
+    "uk": [
+      "безліміт",
+      "необмежен",
+      "без обмежень",
+      "без лімітів",
+      "безкоштовний vpn",
+      "безкоштовний впн",
+      "всі пристрої",
+      "усі пристрої",
+      "всіх пристроїв",
+      "усіх пристроїв"
+    ],
+    "uz": [
+      "cheksiz",
+      "cheklanmagan",
+      "cheklovsiz",
+      "bepul vpn",
+      "barcha qurilma"
+    ],
+    "vi": [
+      "không giới hạn",
+      "vô hạn",
+      "vpn miễn phí",
+      "tất cả thiết bị",
+      "mọi thiết bị"
+    ]
+  }
+}

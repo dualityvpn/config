@@ -1,0 +1,488 @@
+{
+  "metadata": {
+    "language": "uk",
+    "source": "iOS Localizable.strings"
+  },
+  "strings": {
+    "Navigation.Back": "Назад",
+    "Common.Premium": "Premium",
+    "Common.Disconnected": "Від'єднано",
+    "Common.Connected": "Під'єднано",
+    "Common.Cancel": "Скасувати",
+    "Common.Done": "Готово",
+    "Common.Update": "Оновити",
+    "Common.Delete": "Видалити",
+    "Common.MB": "МБ",
+    "Common.GB": "ГБ",
+    "Common.Email": "Електронна пошта",
+    "Common.Apple": "Apple",
+    "Common.Google": "Google",
+    "Common.Continue": "Продовжити",
+    "Dashboard.ButtonTitle.Disconnect": "Від'єднати",
+    "Dashboard.ButtonTitle.Connecting": "Під'єднання",
+    "Dashboard.ButtonTitle.Connect": "Під'єднати",
+    "Dashboard.ButtonTitle.Change": "Змінити",
+    "Dashboard.ButtonTitle.TryItNow": "Спробувати",
+    "Dashboard.ButtonTitle.Settings": "Налаштування поточного правила",
+    "Dashboard.Traffic.Used": "Використано",
+    "Dashboard.Traffic.NextReset": "Наступне скидання через",
+    "Dashboard.Traffic.NextReset.Days": "днів",
+    "Dashboard.Traffic.NextReset.Today": "Наступне скидання сьогодні",
+    "Dashboard.ConnectedInformation.MBS": "Мб/с",
+    "Dashboard.ConnectedInformation.Speed": "Швидкість",
+    "Dashboard.ConnectedInformation.Ms": "мс",
+    "Dashboard.ConnectedInformation.Ping": "Пінг",
+    "Dashboard.LimitExhausted.Title": "Ліміт вичерпано",
+    "Dashboard.LimitExhausted.Description": "Безкоштовний трафік закінчився. Він знову з'явиться після наступного скидання, а в Premium ліміту трафіку немає.",
+    "Dashboard.LimitExhausted.Button.Title": "Перейти на Premium",
+    "ClientVersion.alert.title": "Ця версія додатка застаріла. \nОновіть додаток.",
+    "Menu.exit": "Вихід",
+    "SignIn.Welcome": "З поверненням",
+    "SignIn.Welcome.Subtitle": "Вхід у Duality VPN",
+    "SignIn.NoAccount.Prompt": "Не маєте акаунта?",
+    "SignIn.NoAccount.SignUp": "Зареєструватися",
+    "SignIn.ForgotPassword": "Забули пароль?",
+    "SignIn.TitleButton": "Увійти",
+    "SigIn.Or": "Або",
+    "SigIn.Continue": "Продовжити з",
+    "SignUp.Welcome": "Ласкаво просимо",
+    "SignUp.Subtitle": "Створіть акаунт, щоб користуватися Duality VPN.",
+    "SignUp.Registration.Welcome": "Реєстрація",
+    "SignUp.Account.Prompt": "Уже маєте акаунт?",
+    "SignUp.Account.SignIn": "Увійти",
+    "SignUp.Registration.ToC": {
+      "value": "Я приймаю %1$@ і зобов'язуюся не порушувати закони країни, де користуюся сервісом, та оплачувати його.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.PrivacyPolicy": "Політика конфіденційності",
+    "SignUp.Registration.Privacy": {
+      "value": "Я приймаю документ «%1$@».",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.Registration.BandwidthPolicy": "Політика збору даних про пропускну здатність",
+    "SignUp.Registration.Bandwidth": {
+      "value": "Я приймаю документ «%1$@»: ці дані збираються, щоб поліпшувати сервіс і мережу.",
+      "parameters": [
+        {
+          "name": "arg1",
+          "type": "string"
+        }
+      ]
+    },
+    "SignUp.TitleButton": "Зареєструватися",
+    "PolicyAcceptance.Button.accept": "Прийняти",
+    "PolicyAcceptance.Success.title": "Усі документи прийнято",
+    "PolicyAcceptance.Success.subtitle": "Дякуємо, що прийняли документи. Тепер можна користуватися сервісом.",
+    "PolicyAcceptance.Error.title": "Документи не прийнято",
+    "PolicyAcceptance.Error.description": "Щоб користуватися сервісом, прийміть усі документи.",
+    "RecoverAccount.Welcome": "Скинути пароль",
+    "RecoverAccount.Prompt": "Введіть свою адресу e-mail, і ми надішлемо вам посилання для скидання пароля",
+    "RecoverAccount.TitleButton": "Скинути пароль",
+    "RecoverAccount.Success.Title": "Ми надішлемо вам посилання, де ви зможете змінити свій пароль.",
+    "Fields.Email.Title": "Ваш e-mail",
+    "Fields.Password.Title": "Ваш пароль",
+    "Fields.Password_Confirm.Title": "Повторіть пароль",
+    "FieldsErrors.Email.IsEmpty": "E-mail не може бути порожнім",
+    "FieldsErrors.Email.RegexFailed": "Введіть правильну адресу e-mail",
+    "FieldsErrors.Password.IsEmpty": "Пароль не може бути порожнім",
+    "FieldsErrors.Password.TooLowPrivacy": "Пароль має містити щонайменше 8 символів",
+    "FieldsErrors.Password.PasswordsDontMatch": "Паролі не збігаються",
+    "FieldsErrors.Password.TooLong": "Пароль занадто довгий",
+    "Settings.Title": "Налаштування",
+    "Settings.Profile_Section": "Налаштування профілю",
+    "Settings.Notifications": "Сповіщення",
+    "Settings.SelectServer": "Вибрати сервер",
+    "Settings.Subscriptions": "Підписки",
+    "Settings.About_Section": "Про додаток",
+    "Settings.PrivacyPolicy": "Політика конфіденційності",
+    "Settings.TermsOfService": "Умови використання",
+    "Settings.RateUs": "Оцініть нас",
+    "Settings.New": "Нове",
+    "Settings.KillSwitch.Title": "Kill switch",
+    "Settings.KillSwitch.Description": "Блокує весь трафік поза VPN, поки VPN увімкнено, зокрема коли з'єднання обривається. Пристрої в локальній мережі залишаються доступними.",
+    "Settings.KillSwitch.SystemDescription": "Android блокує трафік поза VPN, лише якщо в системних налаштуваннях VPN для Duality VPN увімкнено «Постійна мережа VPN» і «Блокувати з'єднання без VPN».",
+    "ChangeEmail.Title": "Змінити e-mail",
+    "ChangeEmail.Alert.EmailHadChanged.title": "Вашу адресу e-mail успішно змінено",
+    "ChangePassword.Title": "Змінити пароль",
+    "ChangePassword.NewPassword": "Новий пароль",
+    "ChangePassword.RepeatPassword": "Повторіть новий пароль",
+    "ChangePassword.Alert.PasswordHadChanged.title": "Ваш пароль успішно змінено",
+    "Account.Title": "Мій акаунт",
+    "Account.Change_Password": "Змінити пароль",
+    "Account.Delete_Account": "Видалити акаунт",
+    "Account.Restore_Purchases": "Відновити покупки",
+    "Account.Your_New_Email": "Ваш новий e-mail",
+    "Account.Your_Current_Password": "Ваш поточний пароль",
+    "Account.LogoutAlert.Title": "Вийти з акаунта?",
+    "Account.LogoutAlert.Buttons.logout": "Вийти",
+    "Account.DeleteAlert.Title": "Видалити акаунт",
+    "Account.DeleteAlert.Description": "Ви справді хочете видалити свій акаунт?",
+    "Account.RestoreAlert.Title": "Покупки успішно відновлено",
+    "Account.Subscription.SubscriptionType.Free": "Безкоштовний",
+    "Account.Subscription.SubscriptionType.Basic": "Базовий",
+    "Account.Subscription.Description.SubscriptionPlan": "Тариф",
+    "Account.Subscription.Description.Package": "Пакет",
+    "Account.Subscription.Description.NextReset": "Наступне скидання",
+    "Account.Subscription.Description.Remaining": "Залишилось",
+    "Account.Subscription.Description.RenewalDate": "Дата поновлення",
+    "Account.Subscription.Button.Premium": "Спробувати Premium",
+    "ChangeLanguage.Title": "Мова",
+    "ChangeLanguage.English": "Англійська",
+    "ChangeLanguage.Spanish": "Іспанська",
+    "ChangeLanguage.French": "Французька",
+    "ChangeLanguage.German": "Німецька",
+    "ChangeLanguage.Japanese": "Японська",
+    "ChangeLanguage.Russian": "Російська",
+    "ChangeLanguage.RestartRequired.Title": "Потрібен перезапуск",
+    "ChangeLanguage.RestartRequired.Message": "Щоб застосувати мову %@, додаток потрібно перезапустити. Перезапустити зараз?",
+    "ChangeLanguage.RestartRequired.RestartNow": "Перезапустити зараз",
+    "Network.title": "Мережа",
+    "Network.Routing.Title": "Не спрямовувати через VPN трафік у межах моєї країни",
+    "Network.Routing.Description": "Коли опцію ввімкнено, трафік у межах країни, де ви перебуваєте, іде напряму, минаючи VPN. Місцеві сайти й сервіси відкриваються швидше, а міжнародний трафік і далі захищає VPN.",
+    "Network.CustomRouting.Title": "Власна маршрутизація",
+    "Network.CustomRouting.Description": "Виберіть, який трафік іде через VPN",
+    "CustomRouting.name.title": "Назва",
+    "CustomRouting.mainServer.title": "Основний сервер",
+    "CustomRouting.mainServer.description": "Виберіть основний сервер",
+    "CustomRouting.mainServer.toast.description": "Через основний сервер за замовчуванням ідуть ваші дані.",
+    "CustomRouting.mainServer.excludeAll.title": "Виключити все",
+    "CustomRouting.title": "Створення правила",
+    "CustomRouting.FirstStep.Title": "Крок за кроком",
+    "CustomRouting.FirstStep.Description": "Під час створення правила ми рекомендуємо заповнювати поля поетапно — почніть з назви та основного сервера, потім продовжуйте послідовно",
+    "CustomRouting.settings.Button": "Налаштування",
+    "CustomRouting.bypass.title": "Обхід",
+    "CustomRouting.bypass.description": "Виберіть країни, трафік яких іде повз VPN",
+    "CustomRouting.exclusion.toast.description": "За допомогою функції «Обхід» ви можете вибрати країни, трафік яких обходитиме VPN і йтиме безпосередньо",
+    "CustomRouting.direction.title": "Напрямок",
+    "CustomRouting.direction.description": "За допомогою функції «Напрямок» ви можете вибрати конкретні країни та сервери для їх маршрутизації",
+    "CustomRouting.direction.toast.description": "Створіть власні правила: виберіть країну та сервер для неї",
+    "CustomRouting.addAnotherButton.title": "Додати ще",
+    "CustomRouting.saveButton.title": "Зберегти зміни",
+    "CustomRouting.createButton.title": "Створити",
+    "CustomRouting.selectedCountry": "Виберіть країну",
+    "CustomRouting.selectedServer": "Виберіть сервер",
+    "CustomRouting.allcountry": "Усі країни",
+    "CustomRouting.rule": "Правило",
+    "Subscriptions.title": "Тарифи",
+    "Subscriptions.Free.RenewalDate": "Дата поновлення:",
+    "Subscriptions.Free.ActiveUntil": "Діє до:",
+    "Subscriptions.Free.LifetimeSubscription": "Довічна підписка:",
+    "Subscriptions.button.title": "Купити",
+    "Subscriptions.Subscriptions.title": "Підписка",
+    "Subscriptions.Basic.description": "Сервери по всьому світу",
+    "Subscriptions.Basic.description2": "Необмежена швидкість",
+    "Subscriptions.Basic.description3": "Обмежена кількість користувачів на 1 сервері",
+    "Subscriptions.Premium.description": "Усе, що є в Базовому",
+    "Subscriptions.Premium.description3": "GeoIP-маршрутизація",
+    "Subscriptions.Monthly.label": "на місяць",
+    "Subscriptions.Yearly.label": "на рік",
+    "Subscriptions.Segment.monthly": "Місячна",
+    "Subscriptions.Segment.yearly": "Річна",
+    "Subscriptions.Package.Unlimited": {
+      "value": "Необмежено",
+      "comment": "Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited)."
+    },
+    "Subscriptions.Feature.UpTo": {
+      "value": "До %1$@ пристроїв",
+      "comment": "%1$@ = maxDevices from plans (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "count",
+          "type": "int"
+        }
+      ]
+    },
+    "Subscriptions.RenewalTerms": {
+      "value": "%1$@ %2$@, поновлюється автоматично. Скасувати можна будь-коли в Параметрах.",
+      "comment": "%1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label.",
+      "parameters": [
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Debug.appVersion": "Версія додатка",
+    "Debug.buildNumber": "Номер збірки",
+    "Biometric.buttonTitle.logout": "Вийти повністю",
+    "subscription.error_network": {
+      "value": "Сталася помилка мережі. Перевірте з'єднання.",
+      "comment": "Subscription error messages"
+    },
+    "subscription.error_server": "Сталася помилка сервера. Спробуйте пізніше.",
+    "subscription.error_invalid_product": "Інформація про продукт недійсна.",
+    "subscription.error_payment_failed": "Платіж не вдався. Спробуйте знову.",
+    "subscription.error_validation_failed": "Перевірка не вдалася. Перевірте свої дані.",
+    "subscription.error_product_fetch_failed": "Не вдається отримати інформацію про продукт.",
+    "subscription.error_restore_purchases_failed": "Не вдалося відновити попередні покупки.",
+    "Notification.Title": "Duality VPN",
+    "Notification.Message.Server_no_selected": "Виберіть сервер",
+    "Notification.Switch.Description": "Сповіщення про витрату трафіку, стан з'єднання та важливі події безпеки.",
+    "VPNError.file_writing_denied": "Дозвіл на запис файлу відхилено.",
+    "VPNError.explicitly_cancelled": "Операцію скасовано.",
+    "VPNError.configurationVerificationFailed": "Сервіс тимчасово недоступний через внутрішню помилку.",
+    "Routing.Custom_Routing.create_new_rule": "Створити нове",
+    "Routing.EmptyState.Feature1.title": "Виключити країни",
+    "Routing.EmptyState.Feature1.description": "Трафік вибраних країн іде напряму, повз VPN",
+    "Routing.EmptyState.Feature2.title": "Спрямувати трафік",
+    "Routing.EmptyState.Feature2.description": "Трафік вибраних країн іде через сервери, які ви вкажете",
+    "Routing.EmptyState.Feature3.title": "Кілька правил",
+    "Routing.EmptyState.Feature3.description": "Створюйте скільки завгодно правил для різних завдань",
+    "Routing.EmptyState.Feature4.title": "Повний контроль",
+    "Routing.EmptyState.Feature4.description": "Керуйте тим, як іде ваш VPN-трафік до кожного напрямку",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title": "Контроль трафіку",
+    "Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description": "Ви завжди знатимете, скільки трафіку залишилося",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.title": "Миттєво дізнавайтеся про збої",
+    "Routing.Custom_Routing.Tailor_VPN.Instantly.description": "Якщо VPN раптово від'єднається, ви отримаєте миттєве сповіщення",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.title": "Отримуйте критичні оновлення",
+    "Routing.Custom_Routing.Tailor_VPN.Updates.description": "Ви не пропустите оновлень безпеки та нових функцій",
+    "Routing.Custom_Routing.Tailor_VPN.Gift.title": {
+      "value": "%1$@ ГБ у подарунок",
+      "comment": "%1$@ = free welcome gift GB from plans.free.welcomeGb (1).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Routing.Custom_Routing.Tailor_VPN.Gift.description": "Якщо увімкнете сповіщення зараз",
+    "Routing.Custom_Routing.your_rules.main_server": "Основний сервер:",
+    "Routing.Custom_Routing.your_rules.bypass": "Обхід:",
+    "Routing.Custom_Routing.your_rules.direction": "Напрямок:",
+    "Routing.routing.title": "Маршрутизація",
+    "RoutingOnboarding.ExcludeCountries.Description": "Локальний трафік вибраних країн іде поза VPN-тунелем",
+    "RoutingOnboarding.DirectTraffic.Description": "Спрямовуйте трафік до потрібних сайтів через свою країну",
+    "RoutingOnboarding.ExcludeEverything.Title": "Виключити все",
+    "RoutingOnboarding.ExcludeEverything.Description": "Налаштуйте, які напрямки використовують VPN",
+    "RoutingOnboarding.Button.Title": "Створити нове правило",
+    "SelectedServer.upgradeButton.title": "Перейти на Premium",
+    "NetworkError.noInternet": "Немає інтернет-з'єднання.",
+    "NetworkError.sslError": "Помилка з'єднання із сервером. Вимкніть VPN",
+    "NetworkError.timeout": "Запит виконувався занадто довго. Перевірте з'єднання та спробуйте знову",
+    "NetworkError.unknown": "Щось пішло не так",
+    "WindowAction.close.title": "Справді вийти з Duality VPN? VPN-з'єднання буде розірвано.",
+    "WindowAction.close.yesButton.title": "Так",
+    "WindowAction.close.noButton.title": "Ні",
+    "Referral.Title": "Запросити друга",
+    "Referral.Subtitle": "Поділіться Duality VPN зі своїми друзями, і ви обоє отримаєте безкоштовний трафік, коли вони зареєструються.",
+    "Referral.Free.Title": "Рекомендуйте додаток і отримайте",
+    "Referral.Free.GB": {
+      "value": "%1$@ ГБ безкоштовно",
+      "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "int"
+        }
+      ]
+    },
+    "Referral.Share.Title": "Посилання для запрошення",
+    "Referral.Share.ShareLink": "Поділитися посиланням",
+    "Referral.Share.ShareQR": "Поділитися QR",
+    "Referral.Invited.Title": "Ви запросили",
+    "Referral.QR.Title": "Поділитися QR-кодом",
+    "Referral.QR.Description": "Відскануйте, щоб запросити друга",
+    "Referral.QR.ReferralLink": "Ваше реферальне посилання",
+    "Referral.QR.LinkCopied": "Посилання скопійовано",
+    "Referral.QR.Share": "Поділитися",
+    "Referral.QR.Unavailable": "QR-код недоступний",
+    "Referral.QR.GenerationFailed": "Не вдалося створити QR-код",
+    "Notification.Switch.Title": "Стежте за станом\nсвого трафіку",
+    "ChangeLanguage.Arabic": "Арабська",
+    "ChangeLanguage.Armenian": "Вірменська",
+    "ChangeLanguage.Greek": "Грецька",
+    "ChangeLanguage.Hindi": "Гінді",
+    "ChangeLanguage.Indonesian": "Індонезійська",
+    "ChangeLanguage.Italian": "Італійська",
+    "ChangeLanguage.Kazakh": "Казахська",
+    "ChangeLanguage.Kyrgyz": "Киргизька",
+    "ChangeLanguage.Polish": "Польська",
+    "ChangeLanguage.Portuguese": "Португальська",
+    "ChangeLanguage.Romanian": "Румунська",
+    "ChangeLanguage.Turkish": "Турецька",
+    "ChangeLanguage.Ukrainian": "Українська",
+    "ChangeLanguage.Uzbek": "Узбецька",
+    "ChangeLanguage.Vietnamese": "В'єтнамська",
+    "Paywall.Onboarding.Title": "Оформіть Duality Premium",
+    "Paywall.TrafficOut.Title": "Безкоштовний трафік закінчився",
+    "Paywall.Subtitle": "Оберіть тариф. Скасувати можна будь-коли.",
+    "Paywall.Feature.1": "Сервери по всьому світу",
+    "Paywall.Feature.2": "Без ліміту трафіку",
+    "Paywall.Feature.3": {
+      "value": "До %1$@ пристроїв",
+      "comment": "%1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced).",
+      "parameters": [
+        {
+          "name": "premiumDevices",
+          "type": "int"
+        }
+      ]
+    },
+    "Paywall.Feature.4": "Розумна маршрутизація за країнами",
+    "Paywall.Plan.Yearly": "Рік",
+    "Paywall.Plan.Monthly": "Місяць",
+    "Paywall.Plan.PerYear": "на рік",
+    "Paywall.Plan.PerMonth": "на місяць",
+    "Paywall.Plan.Save": {
+      "value": "Економія %1$@",
+      "comment": "Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%).",
+      "parameters": [
+        {
+          "name": "percent",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.Trial.Line": {
+      "value": "%1$@ безкоштовно, потім %2$@ %3$@",
+      "comment": "%1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store.",
+      "parameters": [
+        {
+          "name": "duration",
+          "type": "string"
+        },
+        {
+          "name": "price",
+          "type": "string"
+        },
+        {
+          "name": "period",
+          "type": "string"
+        }
+      ]
+    },
+    "Paywall.CTA.Trial": "Спробувати безкоштовно",
+    "Paywall.CTA.Subscribe": "Оформити підписку",
+    "Paywall.Renewal": "Підписка поновлюється автоматично. Скасувати можна будь-коли в Параметрах.",
+    "Paywall.Restore": "Відновити покупки",
+    "Paywall.Terms": "Умови використання",
+    "Paywall.Privacy": "Політика конфіденційності",
+    "SignUp.WithEmail": "Зареєструватися через e-mail",
+    "SignUp.WithApple": "Зареєструватися з Apple",
+    "SignUp.WithGoogle": "Зареєструватися через Google",
+    "RecoverAccount.Resend.Prompt": "Не отримали лист?",
+    "RecoverAccount.Resend.Button": "Надіслати ще раз",
+    "Dashboard.Welcome.Title": "Ласкаво просимо до Duality VPN",
+    "Notification.Recommendation.Title": "Ми наполегливо рекомендуємо увімкнути сповіщення, тому що:",
+    "Dashboard.Traffic.Available": "Доступно",
+    "Dashboard.Traffic.NextResetInDays": {
+      "value": "Наступне скидання через {count} {count, plural, one {день} few {дні} many {днів} other {дня}}",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.Traffic.NextResetInHours": {
+      "value": "Наступне скидання через {count} {count, plural, one {годину} few {години} many {годин} other {години}}",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "count",
+          "type": "num"
+        }
+      ]
+    },
+    "Dashboard.ButtonTitle.Disconnecting": "Від'єднання",
+    "Account.Subscription.Description.Status": "Статус",
+    "Account.NotVerified": "Акаунт не підтверджено",
+    "CustomRouting.name.placeholder": "Введіть назву правила",
+    "Routing.UnnamedRule": "Правило без назви",
+    "Routing.EmptyList": "Список порожній",
+    "Dashboard.ConnectedInformation.SpeedKbps": {
+      "value": "{speed} Кб/с",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "speed",
+          "type": "String"
+        }
+      ]
+    },
+    "Dashboard.ConnectedInformation.PingMs": {
+      "value": "{ping} мс",
+      "comment": "Native ICU string; the app fills the placeholders at runtime.",
+      "icuPlaceholders": [
+        {
+          "name": "ping",
+          "type": "String"
+        }
+      ]
+    },
+    "NetworkError.Title": "Помилка з'єднання",
+    "NetworkError.invalidResponse": "Неправильна відповідь сервера",
+    "NetworkError.unauthorized": "Доступно лише після входу в акаунт",
+    "Errors.EmptySecureStorage": "Об'єкт не знайдено в захищеному сховищі",
+    "Errors.EmptyServerList": "Доступних серверів не знайдено",
+    "Errors.TrafficNotAvailable": "VPN-трафік недоступний",
+    "Errors.NoVpnPrivacyPolicy": "Немає політики конфіденційності VPN",
+    "PolicyAcceptance.Vpn.Title": "Прийняти політику конфіденційності VPN",
+    "Common.Decline": "Відхилити",
+    "Common.Retry": "Повторити",
+    "Subscriptions.PurchasePending": "Ваша покупка обробляється. Її буде активовано, щойно платіж буде підтверджено.",
+    "Referral.Share.InvitationTitle": "Запрошення до Duality VPN",
+    "Referral.Share.Subject": "Спробуйте Duality VPN",
+    "Subscriptions.Feature.NoLogs": "Без логів",
+    "PaywallBuilder.CTA.Trial": {
+      "value": "%1$@ днів безкоштовно",
+      "comment": "Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale.",
+      "parameters": [
+        {
+          "name": "days",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Title": "Ввести код",
+    "Code.Description": "Ключ ваучера, реферальний код друга або промокод: введіть його так, як отримали.",
+    "Code.Placeholder": "Ваш код",
+    "Code.Redeem": "Активувати",
+    "Code.Voucher.Redeemed": {
+      "value": "Код активовано: %1$@ до %2$@.",
+      "comment": "Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app.",
+      "parameters": [
+        {
+          "name": "plan",
+          "type": "string"
+        },
+        {
+          "name": "date",
+          "type": "string"
+        }
+      ]
+    },
+    "Code.Referral.Applied": "Код застосовано. Бонусний трафік нараховано на ваш акаунт.",
+    "Code.Error.NotFound": "Такий код не знайдено. Перевірте його та спробуйте ще раз.",
+    "Code.Error.AlreadyRedeemed": "Цей код уже активовано.",
+    "Code.Error.Unavailable": "Зараз цей код не можна активувати. Він залишається дійсним: напишіть у підтримку, і ми допоможемо.",
+    "Code.Error.ActiveSubscription": "У вас уже є активна підписка. Збережіть код: його можна буде активувати, коли поточна підписка закінчиться.",
+    "Code.Error.TooManyAttempts": "Забагато спроб. Спробуйте пізніше.",
+    "Code.Error.OwnCode": "Це ваш власний реферальний код. Поділіться ним із друзями.",
+    "Code.Error.Expired": "Термін дії коду минув, або його вже використали максимальну кількість разів.",
+    "Code.Error.AlreadyUsed": "Ваш акаунт уже отримав цей бонус.",
+    "Code.Error.UnlimitedTraffic": "У вашому тарифі вже безлімітний трафік, тож цей код нічого не додасть.",
+    "Router.Title": "Налаштувати роутер",
+    "Router.Description": "Налаштуйте VPN на роутері один раз, і всі пристрої вдома працюватимуть через нього, зокрема телевізори та ігрові консолі.",
+    "Router.Supported": "Поки що підтримуються роутери з OpenWrt.",
+    "Router.Computer": "Роутер налаштовують із комп'ютера. Надішліть собі посилання й відкрийте його там.",
+    "Router.OpenGuide": "Відкрити інструкцію",
+    "Router.SendLink": "Надіслати посилання собі"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Store copy of one store locale",
+  "description": "localizations/store/locales/<locale>.json. Texts may hold {placeholder}s bound in localizations/store/store.json. The character limits (store.json `limits`) apply to the filled text and are checked by duality_config.tools.validate (rule StoreTextsFit), not here.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["metadata", "description", "whatsNew", "appStore", "googlePlay"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["language"],
+      "properties": {
+        "language": { "type": "string", "minLength": 1, "description": "Language name, e.g. 'English (US)'" },
+        "note": { "type": "string", "description": "Free note for whoever edits this locale" }
+      }
+    },
+    "description": {
+      "$ref": "#/definitions/text",
+      "description": "The App Store description"
+    },
+    "whatsNew": {
+      "$ref": "#/definitions/text",
+      "description": "Release note pushed with the App Store listing"
+    },
+    "appStore": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["subtitle", "keywords", "promotionalText"],
+      "properties": {
+        "subtitle": { "$ref": "#/definitions/text" },
+        "keywords": { "$ref": "#/definitions/text", "description": "Comma-separated keyword field" },
+        "promotionalText": { "$ref": "#/definitions/text" }
+      }
+    },
+    "googlePlay": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "shortDescription", "fullDescription", "whatsNew"],
+      "properties": {
+        "title": { "$ref": "#/definitions/text" },
+        "shortDescription": { "$ref": "#/definitions/text" },
+        "fullDescription": { "$ref": "#/definitions/text", "description": "The Google Play full description" },
+        "whatsNew": { "type": "string", "description": "Google Play release notes; empty means none are pushed" }
+      }
+    },
+    "inAppPurchases": {
+      "type": "object",
+      "description": "Display name and description by config product id (`premium_yearly`), a product of the catalogue in use",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "description"],
+        "properties": {
+          "name": { "$ref": "#/definitions/text" },
+          "description": { "$ref": "#/definitions/text" }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "text": { "type": "string", "minLength": 1 }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Store copy shared by every store locale",
+  "description": "localizations/store/store.json: the app name, the store character limits, and the placeholder bindings of the store copy.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["appName", "limits", "placeholders", "bindings"],
+  "properties": {
+    "_comment": { "type": "string" },
+    "appName": { "type": "string", "minLength": 1 },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["appStore", "googlePlay"],
+      "properties": {
+        "appStore": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "subtitle", "keywords", "promotionalText", "description", "whatsNew",
+                       "inAppPurchaseName", "inAppPurchaseDescription"],
+          "properties": {
+            "name": { "const": 30 },
+            "subtitle": { "const": 30 },
+            "keywords": { "const": 100 },
+            "promotionalText": { "const": 170 },
+            "description": { "const": 4000 },
+            "whatsNew": { "const": 4000 },
+            "inAppPurchaseName": { "const": 30 },
+            "inAppPurchaseDescription": { "const": 45 }
+          }
+        },
+        "googlePlay": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["title", "shortDescription", "fullDescription", "whatsNew"],
+          "properties": {
+            "title": { "const": 30 },
+            "shortDescription": { "const": 80 },
+            "fullDescription": { "const": 4000 },
+            "whatsNew": { "const": 500 }
+          }
+        }
+      }
+    },
+    "placeholders": {
+      "type": "object",
+      "description": "Placeholder name -> what it holds",
+      "additionalProperties": { "type": "string" }
+    },
+    "bindings": {
+      "type": "object",
+      "description": "Placeholder name -> config path (plans.<plan>.<field>, referral.<field>, products.<id>.<field>)",
+      "additionalProperties": { "type": "string", "pattern": "^(plans|referral|products)\\." }
+    },
+    "overLimitAccepted": {
+      "type": "object",
+      "description": "Store locales whose texts of one kind are over the limit and accepted until the owner shortens them: reported, not failed. A locale listed here whose texts fit fails validation, so the list only shrinks.",
+      "additionalProperties": false,
+      "properties": {
+        "inAppPurchaseDescription": {
+          "type": "array",
+          "items": { "type": "string" },
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

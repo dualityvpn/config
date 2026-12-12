@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "language": "Japanese (Japan)"
+  },
+  "description": "Duality - VPN & Proxyは、高速で安全、プライベートなインターネットアクセスを提供します — 無料プランでスタート。公共Wi-Fiでの閲覧、リモートワーク、または単に安心感を求める場合でも、Dualityがあなたのデータを保護し、高速な接続を維持します。\n\nDualityの違いとは？スプリットトンネリングとカスタムルーティングです。どのアプリやウェブサイトをVPN経由にし、どれを直接接続するかを選択できます。自国内のローカルトラフィックを除外して超高速のローカル速度を実現しながら、それ以外のすべてにはフルVPN保護を維持。GeoIPルーティング（Premium）により、速度とプライバシーの両方を最適化するインテリジェントな位置情報ベースの接続を実現します。\n\n機能：\n\t•\t無料プラン — 複雑な設定不要、数秒で接続\n\t•\tキルスイッチ設定 — VPNがオンの間、VPNを通らない通信をブロック\n\t•\tスプリットトンネリング — 選択したトラフィックのみをVPN経由でルーティング\n\t•\tGeoIPルーティング（Premium）— 位置情報ベースのスマートなサーバー選択\n\t•\t厳格なノーログポリシー — あなたのアクティビティを追跡、保存、販売することは一切ありません\n\t•\tベーシックで最大{basicDevices}台、Premiumで最大{premiumDevices}台のデバイス\n\t•\tiPhone、iPad、Macに対応\n\t•\tFace IDと生体認証による素早く安全なアクセス\n\t•\tトラフィック監視とアラート — データ使用量を常に把握\n\t•\t接続中のローカルネットワークアクセス — プリンター、スマートホームデバイスなどを利用可能\n\t•\tワンタップ接続 — 即座に保護を開始\n\t•\t高速通信、スロットリングなし — ストリーミング、ダウンロード、ブラウジングも快適\n\nニーズに合わせた柔軟なプラン：\n\t•\t無料 — Premium機能を7日間無料でお試し\n\t•\tベーシック — 最大{basicDevices}台のデバイスをフルVPN機能で保護\n\t•\tPremium — 最大{premiumDevices}台のデバイス、GeoIPルーティング\n\n今すぐDuality - VPN & Proxyをダウンロードして、オンラインプライバシーを自分の手に。高速で、あなたのブラウジングスタイルに合わせて設計されています。無料プランから始められます。\n\nアプリはAppleの標準利用規約（EULA）を使用しています https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "whatsNew": "バージョン 1.0.7 — Dualityが14の新しい言語に対応しました！アラビア語、ヒンディー語、インドネシア語、イタリア語、ポーランド語、ギリシャ語、ルーマニア語、トルコ語、ウクライナ語、ベトナム語、ポルトガル語（ポルトガル・ブラジル）、スペイン語（メキシコ）、フランス語（カナダ）を追加しました。パフォーマンスと安定性の向上。",
+  "appStore": {
+    "subtitle": "高速で安全、無料プランあり",
+    "keywords": "アプリ,おすすめ,設定,セキュリティ,プライバシー,匿名,暗号化,WiFi,iPhone,ブイピーエヌ,海外,保護,IP変更,無制限,通信",
+    "promotionalText": "超高速VPN。スプリットトンネリング、ゼロログで安心。プライベートに閲覧。{premiumDevices}台保護 — Premium7日間無料お試し。"
+  },
+  "googlePlay": {
+    "title": "Duality VPN: 高速・安全なVPN",
+    "shortDescription": "無料プランのある高速・安全なVPN。プライベートブラウジング、Wi-Fi保護。",
+    "fullDescription": "Duality - VPN & Proxyは、高速で安全、プライベートなインターネットアクセスを提供します — 無料プランでスタート。公共Wi-Fiでの閲覧、リモートワーク、または単に安心感を求める場合でも、Dualityがあなたのデータを保護し、高速な接続を維持します。\n\nDualityの違いとは？スプリットトンネリングとカスタムルーティングです。どのアプリやウェブサイトをVPN経由にし、どれを直接接続するかを選択できます。自国内のローカルトラフィックを除外して超高速のローカル速度を実現しながら、それ以外のすべてにはフルVPN保護を維持。GeoIPルーティング（Premium）により、速度とプライバシーの両方を最適化するインテリジェントな位置情報ベースの接続を実現します。\n\n機能：\n\t•\t無料プラン — 複雑な設定不要、数秒で接続\n\t•\tAndroidの常時接続VPNと「VPNなしの接続をブロック」に対応\n\t•\tスプリットトンネリング — 選択したトラフィックのみをVPN経由でルーティング\n\t•\tGeoIPルーティング（Premium）— 位置情報ベースのスマートなサーバー選択\n\t•\t厳格なノーログポリシー — あなたのアクティビティを追跡、保存、販売することは一切ありません\n\t•\tベーシックで最大{basicDevices}台、Premiumで最大{premiumDevices}台のデバイス\n\t•\tAndroidスマートフォン、タブレット、Meta Questに対応\n\t•\tトラフィック監視とアラート — データ使用量を常に把握\n\t•\t接続中のローカルネットワークアクセス — プリンター、スマートホームデバイスなどを利用可能\n\t•\tワンタップ接続 — 即座に保護を開始\n\t•\t高速通信、スロットリングなし — ストリーミング、ダウンロード、ブラウジングも快適\n\nニーズに合わせた柔軟なプラン：\n\t•\t無料 — 料金なしですぐに始められます\n\t•\tベーシック — 最大{basicDevices}台のデバイスをフルVPN機能で保護\n\t•\tPremium — 最大{premiumDevices}台のデバイス、GeoIPルーティング\n\n今すぐDuality - VPN & Proxyをダウンロードして、オンラインプライバシーを自分の手に。高速で、あなたのブラウジングスタイルに合わせて設計されています。無料プランから始められます。",
+    "whatsNew": "パフォーマンスと安定性の向上。"
+  },
+  "inAppPurchases": {
+    "bandwidth_small": {
+      "name": "{smallGb}GBパッケージ",
+      "description": "Duality - VPN & Proxyサービス用の{smallGb}GBの安全なデータを取得"
+    },
+    "bandwidth_medium": {
+      "name": "{mediumGb}GBパッケージ",
+      "description": "Duality - VPN & Proxyサービス用の{mediumGb}GBの安全なデータを取得"
+    },
+    "bandwidth_large": {
+      "name": "{largeGb}GBパッケージ",
+      "description": "Duality - VPN & Proxyサービス用の{largeGb}GBの安全なデータを取得"
+    },
+    "premium_monthly": {
+      "name": "プレミアム 1ヶ月",
+      "description": "Duality - VPN & Proxyへの1ヶ月間のプレミアムアクセス"
+    },
+    "basic_monthly": {
+      "name": "ベーシック 1ヶ月",
+      "description": "Duality - VPN & Proxyへの1ヶ月間のベーシックアクセス"
+    },
+    "basic_yearly": {
+      "name": "ベーシック 1年",
+      "description": "Duality - VPN & Proxyへの1年間のベーシックアクセス - 最もお得!"
+    },
+    "premium_yearly": {
+      "name": "プレミアム 1年",
+      "description": "Duality - VPN & Proxyの全機能への1年間のプレミアムアクセス"
+    }
+  }
+}

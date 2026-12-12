@@ -1,0 +1,212 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Product Catalog",
+  "description": "The only version is the package version in package.json; data files carry no `version` or `lastUpdated` of their own (rejected here).",
+  "type": "object",
+  "definitions": {
+    "trialDuration": {
+      "type": ["string", "null"],
+      "pattern": "^P[1-9][0-9]*[DWMY]$",
+      "description": "ISO 8601 duration of the free trial in one store, or null when that store has none."
+    }
+  },
+  "properties": {
+    "version": false,
+    "lastUpdated": false,
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique product identifier"
+          },
+          "internalPackageId": {
+            "type": "string",
+            "description": "Maps to backend PackageID enum"
+          },
+          "accessLevel": {
+            "type": "string",
+            "enum": ["free", "basic", "premium"],
+            "description": "Access level granted by this product"
+          },
+          "productType": {
+            "type": "string",
+            "enum": ["consumable", "subscription", "recurring"],
+            "description": "Type of product"
+          },
+          "name": {
+            "type": "string",
+            "description": "Human-readable product name"
+          },
+          "description": {
+            "type": "string",
+            "description": "Product description"
+          },
+          "stores": {
+            "type": "object",
+            "properties": {
+              "appStore": {
+                "type": "string",
+                "description": "Apple App Store product ID"
+              },
+              "playStore": {
+                "type": "string",
+                "description": "Google Play Store product ID"
+              },
+              "stripe": {
+                "type": "object",
+                "properties": {
+                  "productId": {
+                    "type": "string",
+                    "description": "Stripe product ID"
+                  },
+                  "priceId": {
+                    "type": "string",
+                    "pattern": "^price_",
+                    "description": "Current Stripe price ID (the one new purchases are sold on)"
+                  },
+                  "supersededPriceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^price_"
+                    },
+                    "uniqueItems": true,
+                    "default": [],
+                    "description": "Stripe price IDs this product was sold on before priceId replaced them. Deactivated in Stripe, but existing subscribers keep renewing on them, so they must still resolve to this product. Append the old priceId here whenever priceId changes; never remove an entry."
+                  },
+                  "testMode": {
+                    "type": "object",
+                    "properties": {
+                      "productId": {
+                        "type": "string",
+                        "description": "Stripe product ID in test mode"
+                      },
+                      "priceId": {
+                        "type": "string",
+                        "pattern": "^price_",
+                        "description": "Stripe price ID in test mode"
+                      }
+                    },
+                    "required": ["productId", "priceId"],
+                    "additionalProperties": false,
+                    "description": "The copy of the product in Stripe test mode (livemode=false), for integration tests against the Stripe test API. Optional."
+                  }
+                },
+                "required": ["productId", "priceId"]
+              },
+              "customStore": {
+                "type": "string",
+                "description": "Product ID in the Adapty custom stores the backend registers the sales it makes itself in: Telegram Stars, vouchers and the payment methods of plans.json paymentMethods (each in its adaptyStore)."
+              },
+              "telegramStars": {
+                "type": "object",
+                "properties": {
+                  "priceStars": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "description": "Price in Telegram Stars (currency XTR) of one period of the product, sold as a one-off purchase without auto-renewal. Set independently of priceUSD; chosen so that the Stars payout is about priceUSD."
+                  }
+                },
+                "required": ["priceStars"],
+                "additionalProperties": false,
+                "description": "Present only on products sold for Telegram Stars through the bot. The product is identified there by its config id."
+              },
+              "adapty": {
+                "type": "string",
+                "description": "Pseudo product ID under which the Adapty dashboard grants this product's access by hand. Optional: a product without it cannot be granted from the dashboard."
+              },
+              "external": {
+                "type": "object",
+                "propertyNames": {
+                  "pattern": "^[a-z][a-z0-9_]*$"
+                },
+                "additionalProperties": {
+                  "type": "object",
+                  "properties": {
+                    "price": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "description": "Price of one period of the product with this payment method, in currency. Set independently of priceUSD."
+                    },
+                    "currency": {
+                      "type": "string",
+                      "pattern": "^[A-Z]{3}$",
+                      "description": "ISO 4217 currency of price."
+                    }
+                  },
+                  "required": ["price", "currency"],
+                  "additionalProperties": false
+                },
+                "description": "The prices of the product with the payment methods of plans.json paymentMethods, by method id. Optional: a method not named here does not sell the product."
+              }
+            },
+            "required": ["appStore", "playStore", "stripe", "customStore"]
+          },
+          "priceUSD": {
+            "type": "number",
+            "minimum": 0,
+            "description": "Canonical price in USD (single source of truth). Seeded from App Store US prices; pushers derive Stripe (exact), Apple (nearest price point) and Google (base) from this."
+          },
+          "gbLimit": {
+            "type": ["integer", "null"],
+            "minimum": 0,
+            "description": "Data limit in GB. null when unlimited (see 'unlimited')."
+          },
+          "unlimited": {
+            "type": "boolean",
+            "default": false,
+            "description": "true when the product grants unlimited data (no volume cap)."
+          },
+          "periodMonths": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Subscription period in months (0 for one-time)"
+          },
+          "trial": {
+            "oneOf": [
+              {"type": "null"},
+              {
+                "type": "object",
+                "properties": {
+                  "appStore": {"$ref": "#/definitions/trialDuration"},
+                  "playStore": {"$ref": "#/definitions/trialDuration"},
+                  "playStoreOfferId": {"type": "string", "description": "Id of the Google Play offer that carries the trial (subscriptions.basePlans.offers). The Adapty product offer and the paywalls point at it."}
+                },
+                "required": ["appStore", "playStore"],
+                "additionalProperties": false
+              }
+            ],
+            "description": "Free trial for a new subscriber, per store, as the store has it (App Store introductory offer, Google Play offer): an ISO 8601 duration such as P14D, or null where that store has none. null when neither store has one. Copied from the stores, never set here first."
+          },
+          "ttlDays": {
+            "type": ["integer", "null"],
+            "minimum": 0,
+            "description": "Time to live in days (null for never expires)"
+          },
+          "fallbackPackageId": {
+            "type": ["string", "null"],
+            "description": "Package to fallback to after expiration"
+          },
+          "features": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "List of feature IDs included with this product"
+          },
+          "isManualGrant": {
+            "type": "boolean",
+            "default": false,
+            "description": "Whether this is a manual grant from Adapty dashboard"
+          }
+        },
+        "required": ["id", "internalPackageId", "accessLevel", "productType", "stores", "priceUSD",
+                     "gbLimit", "periodMonths", "trial"]
+      }
+    }
+  },
+  "required": ["products"]
+}

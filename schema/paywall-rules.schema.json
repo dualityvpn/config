@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Rules of the paywall copy",
+  "description": "localizations/app/rules/paywall.json: the longest each Paywall.* string may be and the claims each app locale's copy must not make.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["maxLength", "forbiddenClaims"],
+  "properties": {
+    "_comment": { "type": "string" },
+    "maxLength": {
+      "type": "object",
+      "propertyNames": { "pattern": "^Paywall\\." },
+      "additionalProperties": { "type": "integer", "minimum": 1 }
+    },
+    "forbiddenClaims": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

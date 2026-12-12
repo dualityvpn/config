@@ -1,0 +1,26 @@
+{
+  "description": "iOS 1.0.8",
+  "texts": {
+    "en-US": "Version 1.0.8 — Faster connections and smarter server selection. Refreshed interface for easier navigation. Improved security and stability. Minor bug fixes.",
+    "en-GB": "Version 1.0.8 — Faster connections and smarter server selection. Refreshed interface for easier navigation. Improved security and stability. Minor bug fixes.",
+    "es-ES": "Versión 1.0.8 — Conexiones más rápidas y selección de servidor más inteligente. Interfaz renovada para una navegación más sencilla. Mayor seguridad y estabilidad. Correcciones menores.",
+    "es-MX": "Versión 1.0.8 — Conexiones más rápidas y selección de servidor más inteligente. Interfaz renovada para navegar con mayor facilidad. Más seguridad y estabilidad. Correcciones menores.",
+    "fr-FR": "Version 1.0.8 — Connexions plus rapides et sélection de serveur plus intelligente. Interface rafraîchie pour une navigation simplifiée. Sécurité et stabilité accrues. Corrections mineures.",
+    "fr-CA": "Version 1.0.8 — Connexions plus rapides et sélection de serveur plus intelligente. Interface rafraîchie pour une navigation simplifiée. Sécurité et stabilité accrues. Corrections mineures.",
+    "de-DE": "Version 1.0.8 — Schnellere Verbindungen und intelligentere Serverauswahl. Überarbeitete Oberfläche für einfachere Navigation. Verbesserte Sicherheit und Stabilität. Kleinere Fehlerbehebungen.",
+    "it": "Versione 1.0.8 — Connessioni più rapide e selezione del server più intelligente. Interfaccia rinnovata per una navigazione più semplice. Maggiore sicurezza e stabilità. Correzioni minori.",
+    "pt-BR": "Versão 1.0.8 — Conexões mais rápidas e seleção de servidor mais inteligente. Interface renovada para navegação mais fácil. Mais segurança e estabilidade. Correções menores.",
+    "pt-PT": "Versão 1.0.8 — Ligações mais rápidas e seleção de servidor mais inteligente. Interface renovada para navegação mais fácil. Maior segurança e estabilidade. Correções menores.",
+    "ru": "Версия 1.0.8 — Более быстрые соединения и умный подбор сервера. Обновлённый интерфейс для удобной навигации. Улучшенная безопасность и стабильность. Мелкие исправления.",
+    "uk": "Версія 1.0.8 — Швидші з'єднання та розумніший вибір сервера. Оновлений інтерфейс для зручнішої навігації. Покращена безпека та стабільність. Дрібні виправлення.",
+    "pl": "Wersja 1.0.8 — Szybsze połączenia i inteligentniejszy dobór serwera. Odświeżony interfejs ułatwia nawigację. Większe bezpieczeństwo i stabilność. Drobne poprawki.",
+    "tr": "Sürüm 1.0.8 — Daha hızlı bağlantılar ve daha akıllı sunucu seçimi. Yenilenen arayüzle kolay gezinme. Geliştirilmiş güvenlik ve kararlılık. Küçük hata düzeltmeleri.",
+    "ja": "バージョン1.0.8 — 接続がさらに高速化し、サーバー選択がより賢くなりました。ナビゲーションしやすい新インターフェース。セキュリティと安定性の向上。軽微な不具合修正。",
+    "ar-SA": "الإصدار 1.0.8 — اتصالات أسرع واختيار خادم أذكى. واجهة محدّثة لتصفح أسهل. تحسينات في الأمان والاستقرار. إصلاحات طفيفة.",
+    "hi": "वर्शन 1.0.8 — तेज़ कनेक्शन और बेहतर सर्वर चयन। आसान नेविगेशन के लिए नया इंटरफ़ेस। बेहतर सुरक्षा और स्थिरता। छोटे बग सुधार।",
+    "id": "Versi 1.0.8 — Koneksi lebih cepat dan pemilihan server lebih cerdas. Antarmuka baru untuk navigasi lebih mudah. Keamanan dan stabilitas yang ditingkatkan. Perbaikan minor.",
+    "vi": "Phiên bản 1.0.8 — Kết nối nhanh hơn và chọn máy chủ thông minh hơn. Giao diện làm mới giúp điều hướng dễ dàng. Bảo mật và ổn định tốt hơn. Sửa lỗi nhỏ.",
+    "ro": "Versiunea 1.0.8 — Conexiuni mai rapide și selectare mai inteligentă a serverului. Interfață împrospătată pentru navigare ușoară. Securitate și stabilitate îmbunătățite. Remedieri minore.",
+    "el": "Έκδοση 1.0.8 — Ταχύτερες συνδέσεις και εξυπνότερη επιλογή διακομιστή. Ανανεωμένη διεπαφή για ευκολότερη πλοήγηση. Βελτιωμένη ασφάλεια και σταθερότητα. Μικρές διορθώσεις."
+  }
+}
