@@ -22,7 +22,7 @@ package for Python and npm.
 [Backend](https://github.com/dualityvpn/backend) ·
 [Site](https://github.com/dualityvpn/site) ·
 [iOS and macOS](https://github.com/dualityvpn/ios) ·
-[Android](https://github.com/dualityvpn/android) ·
+[Android and Windows](https://github.com/dualityvpn/flutter) ·
 **Config** ·
 [Node](https://github.com/dualityvpn/node)
 
