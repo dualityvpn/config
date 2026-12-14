@@ -27,8 +27,8 @@ def test_data_file_matches_its_schema(data_file):
     jsonschema.validate(document(data_file), schema)
 
 
-def test_app_locales_are_the_twenty_one_the_readme_lists():
-    """What the README states; every one has every key (tests/test_localizations.py)."""
+def test_app_locales_are_the_twenty_one_the_documentation_lists():
+    """What the README and the wiki state; every one has every key (tests/test_localizations.py)."""
     assert APP_LOCALES == ["ar", "de", "el", "en", "es", "fr", "hi", "hy", "id", "it", "ja", "kk", "ky", "pl", "pt",
                            "ro", "ru", "tr", "uk", "uz", "vi"]
 
