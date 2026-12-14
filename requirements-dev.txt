@@ -1,5 +1,0 @@
-# Tools for validating, testing and building this repo (CI and local).
-# The published packages themselves have no dependencies.
-jsonschema>=4
-pytest>=8
-build>=1

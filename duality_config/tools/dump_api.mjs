@@ -2,13 +2,13 @@
 // Print everything the npm package API returns, as JSON. Twin of
 // duality_config/tools/dump_api.py; the two outputs must be identical.
 //
-//   node duality_config/tools/dump_api.mjs [path/to/index.mjs]   (default: this checkout)
+//   node duality_config/tools/dump_api.mjs [path/to/js/index.mjs]   (default: this checkout)
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 
 const here = dirname(fileURLToPath(import.meta.url));
-const entry = process.argv[2] ? resolve(process.argv[2]) : join(here, '..', '..', 'index.mjs');
+const entry = process.argv[2] ? resolve(process.argv[2]) : join(here, '..', '..', 'js', 'index.mjs');
 const dc = await import(pathToFileURL(entry).href);
 
 function accepts(key, locale, name) {

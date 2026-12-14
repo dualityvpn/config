@@ -2,7 +2,7 @@
 
   1. build the wheel, install it alone into a fresh venv, import it from outside the repository
      and dump every accessor (`python -m duality_config.tools.dump_api`);
-  2. `npm pack`, unpack the tarball, load its index.mjs and dump the same (`dump_api.mjs`);
+  2. `npm pack`, unpack the tarball, load its js/index.mjs and dump the same (`dump_api.mjs`);
   3. fail unless wheel == tarball == checkout, and the wheel's version is the package.json version.
 
 The Python-only tooling (`duality_config.rules`, `duality_config.tools`) has no npm twin, so it is
@@ -141,7 +141,7 @@ class PackageCheck:
                 archive.extractall(target, filter="data")
             else:
                 archive.extractall(target)
-        entry = target / "package" / "index.mjs"
+        entry = target / "package" / "js" / "index.mjs"
         dump = json.loads(self.run(["node", self.repo / "duality_config" / "tools" / "dump_api.mjs", entry],
                                    cwd=self.work))
         print(f"✓ npm tarball {tarball.name} loads from {entry.parent}")

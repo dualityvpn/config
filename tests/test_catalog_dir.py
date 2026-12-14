@@ -52,7 +52,7 @@ def node_outcome(env):
         if os.environ.get("CI"):
             pytest.fail("node is required in CI for the Python/npm parity tests")
         pytest.skip("node is not installed")
-    out = subprocess.run([node, "--input-type=module", "-e", NODE_ERROR, (REPO / "index.mjs").as_uri()],
+    out = subprocess.run([node, "--input-type=module", "-e", NODE_ERROR, (REPO / "js" / "index.mjs").as_uri()],
                          capture_output=True, text=True, check=True, env=env)
     return json.loads(out.stdout)
 

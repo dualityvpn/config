@@ -13,7 +13,7 @@ class SchemaCheck:
     """Every document of a configuration against its schema in `<root>/schema`."""
 
     MISSING_JSONSCHEMA = ("jsonschema is not installed, so no document is validated against its schema "
-                          "(pip install -r requirements-dev.txt)")
+                          "(pip install --group dev)")
 
     def __init__(self, root: Path, catalog_dir: Path):
         """

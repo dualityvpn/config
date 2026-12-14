@@ -20,7 +20,7 @@ from conftest import REPO, load
 EXAMPLE = Path(duality_config.example_catalog_path())
 
 NODE_DUMP = """
-import { products, plans, referral, paywalls, priceUsd, product } from './index.mjs';
+import { products, plans, referral, paywalls, priceUsd, product } from './js/index.mjs';
 const [id, storeId, supersededPriceId] = JSON.parse(process.argv[1]);
 console.log(JSON.stringify({
   ids: products().map((p) => p.id),
@@ -226,7 +226,7 @@ def test_npm_reads_the_example_without_the_variable():
         pytest.skip("node is not installed")
     env = {k: v for k, v in os.environ.items() if k != duality_config.CATALOG_ENV}
     out = subprocess.run([node, "--input-type=module", "-e",
-                          "import { catalogDir, exampleCatalogPath } from './index.mjs';"
+                          "import { catalogDir, exampleCatalogPath } from './js/index.mjs';"
                           "console.log(JSON.stringify([catalogDir(), exampleCatalogPath()]))"],
                          capture_output=True, text=True, check=True, cwd=REPO, env=env)
     assert json.loads(out.stdout) == [str(EXAMPLE), str(EXAMPLE)]

@@ -20,7 +20,7 @@ class Template:
     client's ICU runtime. Values go in in one pass: a value is never scanned for placeholders, so a
     value that holds `{name}` or `%@` cannot pull another value in.
 
-    index.mjs implements the same rules; tests/test_parity.py holds the two to identical output.
+    js/index.mjs implements the same rules; tests/test_parity.py holds the two to identical output.
 
     Attributes:
         text: The template as written

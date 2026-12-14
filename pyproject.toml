@@ -15,6 +15,15 @@ keywords = ["duality", "config", "products", "pricing"]
 [project.urls]
 Repository = "https://github.com/dualityvpn/config"
 
+# Tools for validating, testing and building this repo (CI and local): `pip install --group dev`
+# (pip 25.1 or later) or `uv sync`. The published packages themselves have no dependencies.
+[dependency-groups]
+dev = [
+  "jsonschema>=4",
+  "pytest>=8",
+  "build>=1",
+]
+
 # ONE version for both packages and all data: package.json `version`.
 [tool.hatch.version]
 source = "regex"
