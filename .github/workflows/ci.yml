@@ -1,7 +1,7 @@
 name: CI
 
 # Every push and every pull request. Read-only: nothing is published from here;
-# a release is a git tag made by hand (see README, "Releasing").
+# a release is a git tag made by hand (see the wiki, "Release").
 on:
   push:
   pull_request:
