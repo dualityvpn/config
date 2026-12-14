@@ -22,7 +22,8 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve as resolvePathOnDisk } from 'node:path';
 
-const _dir = dirname(fileURLToPath(import.meta.url));
+// The package root (this file is in js/): examples/ and localizations/ are read from there.
+const _dir = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 function _load(relative) {
   return JSON.parse(readFileSync(join(_dir, relative), 'utf8'));

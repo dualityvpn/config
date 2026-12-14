@@ -78,7 +78,7 @@ def test_npm_errors_match(npm_dump):
         name(() => d.product({ id: 'nope' })),
       ]));
     """
-    out = subprocess.run([node, "--input-type=module", "-e", script, (REPO / "index.mjs").as_uri()],
+    out = subprocess.run([node, "--input-type=module", "-e", script, (REPO / "js" / "index.mjs").as_uri()],
                          capture_output=True, text=True, check=True)
     assert json.loads(out.stdout) == ["StringNotFound", "StringNotFound", "LocaleNotFound",
                                       "LocaleNotFound", "Error", "Error", "ProductNotFound"]

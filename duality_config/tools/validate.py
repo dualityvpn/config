@@ -9,7 +9,7 @@ generators make of it.
 
 The catalogue checked is the one `duality_config.catalog_dir()` resolves (DUALITY_CONFIG_CATALOG,
 else the package's example); `--catalog DIR` names another for this run (an operator's own
-catalogue), and the generators checked read the same one. Needs jsonschema (requirements-dev.txt).
+catalogue), and the generators checked read the same one. Needs jsonschema (the dev group of pyproject.toml).
 """
 from __future__ import annotations
 

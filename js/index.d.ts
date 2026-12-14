@@ -1,4 +1,4 @@
-// Types for the `duality-config` npm package (index.mjs). Server/Node only:
+// Types for the `duality-config` npm package (js/index.mjs). Server/Node only:
 // the data is read with node:fs from the files shipped in the package.
 
 export interface Product {

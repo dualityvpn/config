@@ -62,7 +62,7 @@ string("Paywall.Feature.3", "de")   # "Bis zu 6 Geräte"   6 = plans.premium.max
 Work on the repository (the same checks CI runs):
 
 ```bash
-pip install -r requirements-dev.txt
+pip install --group dev        # the dev group of pyproject.toml (pip 25.1 or later; or: uv sync)
 python -m duality_config.tools.validate --all
 python -m pytest tests -q
 python -m duality_config.tools.check_packages

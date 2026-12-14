@@ -32,7 +32,7 @@ def test_wheel_bundles_the_example_strings_and_the_version_file():
 
 def test_npm_files_list_ships_the_example_and_strings():
     files = load("package.json")["files"]
-    assert sorted(files) == sorted(["index.mjs", "index.d.ts", "examples/minimal", "localizations"])
+    assert sorted(files) == sorted(["js", "examples/minimal", "localizations"])
 
 
 def test_npm_pack_contains_every_data_file():
@@ -43,15 +43,15 @@ def test_npm_pack_contains_every_data_file():
                          capture_output=True, text=True, check=True)
     packed = {f["path"] for f in json.loads(out.stdout)[0]["files"]}
     assert set(shipped_data_files()) <= packed
-    assert {"index.mjs", "index.d.ts", "package.json"} <= packed
+    assert {"js/index.mjs", "js/index.d.ts", "package.json"} <= packed
     assert not any(p.startswith(("tests/", "duality_config/", ".github/")) for p in packed)
 
 
 def test_type_declarations_cover_exactly_the_module_exports():
     exported = set(re.findall(r"^export (?:async )?(?:function|class) (\w+)",
-                              (REPO / "index.mjs").read_text(encoding="utf-8"), flags=re.M))
+                              (REPO / "js" / "index.mjs").read_text(encoding="utf-8"), flags=re.M))
     declared = set(re.findall(r"^export (?:function|class) (\w+)",
-                              (REPO / "index.d.ts").read_text(encoding="utf-8"), flags=re.M))
+                              (REPO / "js" / "index.d.ts").read_text(encoding="utf-8"), flags=re.M))
     assert declared == exported
 
 
@@ -59,7 +59,7 @@ def test_python_and_npm_export_the_same_accessors():
     import duality_config
     snake = lambda name: re.sub(r"(?<!^)([A-Z])", r"_\1", name).lower()
     exported = set(re.findall(r"^export (?:function|class) (\w+)",
-                              (REPO / "index.mjs").read_text(encoding="utf-8"), flags=re.M))
+                              (REPO / "js" / "index.mjs").read_text(encoding="utf-8"), flags=re.M))
     functions = {snake(n) for n in exported if n[0].islower()}
     classes = {n for n in exported if n[0].isupper()}
     python = set(duality_config.__all__)
