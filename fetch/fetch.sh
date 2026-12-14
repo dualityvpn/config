@@ -47,11 +47,15 @@
 #
 # A block with a `target` is taken only when FETCH_TARGET names that target: in the flutter
 # repository the Android build (Gradle runs this script with no FETCH_TARGET) does not download
-# the Windows tunnel; `FETCH_TARGET=windows sh scripts/fetch.sh` (`make fetch-windows`) takes it.
+# the Windows tunnel; `FETCH_TARGET=windows sh deps/fetch.sh` (`make fetch-windows`) takes it.
 #
 # PYTHON names the Python interpreter for the assets repository's sync.py (default: python3;
 # the Windows runner has `python`). Paths must not contain spaces. With every file in place the
 # script uses no network.
+#
+# The script, downloads.lock and placeholders/ live together in deps/ at the root of the repository;
+# a repository that still has them at the root (scripts/fetch.sh, downloads.lock, placeholders/) is
+# read the same way.
 #
 # This file is the same in every repository that has it. The one to edit is fetch/fetch.sh in
 # https://github.com/dualityvpn/config; the copies are checked against it in CI.
@@ -59,7 +63,9 @@
 set -eu
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-LOCK="${FETCH_LOCK:-$ROOT/downloads.lock}"
+if [ -f "$ROOT/deps/downloads.lock" ]; then DEPS="$ROOT/deps"; else DEPS="$ROOT"; fi
+LOCK="${FETCH_LOCK:-$DEPS/downloads.lock}"
+PLACEHOLDERS="$DEPS/placeholders"
 TARGET="${FETCH_ROOT:-$ROOT}"
 ONLY="${FETCH_ONLY:-}"
 FETCH_TARGET="${FETCH_TARGET:-}"
@@ -191,20 +197,20 @@ fetch_assets() {
 
     if [ "$REQUIRE_REAL" = "1" ]; then
         echo "error: this build needs the private assets and no checkout of the assets repository was found." >&2
-        echo "error: set DUALITY_ASSETS_DIR, or ASSETS_REPO_URL in CI (see scripts/fetch.sh)." >&2
+        echo "error: set DUALITY_ASSETS_DIR, or ASSETS_REPO_URL in CI (see the header of fetch.sh)." >&2
         exit 1
     fi
 
-    if [ ! -d "$ROOT/placeholders" ]; then
+    if [ ! -d "$PLACEHOLDERS" ]; then
         echo "warning: assets repository not found; this repository has no stand-ins, nothing is put in place."
         return 0
     fi
 
     echo "warning: assets repository not found; using the stand-ins from placeholders/."
-    (cd "$ROOT/placeholders" && find . -type f) | while IFS= read -r file; do
+    (cd "$PLACEHOLDERS" && find . -type f) | while IFS= read -r file; do
         mkdir -p "$ROOT/$(dirname "$file")"
         # Only what differs is copied, so an unchanged file keeps its timestamp and nothing is rebuilt.
-        cmp -s "$ROOT/placeholders/$file" "$ROOT/$file" || cp "$ROOT/placeholders/$file" "$ROOT/$file"
+        cmp -s "$PLACEHOLDERS/$file" "$ROOT/$file" || cp "$PLACEHOLDERS/$file" "$ROOT/$file"
     done
 }
 
