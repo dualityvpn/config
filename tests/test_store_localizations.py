@@ -20,7 +20,6 @@ TEXT_FILES = sorted(p.relative_to(REPO).as_posix()
 # a reason. "CONTRADICTS" marks copy that disagrees with the config; it is kept
 # as written until the owner decides.
 STORE_LITERAL_NUMBERS = {
-    ("appStore.promotionalText", "7"): "7-day Premium trial: set in the stores, not in the config",
     ("whatsNew", "1.0.7"): "release note: the app version",
     ("whatsNew", "14"): "release note: the number of languages added",
     ("inAppPurchases.premium_monthly", "1"): "subscription period in the product name",

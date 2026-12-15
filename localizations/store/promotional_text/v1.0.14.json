@@ -1,0 +1,26 @@
+{
+  "description": "Promotional text from iOS 1.0.14 and the next macOS version",
+  "texts": {
+    "en-US": "Choose which apps and sites use the VPN and which connect directly. The free plan has a daily data limit; Basic and Premium are subscriptions with no data limit.",
+    "en-GB": "Choose which apps and sites use the VPN and which connect directly. The free plan has a daily data limit; Basic and Premium are subscriptions with no data limit.",
+    "es-ES": "Elige qué apps y webs pasan por la VPN y cuáles se conectan directamente. El plan gratuito tiene un límite diario de datos; Basic y Premium son suscripciones sin límite.",
+    "es-MX": "Elige qué apps y sitios pasan por la VPN y cuáles se conectan directo. El plan gratuito tiene un límite diario de datos; Basic y Premium son suscripciones sin límite.",
+    "fr-FR": "Choisissez les apps et les sites qui passent par le VPN. L'offre gratuite a une limite de données par jour ; Basic et Premium sont des abonnements sans limite.",
+    "fr-CA": "Choisissez les applis et les sites qui passent par le VPN. L'offre gratuite a une limite quotidienne de données; Basic et Premium sont des abonnements sans limite.",
+    "de-DE": "Lege fest, welche Apps und Websites über das VPN laufen und welche direkt. Der kostenlose Tarif hat ein tägliches Datenlimit, Basic und Premium sind Abos ohne Limit.",
+    "it": "Scegli quali app e siti passano dalla VPN e quali vanno diretti. Il piano gratuito ha un limite giornaliero di dati; Basic e Premium sono abbonamenti senza limite.",
+    "pt-BR": "Escolha quais apps e sites passam pela VPN e quais conectam direto. O plano gratuito tem limite diário de dados; Basic e Premium são assinaturas sem limite.",
+    "pt-PT": "Escolha que apps e sites passam pela VPN e quais ligam diretamente. O plano gratuito tem um limite diário de dados; Basic e Premium são subscrições sem limite.",
+    "ru": "Выберите, какие приложения и сайты идут через VPN, а какие напрямую. В бесплатном тарифе есть дневной лимит трафика, Basic и Premium — подписки без лимита.",
+    "uk": "Оберіть, які застосунки й сайти йдуть через VPN, а які напряму. У безкоштовному тарифі є денний ліміт трафіку, Basic і Premium — підписки без ліміту.",
+    "pl": "Wybierz, które aplikacje i strony idą przez VPN, a które łączą się bezpośrednio. Plan bezpłatny ma dzienny limit danych; Basic i Premium to subskrypcje bez limitu.",
+    "tr": "Hangi uygulama ve sitelerin VPN'den geçeceğini seçin. Ücretsiz planda günlük veri sınırı var; Basic ve Premium, veri sınırı olmayan aboneliklerdir.",
+    "ja": "VPNを通すアプリとサイト、直接つなぐものを選べます。無料プランには毎日のデータ上限があります。BasicとPremiumはデータ上限のないサブスクリプションです。",
+    "ar-SA": "اختر التطبيقات والمواقع التي تمر عبر VPN وتلك التي تتصل مباشرة. الخطة المجانية لها حد يومي للبيانات، أما Basic وPremium فاشتراكات بلا حد للبيانات.",
+    "hi": "चुनें कि कौन-से ऐप और साइट VPN से जाएँ और कौन-से सीधे जुड़ें। फ़्री प्लान में रोज़ की डेटा सीमा है; Basic और Premium बिना डेटा सीमा वाले सब्सक्रिप्शन हैं।",
+    "id": "Pilih aplikasi dan situs mana yang lewat VPN dan mana yang langsung. Paket gratis punya batas data harian; Basic dan Premium adalah langganan tanpa batas data.",
+    "vi": "Chọn ứng dụng và trang web nào đi qua VPN, cái nào kết nối trực tiếp. Gói miễn phí có giới hạn dữ liệu mỗi ngày; Basic và Premium là gói đăng ký không giới hạn dữ liệu.",
+    "ro": "Alegeți ce aplicații și site-uri trec prin VPN și care se conectează direct. Planul gratuit are o limită zilnică de date; Basic și Premium sunt abonamente fără limită.",
+    "el": "Επιλέξτε ποιες εφαρμογές και σελίδες περνούν από το VPN. Το δωρεάν πρόγραμμα έχει ημερήσιο όριο δεδομένων· τα Basic και Premium είναι συνδρομές χωρίς όριο."
+  }
+}
