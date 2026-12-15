@@ -92,7 +92,7 @@ def test_a_text_over_its_store_limit_fails_validation(tmp_path):
     root = checkout_copy(tmp_path, "schema", "localizations")
     path = root / "localizations/store/locales/tr.json"
     path.write_text(path.read_text(encoding="utf-8").replace(
-        '"title": "Duality VPN: Hızlı ve Güvenli"', '"title": "Duality VPN: Hızlı ve Güvenli Proxy"'), encoding="utf-8")
+        '"title": "Duality VPN: Hızlı Proxy"', '"title": "Duality VPN: Hızlı ve Güvenli Proxy"'), encoding="utf-8")
     assert failures(Rules.STORE, checked(root)) == [
         "tr.json googlePlay.title (googlePlay title) is 35 characters, the limit is 30"]
 
@@ -183,7 +183,7 @@ def test_store_numbers_follow_the_config(plans_doc, products_doc):
     store = load("localizations/store/store.json")
     listing = BoundCopy(bindings=store["bindings"], locales={"en-US": locale_doc("en-US")}).filled("en-US", ctx)
     assert "Up to 41 devices on Basic, up to 42 on Premium" in listing["description"]
-    assert listing["googlePlay"]["shortDescription"].endswith("Premium on 42 devices")
+    assert listing["googlePlay"]["shortDescription"].endswith("Premium covers up to 42 devices")
 
 
 @pytest.mark.catalogue
