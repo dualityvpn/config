@@ -279,8 +279,8 @@
     "WindowAction.close.yesButton.title": "Có",
     "WindowAction.close.noButton.title": "Không",
     "Referral.Title": "Giới thiệu bạn bè",
-    "Referral.Subtitle": "Chia sẻ Duality VPN với bạn bè. Khi họ đăng ký, cả hai đều nhận được lưu lượng miễn phí.",
-    "Referral.Free.Title": "Giới thiệu ứng dụng và nhận",
+    "Referral.Subtitle": "Bạn bè nhận một tháng Premium sau lần kết nối đầu tiên. Bạn nhận một tháng khi họ đăng ký.",
+    "Referral.Free.Title": "Mời bạn bè và nhận",
     "Referral.Free.GB": {
       "value": "%1$@ GB miễn phí",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "Hiện tại hỗ trợ router chạy OpenWrt.",
     "Router.Computer": "Router được thiết lập từ máy tính. Hãy gửi liên kết cho chính bạn và mở trên máy tính.",
     "Router.OpenGuide": "Mở hướng dẫn",
-    "Router.SendLink": "Gửi liên kết cho tôi"
+    "Router.SendLink": "Gửi liên kết cho tôi",
+    "Dashboard.LimitExhausted.Invite.Title": "Một tháng Premium cho bạn bè",
+    "Dashboard.LimitExhausted.Invite.Description": "Bạn bè nhận ngay, bạn nhận khi họ đăng ký.",
+    "Dashboard.LimitExhausted.Invite.Button": "Mời bạn bè",
+    "Referral.Free.Month": "Một tháng Premium",
+    "Referral.Rules": "Mỗi thiết bị một tháng miễn phí cho bạn bè. Bạn nhận một tháng cho mỗi người bạn đăng ký."
   }
 }

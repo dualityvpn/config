@@ -279,8 +279,8 @@
     "WindowAction.close.yesButton.title": "Evet",
     "WindowAction.close.noButton.title": "Hayır",
     "Referral.Title": "Arkadaşını davet et",
-    "Referral.Subtitle": "Duality VPN'i arkadaşlarınızla paylaşın: kayıt olduklarında ikiniz de ücretsiz trafik kazanırsınız.",
-    "Referral.Free.Title": "Uygulamayı önerin ve kazanın",
+    "Referral.Subtitle": "Arkadaşın ilk bağlantıdan sonra bir ay Premium alır. O abone olunca sen de bir ay alırsın.",
+    "Referral.Free.Title": "Arkadaşını davet et, kazan",
     "Referral.Free.GB": {
       "value": "Ücretsiz %1$@ GB",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "Şimdilik OpenWrt çalıştıran router'larla çalışır.",
     "Router.Computer": "Router bilgisayardan kurulur. Bağlantıyı kendinize gönderin ve orada açın.",
     "Router.OpenGuide": "Kılavuzu aç",
-    "Router.SendLink": "Bağlantıyı kendime gönder"
+    "Router.SendLink": "Bağlantıyı kendime gönder",
+    "Dashboard.LimitExhausted.Invite.Title": "Arkadaşına bir ay Premium",
+    "Dashboard.LimitExhausted.Invite.Description": "Arkadaşın hemen alır, sen ise o abone olunca alırsın.",
+    "Dashboard.LimitExhausted.Invite.Button": "Arkadaşını davet et",
+    "Referral.Free.Month": "Bir ay Premium",
+    "Referral.Rules": "Arkadaşın için cihaz başına bir ücretsiz ay. Senin için abone olan her arkadaş başına bir ay."
   }
 }

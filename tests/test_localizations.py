@@ -38,7 +38,7 @@ def metadata(entry):
 
 
 def test_english_has_the_expected_number_of_keys(app_strings):
-    assert len(app_strings["en"]) == 317
+    assert len(app_strings["en"]) == 322
 
 
 @pytest.mark.parametrize("locale", OTHER_LOCALES)

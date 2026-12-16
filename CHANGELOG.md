@@ -5,6 +5,17 @@ git tag `v<version>`; consumers pin that tag.
 
 ## Unreleased
 
+App strings for the invite reward: a month of Premium instead of free traffic.
+
+Added
+- `Dashboard.LimitExhausted.Invite.Title`, `.Description`, `.Button`: the invite offer
+  on the traffic limit card.
+- `Referral.Free.Month` (the badge) and `Referral.Rules` (one free month per device
+  for the friend, a month for every friend who subscribes).
+
+Changed
+- `Referral.Subtitle` and `Referral.Free.Title` describe the month of Premium.
+
 The store copy says only what the service does.
 
 Changed

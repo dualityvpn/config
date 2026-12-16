@@ -279,8 +279,8 @@
     "WindowAction.close.yesButton.title": "Так",
     "WindowAction.close.noButton.title": "Ні",
     "Referral.Title": "Запросити друга",
-    "Referral.Subtitle": "Поділіться Duality VPN зі своїми друзями, і ви обоє отримаєте безкоштовний трафік, коли вони зареєструються.",
-    "Referral.Free.Title": "Рекомендуйте додаток і отримайте",
+    "Referral.Subtitle": "Друг отримає місяць Premium після першого підключення. Ти отримаєш місяць, коли він оформить підписку.",
+    "Referral.Free.Title": "Запроси друга й отримай",
     "Referral.Free.GB": {
       "value": "%1$@ ГБ безкоштовно",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "Поки що підтримуються роутери з OpenWrt.",
     "Router.Computer": "Роутер налаштовують із комп'ютера. Надішліть собі посилання й відкрийте його там.",
     "Router.OpenGuide": "Відкрити інструкцію",
-    "Router.SendLink": "Надіслати посилання собі"
+    "Router.SendLink": "Надіслати посилання собі",
+    "Dashboard.LimitExhausted.Invite.Title": "Місяць Premium за друга",
+    "Dashboard.LimitExhausted.Invite.Description": "Другу — одразу, тобі — коли він оформить підписку.",
+    "Dashboard.LimitExhausted.Invite.Button": "Запросити друга",
+    "Referral.Free.Month": "Місяць Premium",
+    "Referral.Rules": "Місяць для друга — один на пристрій. Тобі — місяць за кожного друга, який оформив підписку."
   }
 }

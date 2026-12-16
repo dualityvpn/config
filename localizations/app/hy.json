@@ -279,8 +279,8 @@
     "WindowAction.close.yesButton.title": "Այո",
     "WindowAction.close.noButton.title": "Ոչ",
     "Referral.Title": "Ընկեր հրավիրել",
-    "Referral.Subtitle": "Կիսվեք Duality VPN-ով ձեր ընկերների հետ, և երբ նրանք գրանցվեն, երկուսդ էլ կստանաք անվճար թրաֆիկ։",
-    "Referral.Free.Title": "Խորհուրդ տվեք հավելվածը և ստացեք",
+    "Referral.Subtitle": "Ընկերդ առաջին միացումից հետո կստանա Premium-ի մեկ ամիս։ Դու մեկ ամիս կստանաս, երբ նա բաժանորդագրվի։",
+    "Referral.Free.Title": "Հրավիրիր ընկերոջը և ստացիր",
     "Referral.Free.GB": {
       "value": "Անվճար %1$@ ԳԲ",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "Առայժմ աշխատում է OpenWrt-ով երթուղիչների հետ։",
     "Router.Computer": "Երթուղիչը կարգավորվում է համակարգչից։ Ուղարկեք հղումն ինքներդ ձեզ և բացեք այնտեղ։",
     "Router.OpenGuide": "Բացել ուղեցույցը",
-    "Router.SendLink": "Ուղարկել հղումն ինձ"
+    "Router.SendLink": "Ուղարկել հղումն ինձ",
+    "Dashboard.LimitExhausted.Invite.Title": "Premium-ի մեկ ամիս ընկերոջ համար",
+    "Dashboard.LimitExhausted.Invite.Description": "Ընկերդ այն կստանա անմիջապես, իսկ դու՝ երբ նա բաժանորդագրվի։",
+    "Dashboard.LimitExhausted.Invite.Button": "Հրավիրել ընկերոջը",
+    "Referral.Free.Month": "Premium-ի մեկ ամիս",
+    "Referral.Rules": "Ընկերոջ համար մեկ անվճար ամիս յուրաքանչյուր սարքի վրա։ Քեզ՝ մեկ ամիս բաժանորդագրված յուրաքանչյուր ընկերոջ համար։"
   }
 }

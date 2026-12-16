@@ -279,8 +279,8 @@
     "WindowAction.close.yesButton.title": "Ya",
     "WindowAction.close.noButton.title": "Tidak",
     "Referral.Title": "Ajak teman",
-    "Referral.Subtitle": "Bagikan Duality VPN ke teman. Saat mereka mendaftar, Anda dan teman sama-sama mendapat kuota gratis.",
-    "Referral.Free.Title": "Rekomendasikan aplikasi dan dapatkan",
+    "Referral.Subtitle": "Temanmu dapat sebulan Premium setelah koneksi pertama. Kamu dapat sebulan saat dia berlangganan.",
+    "Referral.Free.Title": "Undang teman dan dapatkan",
     "Referral.Free.GB": {
       "value": "%1$@ GB gratis",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "Untuk saat ini, berfungsi di router yang menjalankan OpenWrt.",
     "Router.Computer": "Router disiapkan dari komputer. Kirim tautannya ke diri sendiri dan buka di sana.",
     "Router.OpenGuide": "Buka panduan",
-    "Router.SendLink": "Kirim tautan ke saya"
+    "Router.SendLink": "Kirim tautan ke saya",
+    "Dashboard.LimitExhausted.Invite.Title": "Sebulan Premium untuk teman",
+    "Dashboard.LimitExhausted.Invite.Description": "Temanmu langsung dapat, kamu dapat saat dia berlangganan.",
+    "Dashboard.LimitExhausted.Invite.Button": "Undang teman",
+    "Referral.Free.Month": "Sebulan Premium",
+    "Referral.Rules": "Satu bulan gratis per perangkat untuk temanmu. Untukmu, sebulan untuk setiap teman yang berlangganan."
   }
 }

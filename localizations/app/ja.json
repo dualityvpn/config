@@ -277,8 +277,8 @@
     "WindowAction.close.yesButton.title": "はい",
     "WindowAction.close.noButton.title": "いいえ",
     "Referral.Title": "友達を招待",
-    "Referral.Subtitle": "Duality VPNを友達と共有しましょう。友達が登録すると、お互いに無料の通信量がもらえます。",
-    "Referral.Free.Title": "アプリを紹介して獲得",
+    "Referral.Subtitle": "友だちは初回接続後に Premium をひと月受け取ります。友だちがサブスクリプションに登録すると、あなたもひと月受け取ります。",
+    "Referral.Free.Title": "友だちを招待してもらえる",
     "Referral.Free.GB": {
       "value": "無料%1$@ GB",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "現在はOpenWrtを搭載したルーターに対応しています。",
     "Router.Computer": "ルーターの設定はパソコンから行います。リンクを自分に送って、パソコンで開いてください。",
     "Router.OpenGuide": "ガイドを開く",
-    "Router.SendLink": "リンクを自分に送る"
+    "Router.SendLink": "リンクを自分に送る",
+    "Dashboard.LimitExhausted.Invite.Title": "友だち招待で Premium をひと月",
+    "Dashboard.LimitExhausted.Invite.Description": "友だちはすぐに、あなたは友だちが登録したときに受け取れます。",
+    "Dashboard.LimitExhausted.Invite.Button": "友だちを招待",
+    "Referral.Free.Month": "Premium をひと月",
+    "Referral.Rules": "友だちの無料期間は端末ごとに一度だけ。登録した友だちごとに、あなたもひと月。"
   }
 }

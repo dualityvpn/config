@@ -279,8 +279,8 @@
     "WindowAction.close.yesButton.title": "Ha",
     "WindowAction.close.noButton.title": "Yo'q",
     "Referral.Title": "Do'stga tavsiya etish",
-    "Referral.Subtitle": "Duality VPN-ni do'stlaringiz bilan baham ko'ring va ular ro'yxatdan o'tganda ikkalangiz ham bepul trafik olasiz.",
-    "Referral.Free.Title": "Ilovani tavsiya eting va oling",
+    "Referral.Subtitle": "Do‘stingiz birinchi ulanishdan keyin bir oy Premium oladi. U obuna bo‘lganda siz ham bir oy olasiz.",
+    "Referral.Free.Title": "Do‘stingizni taklif qiling va oling",
     "Referral.Free.GB": {
       "value": "Bepul %1$@ GB",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "Hozircha OpenWrt o'rnatilgan routerlarda ishlaydi.",
     "Router.Computer": "Router kompyuterdan sozlanadi. Havolani o'zingizga yuboring va uni o'sha yerda oching.",
     "Router.OpenGuide": "Qo'llanmani ochish",
-    "Router.SendLink": "Havolani o'zimga yuborish"
+    "Router.SendLink": "Havolani o'zimga yuborish",
+    "Dashboard.LimitExhausted.Invite.Title": "Do‘st uchun bir oy Premium",
+    "Dashboard.LimitExhausted.Invite.Description": "Do‘stingiz uni darhol oladi, siz esa u obuna bo‘lganda olasiz.",
+    "Dashboard.LimitExhausted.Invite.Button": "Do‘stni taklif qilish",
+    "Referral.Free.Month": "Bir oy Premium",
+    "Referral.Rules": "Do‘stingiz uchun har bir qurilmaga bitta bepul oy. Sizga obuna bo‘lgan har bir do‘st uchun bir oy."
   }
 }
