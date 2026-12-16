@@ -160,20 +160,50 @@ class Plans:
 
 
 @dataclass(frozen=True)
+class ReferralPremium:
+    """The premium a person's referral code gives (`referredPremiumDays`, `referrerPremiumDays` and
+    `referrerRewardsPerYear` of `referral`): periods of the subscription of `partners.followerPremiumTrial`, at its
+    reported price.
+
+    Attributes:
+        referred_premium_days: Days the account that entered the code gets at its first VPN connection, once per
+            device
+        referrer_premium_days: Days the referrer gets when that account makes its first paid purchase
+        referrer_rewards_per_year: Most referrer rewards one account earns in a calendar year (UTC)
+    """
+
+    referred_premium_days: int
+    referrer_premium_days: int
+    referrer_rewards_per_year: int
+
+    @classmethod
+    def from_document(cls, document: dict[str, Any]) -> Optional["ReferralPremium"]:
+        """The premium of a `referral` block; None when the block gives none (it has none of the three keys)."""
+        if "referredPremiumDays" not in document:
+            return None
+        return cls(referred_premium_days=int(document["referredPremiumDays"]),
+                   referrer_premium_days=int(document["referrerPremiumDays"]),
+                   referrer_rewards_per_year=int(document["referrerRewardsPerYear"]))
+
+
+@dataclass(frozen=True)
 class Referral:
     """The referral and gift rewards (`referral` of `plans.json`).
 
     Attributes:
         reward_gb: The reward of an invitation, in GB
         parameters: Every number of the block, the reward included, in the order of the document
+        premium: The premium a person's referral code gives; None when the catalogue gives none
     """
 
     reward_gb: int
     parameters: Parameters
+    premium: Optional[ReferralPremium] = None
 
     @classmethod
     def from_document(cls, document: dict[str, Any]) -> "Referral":
-        return cls(reward_gb=document["rewardGb"], parameters=Parameters.from_document(document))
+        return cls(reward_gb=document["rewardGb"], parameters=Parameters.from_document(document),
+                   premium=ReferralPremium.from_document(document))
 
 
 @dataclass(frozen=True)

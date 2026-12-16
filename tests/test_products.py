@@ -12,6 +12,7 @@ from conftest import load
 from duality_config.catalog import Store
 from duality_config.rules import (
     ExternalPricesNameAMethod, ManualGrantsAreUnambiguous, PartnerCodePackageIsSold, PaymentMethodStoresAreCustom,
+    ReferralPremiumHasATrial,
     PlanDataMatchesProducts, PlanProductsExist, StripePriceIdsAreUnique, TelegramStarsAreMonthly,
 )
 
@@ -249,6 +250,47 @@ def test_the_plans_and_the_products_agree(config_in_use):
     assert PlanProductsExist().check(config_in_use) == []
     assert PlanDataMatchesProducts().check(config_in_use) == []
     assert PartnerCodePackageIsSold().check(config_in_use) == []
+    assert ReferralPremiumHasATrial().check(config_in_use) == []
+
+
+def test_a_referral_premium_without_a_follower_premium_trial_fails(products_doc, plans_doc, paywalls_doc,
+                                                                    with_catalog):
+    import copy
+    plans = copy.deepcopy(plans_doc)
+    plans["partners"].pop("followerPremiumTrial")
+    [violation] = ReferralPremiumHasATrial().check(with_catalog(products_doc, plans, paywalls_doc))
+    assert violation.subject == "referral.referredPremiumDays"
+    for key in ("referredPremiumDays", "referrerPremiumDays", "referrerRewardsPerYear"):
+        plans["referral"].pop(key)
+    assert ReferralPremiumHasATrial().check(with_catalog(products_doc, plans, paywalls_doc)) == []
+
+
+@pytest.mark.parametrize("change", [
+    lambda block: [block.pop(key) for key in ("referredPremiumDays", "referrerPremiumDays", "referrerRewardsPerYear")],
+    lambda block: block.update(referrerRewardsPerYear=1),
+])
+def test_schema_accepts_a_referral_premium_left_out_or_whole(plans_doc, change):
+    import copy
+    import jsonschema
+    doc = copy.deepcopy(plans_doc)
+    change(doc["referral"])
+    jsonschema.validate(doc, load("schema/plans.schema.json"))
+
+
+@pytest.mark.parametrize("change", [
+    lambda block: block.pop("referrerPremiumDays"),
+    lambda block: block.pop("referrerRewardsPerYear"),
+    lambda block: block.update(referredPremiumDays=0),
+    lambda block: block.update(referrerPremiumDays=30.5),
+    lambda block: block.update(referrerRewardsPerYear=0),
+])
+def test_schema_rejects_a_referral_premium_that_is_not_whole(plans_doc, change):
+    import copy
+    import jsonschema
+    doc = copy.deepcopy(plans_doc)
+    change(doc["referral"])
+    with pytest.raises(jsonschema.ValidationError):
+        jsonschema.validate(doc, load("schema/plans.schema.json"))
 
 
 @pytest.mark.parametrize("package", ["NOPE", "RECURRENT_LARGE"])

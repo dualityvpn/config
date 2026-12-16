@@ -155,6 +155,24 @@ def test_the_partner_terms_are_the_catalogues(own_catalog):
     assert terms.share_percent(block["fullSharePayments"] + 1) == block["laterSharePercent"]
 
 
+def test_the_referral_premium_is_the_catalogues(own_catalog):
+    from duality_config.catalog import InstalledConfig, ReferralPremium
+
+    block = example("plans.json")["referral"]
+    assert InstalledConfig.referral().premium == ReferralPremium(
+        referred_premium_days=block["referredPremiumDays"], referrer_premium_days=block["referrerPremiumDays"],
+        referrer_rewards_per_year=block["referrerRewardsPerYear"])
+    assert InstalledConfig.referral().reward_gb == block["rewardGb"]
+
+
+def test_a_catalogue_without_a_referral_premium_gives_none():
+    from duality_config.catalog import Referral
+
+    block = {key: value for key, value in example("plans.json")["referral"].items()
+             if key not in ("referredPremiumDays", "referrerPremiumDays", "referrerRewardsPerYear")}
+    assert Referral.from_document(block).premium is None
+
+
 def test_a_catalogue_without_a_follower_discount_gives_none():
     from duality_config.catalog import Partners
 

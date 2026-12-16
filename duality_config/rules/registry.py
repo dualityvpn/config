@@ -11,7 +11,7 @@ from .paywalls import (
     PaywallNamesAreUnique, PaywallStringsAreShown, PlacementsSellSubscriptions,
     TagProductsExist,
 )
-from .plans import PartnerCodePackageIsSold, PlanDataMatchesProducts, PlanProductsExist
+from .plans import PartnerCodePackageIsSold, PlanDataMatchesProducts, PlanProductsExist, ReferralPremiumHasATrial
 from .products import (
     ExternalPricesNameAMethod, ManualGrantsAreUnambiguous, PaymentMethodStoresAreCustom, PlayTrialsNameTheirOffer,
     StripePriceIdsAreUnique, TelegramStarsAreMonthly, TrialsBelongToSubscriptions,
@@ -36,6 +36,7 @@ class Rules:
         PlayTrialsNameTheirOffer(),
         ManualGrantsAreUnambiguous(),
         PartnerCodePackageIsSold(),
+        ReferralPremiumHasATrial(),
     )
     # The placements and tags of paywalls.json, and the Paywall.* copy they show.
     PAYWALLS: tuple[Rule, ...] = (

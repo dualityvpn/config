@@ -90,6 +90,13 @@ export interface Referral {
   codeExpiryDays: number;
   maxActiveCodesPerUser: number;
   deferredRewardExpiryDays: number;
+  /** Days of premium an account that entered a person's referral code gets at its first VPN connection, once per
+   * device; absent (with the two below): the code gives no premium. */
+  referredPremiumDays?: number;
+  /** Days of premium the referrer gets when that account makes its first paid purchase. */
+  referrerPremiumDays?: number;
+  /** Most referrer rewards one account earns in a calendar year (UTC). */
+  referrerRewardsPerYear?: number;
 }
 
 /** How a partner's (a promo campaign's) sales are counted and paid (`partners` of `plans.json`). */

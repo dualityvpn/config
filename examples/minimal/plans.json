@@ -101,7 +101,10 @@
     "referredRewardGb": 5,
     "codeExpiryDays": 14,
     "maxActiveCodesPerUser": 4,
-    "deferredRewardExpiryDays": 21
+    "deferredRewardExpiryDays": 21,
+    "referredPremiumDays": 30,
+    "referrerPremiumDays": 30,
+    "referrerRewardsPerYear": 12
   },
   "voucher": {
     "reportedPrice": 0.01,

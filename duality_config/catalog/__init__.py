@@ -17,7 +17,8 @@ from .entry import CatalogEntry
 from .installed import InstalledConfig
 from .paywalls import PaywallProduct, Paywalls, PaywallTag, Placement
 from .plans import (FollowerDiscount, FollowerPremiumTrial, FreePlanGrant, OneTimePackage, Parameter, Parameters,
-                    Partners, PaymentMethod, Plan, Plans, Referral, Subscription, Voucher, discounted_stars)
+                    Partners, PaymentMethod, Plan, Plans, Referral, ReferralPremium, Subscription, Voucher,
+                    discounted_stars)
 from .product import ExternalPrice, Product, Stores, Stripe, StripeTestMode, TelegramStars, Trial
 from .product_catalog import ProductCatalog
 from .store import Store
@@ -46,6 +47,7 @@ __all__ = [
     "Product",
     "ProductCatalog",
     "Referral",
+    "ReferralPremium",
     "Store",
     "Stores",
     "Stripe",

@@ -17,7 +17,7 @@ from .paywalls import (
     PaywallNamesAreUnique, PaywallStringsAreShown, PlacementsSellSubscriptions,
     TagProductsExist,
 )
-from .plans import PartnerCodePackageIsSold, PlanDataMatchesProducts, PlanProductsExist
+from .plans import PartnerCodePackageIsSold, PlanDataMatchesProducts, PlanProductsExist, ReferralPremiumHasATrial
 from .products import (
     ExternalPricesNameAMethod, ManualGrantsAreUnambiguous, PaymentMethodStoresAreCustom, PlayTrialsNameTheirOffer,
     StripePriceIdsAreUnique, TelegramStarsAreMonthly, TrialsBelongToSubscriptions,
@@ -48,6 +48,7 @@ __all__ = [
     "PlanDataMatchesProducts",
     "PlanProductsExist",
     "PlayTrialsNameTheirOffer",
+    "ReferralPremiumHasATrial",
     "ReleaseTextsReuseExistingTexts",
     "Rule",
     "Rules",

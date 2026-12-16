@@ -298,11 +298,33 @@
           "type": "integer",
           "minimum": 0,
           "description": "Days until a deferred (pending) referral reward expires."
+        },
+        "referredPremiumDays": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 366,
+          "description": "Days of premium an account that entered a person's referral code gets at its first VPN connection, once per device; of the subscription and at the reported price of partners.followerPremiumTrial."
+        },
+        "referrerPremiumDays": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 366,
+          "description": "Days of premium the referrer gets when that account makes its first paid purchase."
+        },
+        "referrerRewardsPerYear": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Most referrer rewards one account earns in a calendar year (UTC)."
         }
       },
       "required": [
         "rewardGb"
-      ]
+      ],
+      "dependencies": {
+        "referredPremiumDays": ["referrerPremiumDays", "referrerRewardsPerYear"],
+        "referrerPremiumDays": ["referredPremiumDays", "referrerRewardsPerYear"],
+        "referrerRewardsPerYear": ["referredPremiumDays", "referrerPremiumDays"]
+      }
     },
     "voucher": {
       "type": "object",

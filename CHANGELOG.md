@@ -5,6 +5,23 @@ git tag `v<version>`; consumers pin that tag.
 
 ## Unreleased
 
+## 9.1.0
+
+A catalogue can give a month of premium for a person's referral code in place of
+its traffic package: to the account that enters the code at its first VPN
+connection, and to the referrer when that account first pays.
+
+Added
+- Optional `referredPremiumDays`, `referrerPremiumDays` (integers, 1..366) and
+  `referrerRewardsPerYear` (an integer, >= 1) in the `referral` block of
+  `plans.json`: all three or none. A catalogue without them gives no premium
+  (the code gives its packages, as before). The periods are of the subscription
+  of `partners.followerPremiumTrial` at its reported price; rule
+  `ReferralPremiumHasATrial`: a catalogue with them has that block.
+- `ReferralPremium`, `Referral.premium` (None without the keys),
+  `InstalledConfig.referral()`; the three keys in `index.d.ts`. As numbers of
+  `referral` they reach the apps as constants. The example catalogue: 30, 30, 12.
+
 App strings for the invite reward: a month of Premium instead of free traffic.
 
 Added
