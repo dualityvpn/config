@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Your friend gets it right away. You get one when they subscribe.",
     "Dashboard.LimitExhausted.Invite.Button": "Invite a friend",
     "Referral.Free.Month": "A month of Premium",
-    "Referral.Rules": "One free month per device for your friend. You get a month for every friend who subscribes."
+    "Referral.Rules": "Your friend gets the free month once per device.",
+    "Referral.Steps.Link": "Send your friend the link or QR code",
+    "Referral.Steps.Connect": "They connect and get a month of Premium",
+    "Referral.Steps.Subscribe": "When they subscribe, you get a month of Premium",
+    "Referral.Invited.Empty": "No invited friends yet",
+    "Referral.Claim": "Claim"
   }
 }

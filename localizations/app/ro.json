@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Prietenul o primește imediat, tu — când se abonează.",
     "Dashboard.LimitExhausted.Invite.Button": "Invită un prieten",
     "Referral.Free.Month": "O lună de Premium",
-    "Referral.Rules": "O lună gratuită pe dispozitiv pentru prietenul tău. Pentru tine, o lună pentru fiecare prieten care se abonează."
+    "Referral.Rules": "Prietenul primește luna gratuită o singură dată pe dispozitiv.",
+    "Referral.Steps.Link": "Trimite-i prietenului linkul sau codul QR",
+    "Referral.Steps.Connect": "Se conectează și primește o lună de Premium",
+    "Referral.Steps.Subscribe": "Când se abonează, primești tu o lună de Premium",
+    "Referral.Invited.Empty": "Niciun prieten invitat încă",
+    "Referral.Claim": "Revendică"
   }
 }

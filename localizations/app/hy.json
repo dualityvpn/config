@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Ընկերդ այն կստանա անմիջապես, իսկ դու՝ երբ նա բաժանորդագրվի։",
     "Dashboard.LimitExhausted.Invite.Button": "Հրավիրել ընկերոջը",
     "Referral.Free.Month": "Premium-ի մեկ ամիս",
-    "Referral.Rules": "Ընկերոջ համար մեկ անվճար ամիս յուրաքանչյուր սարքի վրա։ Քեզ՝ մեկ ամիս բաժանորդագրված յուրաքանչյուր ընկերոջ համար։"
+    "Referral.Rules": "Ընկերդ անվճար ամիսը ստանում է մեկ անգամ յուրաքանչյուր սարքի համար։",
+    "Referral.Steps.Link": "Ուղարկիր ընկերոջդ հղումը կամ QR կոդը",
+    "Referral.Steps.Connect": "Ընկերդ միանում է և ստանում Premium-ի մեկ ամիս",
+    "Referral.Steps.Subscribe": "Երբ նա բաժանորդագրվի, Premium-ի մեկ ամիս կստանաս դու",
+    "Referral.Invited.Empty": "Դեռ ոչ ոքի չես հրավիրել",
+    "Referral.Claim": "Ստանալ"
   }
 }

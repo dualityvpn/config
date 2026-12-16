@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Dein Freund bekommt ihn sofort, du bekommst einen, sobald er ein Abo abschließt.",
     "Dashboard.LimitExhausted.Invite.Button": "Freund einladen",
     "Referral.Free.Month": "Einen Monat Premium",
-    "Referral.Rules": "Ein Gratismonat pro Gerät für deinen Freund. Für dich ein Monat für jeden Freund, der ein Abo abschließt."
+    "Referral.Rules": "Dein Freund bekommt den Gratismonat einmal pro Gerät.",
+    "Referral.Steps.Link": "Schick deinem Freund den Link oder QR-Code",
+    "Referral.Steps.Connect": "Er verbindet sich und bekommt einen Monat Premium",
+    "Referral.Steps.Subscribe": "Schließt er ein Abo ab, bekommst du einen Monat Premium",
+    "Referral.Invited.Empty": "Noch niemand eingeladen",
+    "Referral.Claim": "Abholen"
   }
 }

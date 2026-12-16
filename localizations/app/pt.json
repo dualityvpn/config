@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Seu amigo recebe na hora, e você, quando ele assinar.",
     "Dashboard.LimitExhausted.Invite.Button": "Convidar um amigo",
     "Referral.Free.Month": "Um mês de Premium",
-    "Referral.Rules": "Um mês grátis por dispositivo para seu amigo. Para você, um mês por cada amigo que assinar."
+    "Referral.Rules": "Seu amigo ganha o mês grátis uma vez por dispositivo.",
+    "Referral.Steps.Link": "Envie ao seu amigo o link ou o código QR",
+    "Referral.Steps.Connect": "Ele se conecta e ganha um mês de Premium",
+    "Referral.Steps.Subscribe": "Quando ele assinar, você ganha um mês de Premium",
+    "Referral.Invited.Empty": "Nenhum amigo convidado ainda",
+    "Referral.Claim": "Resgatar"
   }
 }

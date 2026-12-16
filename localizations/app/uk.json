@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Другу — одразу, тобі — коли він оформить підписку.",
     "Dashboard.LimitExhausted.Invite.Button": "Запросити друга",
     "Referral.Free.Month": "Місяць Premium",
-    "Referral.Rules": "Місяць для друга — один на пристрій. Тобі — місяць за кожного друга, який оформив підписку."
+    "Referral.Rules": "Другові місяць дається один раз на пристрій.",
+    "Referral.Steps.Link": "Надішли другу посилання або QR-код",
+    "Referral.Steps.Connect": "Друг підключається й отримує місяць Premium",
+    "Referral.Steps.Subscribe": "Коли він оформить підписку, місяць Premium отримаєш ти",
+    "Referral.Invited.Empty": "Поки нікого",
+    "Referral.Claim": "Забрати"
   }
 }

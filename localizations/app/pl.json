@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Znajomy dostaje go od razu, ty — gdy wykupi subskrypcję.",
     "Dashboard.LimitExhausted.Invite.Button": "Zaproś znajomego",
     "Referral.Free.Month": "Miesiąc Premium",
-    "Referral.Rules": "Jeden darmowy miesiąc na urządzenie dla znajomego. Dla ciebie miesiąc za każdego znajomego, który wykupi subskrypcję."
+    "Referral.Rules": "Znajomy dostaje darmowy miesiąc raz na urządzenie.",
+    "Referral.Steps.Link": "Wyślij znajomemu link lub kod QR",
+    "Referral.Steps.Connect": "Znajomy łączy się i dostaje miesiąc Premium",
+    "Referral.Steps.Subscribe": "Gdy wykupi subskrypcję, ty dostajesz miesiąc Premium",
+    "Referral.Invited.Empty": "Brak zaproszonych znajomych",
+    "Referral.Claim": "Odbierz"
   }
 }

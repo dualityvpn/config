@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Досуң дароо алат, сен ал жазылганда аласың.",
     "Dashboard.LimitExhausted.Invite.Button": "Досту чакыруу",
     "Referral.Free.Month": "Бир ай Premium",
-    "Referral.Rules": "Досуңа бир түзмөккө бир акысыз ай. Сага жазылган ар бир дос үчүн бир ай."
+    "Referral.Rules": "Досуң акысыз айды ар бир түзмөктө бир жолу алат.",
+    "Referral.Steps.Link": "Досуңа шилтемени же QR кодду жөнөт",
+    "Referral.Steps.Connect": "Досуң туташып, бир ай Premium алат",
+    "Referral.Steps.Subscribe": "Ал жазылганда, бир ай Premium сен аласың",
+    "Referral.Invited.Empty": "Азырынча эч ким чакырылган жок",
+    "Referral.Claim": "Алуу"
   }
 }

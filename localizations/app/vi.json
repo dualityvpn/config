@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Bạn bè nhận ngay, bạn nhận khi họ đăng ký.",
     "Dashboard.LimitExhausted.Invite.Button": "Mời bạn bè",
     "Referral.Free.Month": "Một tháng Premium",
-    "Referral.Rules": "Mỗi thiết bị một tháng miễn phí cho bạn bè. Bạn nhận một tháng cho mỗi người bạn đăng ký."
+    "Referral.Rules": "Bạn bè nhận tháng miễn phí một lần trên mỗi thiết bị.",
+    "Referral.Steps.Link": "Gửi cho bạn bè đường link hoặc mã QR",
+    "Referral.Steps.Connect": "Bạn bè kết nối và nhận một tháng Premium",
+    "Referral.Steps.Subscribe": "Khi họ đăng ký, bạn nhận một tháng Premium",
+    "Referral.Invited.Empty": "Chưa mời ai",
+    "Referral.Claim": "Nhận"
   }
 }
