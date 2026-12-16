@@ -57,3 +57,14 @@ class PartnerCodePackageIsSold(Rule):
             return []
         return [Violation("partners.codeBonusPackage",
                           f"No one-time product has internalPackageId {package}")]
+
+
+class ReferralPremiumHasATrial(Rule):
+    """The premium a referral code gives is a period of `partners.followerPremiumTrial`: the catalogue has one."""
+
+    def check(self, config: ConfigUnderCheck) -> list[Violation]:
+        if config.catalog.referral.premium is None or config.catalog.partners.follower_premium_trial is not None:
+            return []
+        return [Violation("referral.referredPremiumDays",
+                          "The referral premium has no partners.followerPremiumTrial to take its product and "
+                          "price from")]

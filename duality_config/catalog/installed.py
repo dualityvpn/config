@@ -8,7 +8,7 @@ import duality_config
 from .access_levels import AccessLevels
 from .builder import CatalogBuilder
 from .documents import CatalogDocuments
-from .plans import Partners, PaymentMethod, Plans, Voucher
+from .plans import Partners, PaymentMethod, Plans, Referral, Voucher
 from .product import Product
 from .product_catalog import ProductCatalog
 
@@ -39,6 +39,11 @@ class InstalledConfig:
     def partners(cls) -> Partners:
         """How a partner's sales are counted and paid. KeyError when `plans.json` lacks `partners`."""
         return Partners.from_document(duality_config.plans()["partners"])
+
+    @classmethod
+    def referral(cls) -> Referral:
+        """The referral rewards. KeyError when `plans.json` lacks `referral`."""
+        return Referral.from_document(duality_config.plans()["referral"])
 
     @classmethod
     def payment_methods(cls) -> tuple[PaymentMethod, ...]:
