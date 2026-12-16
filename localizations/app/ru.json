@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Другу — сразу, тебе — когда он оформит подписку.",
     "Dashboard.LimitExhausted.Invite.Button": "Пригласить друга",
     "Referral.Free.Month": "Месяц Premium",
-    "Referral.Rules": "Месяц для друга — один на устройство. Тебе — месяц за каждого друга, который оформил подписку."
+    "Referral.Rules": "Другу месяц даётся один раз на устройство.",
+    "Referral.Steps.Link": "Отправь другу ссылку или QR-код",
+    "Referral.Steps.Connect": "Друг подключается и получает месяц Premium",
+    "Referral.Steps.Subscribe": "Когда он оформит подписку, месяц Premium получишь ты",
+    "Referral.Invited.Empty": "Пока никого",
+    "Referral.Claim": "Забрать"
   }
 }

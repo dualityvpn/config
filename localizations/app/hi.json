@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "आपके दोस्त को तुरंत मिलेगा, आपको तब जब वह सब्सक्रिप्शन ले।",
     "Dashboard.LimitExhausted.Invite.Button": "दोस्त को बुलाएँ",
     "Referral.Free.Month": "एक महीना Premium",
-    "Referral.Rules": "आपके दोस्त के लिए हर डिवाइस पर एक मुफ़्त महीना। सब्सक्रिप्शन लेने वाले हर दोस्त पर आपको एक महीना।"
+    "Referral.Rules": "दोस्त को मुफ़्त महीना हर डिवाइस पर एक बार मिलता है।",
+    "Referral.Steps.Link": "दोस्त को लिंक या QR कोड भेजें",
+    "Referral.Steps.Connect": "दोस्त कनेक्ट करता है और उसे एक महीना Premium मिलता है",
+    "Referral.Steps.Subscribe": "जब वह सब्सक्रिप्शन ले, तो आपको एक महीना Premium मिलता है",
+    "Referral.Invited.Empty": "अभी तक किसी को नहीं बुलाया",
+    "Referral.Claim": "पाएँ"
   }
 }

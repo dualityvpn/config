@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Ο φίλος σου τον παίρνει αμέσως, εσύ όταν κάνει συνδρομή.",
     "Dashboard.LimitExhausted.Invite.Button": "Πρόσκληση φίλου",
     "Referral.Free.Month": "Έναν μήνα Premium",
-    "Referral.Rules": "Ένας δωρεάν μήνας ανά συσκευή για τον φίλο σου. Για σένα, ένας μήνας για κάθε φίλο που κάνει συνδρομή."
+    "Referral.Rules": "Ο φίλος σου παίρνει τον δωρεάν μήνα μία φορά ανά συσκευή.",
+    "Referral.Steps.Link": "Στείλε στον φίλο σου τον σύνδεσμο ή τον κωδικό QR",
+    "Referral.Steps.Connect": "Συνδέεται και παίρνει έναν μήνα Premium",
+    "Referral.Steps.Subscribe": "Όταν κάνει συνδρομή, παίρνεις εσύ έναν μήνα Premium",
+    "Referral.Invited.Empty": "Δεν έχεις προσκαλέσει κανέναν ακόμα",
+    "Referral.Claim": "Παραλαβή"
   }
 }

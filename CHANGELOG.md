@@ -11,7 +11,9 @@ Added
 - `Dashboard.LimitExhausted.Invite.Title`, `.Description`, `.Button`: the invite offer
   on the traffic limit card.
 - `Referral.Free.Month` (the badge) and `Referral.Rules` (one free month per device
-  for the friend, a month for every friend who subscribes).
+  for the friend).
+- `Referral.Steps.Link`, `.Connect`, `.Subscribe`: how the invite works, in three steps.
+- `Referral.Invited.Empty`, `Referral.Claim`: the empty list and the claim button.
 
 Changed
 - `Referral.Subtitle` and `Referral.Free.Title` describe the month of Premium.

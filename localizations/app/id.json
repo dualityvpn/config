@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Temanmu langsung dapat, kamu dapat saat dia berlangganan.",
     "Dashboard.LimitExhausted.Invite.Button": "Undang teman",
     "Referral.Free.Month": "Sebulan Premium",
-    "Referral.Rules": "Satu bulan gratis per perangkat untuk temanmu. Untukmu, sebulan untuk setiap teman yang berlangganan."
+    "Referral.Rules": "Temanmu dapat bulan gratis sekali per perangkat.",
+    "Referral.Steps.Link": "Kirim tautan atau kode QR ke temanmu",
+    "Referral.Steps.Connect": "Temanmu terhubung dan dapat sebulan Premium",
+    "Referral.Steps.Subscribe": "Saat dia berlangganan, kamu dapat sebulan Premium",
+    "Referral.Invited.Empty": "Belum ada teman yang diundang",
+    "Referral.Claim": "Klaim"
   }
 }

@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "يحصل عليه صديقك فورًا، وتحصل أنت على شهر عندما يشترك.",
     "Dashboard.LimitExhausted.Invite.Button": "ادعُ صديقًا",
     "Referral.Free.Month": "شهرًا من Premium",
-    "Referral.Rules": "شهر مجاني واحد لكل جهاز لصديقك. ولك شهر عن كل صديق يشترك."
+    "Referral.Rules": "يحصل صديقك على الشهر المجاني مرة واحدة لكل جهاز.",
+    "Referral.Steps.Link": "أرسل إلى صديقك الرابط أو رمز QR",
+    "Referral.Steps.Connect": "يتصل صديقك ويحصل على شهر Premium",
+    "Referral.Steps.Subscribe": "عندما يشترك، تحصل أنت على شهر Premium",
+    "Referral.Invited.Empty": "لم تدعُ أحدًا بعد",
+    "Referral.Claim": "استلام"
   }
 }

@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Arkadaşın hemen alır, sen ise o abone olunca alırsın.",
     "Dashboard.LimitExhausted.Invite.Button": "Arkadaşını davet et",
     "Referral.Free.Month": "Bir ay Premium",
-    "Referral.Rules": "Arkadaşın için cihaz başına bir ücretsiz ay. Senin için abone olan her arkadaş başına bir ay."
+    "Referral.Rules": "Arkadaşın ücretsiz ayı cihaz başına bir kez alır.",
+    "Referral.Steps.Link": "Arkadaşına bağlantıyı veya QR kodu gönder",
+    "Referral.Steps.Connect": "Bağlanır ve bir ay Premium alır",
+    "Referral.Steps.Subscribe": "Abone olduğunda bir ay Premium sen alırsın",
+    "Referral.Invited.Empty": "Henüz kimseyi davet etmedin",
+    "Referral.Claim": "Al"
   }
 }

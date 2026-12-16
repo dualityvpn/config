@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Ton ami le reçoit tout de suite, toi quand il s’abonne.",
     "Dashboard.LimitExhausted.Invite.Button": "Inviter un ami",
     "Referral.Free.Month": "Un mois de Premium",
-    "Referral.Rules": "Un mois offert par appareil pour ton ami. Pour toi, un mois par ami qui s’abonne."
+    "Referral.Rules": "Ton ami reçoit le mois offert une fois par appareil.",
+    "Referral.Steps.Link": "Envoie le lien ou le QR code à ton ami",
+    "Referral.Steps.Connect": "Il se connecte et reçoit un mois de Premium",
+    "Referral.Steps.Subscribe": "Quand il s’abonne, tu reçois un mois de Premium",
+    "Referral.Invited.Empty": "Aucun ami invité pour l’instant",
+    "Referral.Claim": "Récupérer"
   }
 }

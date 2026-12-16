@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "Do‘stingiz uni darhol oladi, siz esa u obuna bo‘lganda olasiz.",
     "Dashboard.LimitExhausted.Invite.Button": "Do‘stni taklif qilish",
     "Referral.Free.Month": "Bir oy Premium",
-    "Referral.Rules": "Do‘stingiz uchun har bir qurilmaga bitta bepul oy. Sizga obuna bo‘lgan har bir do‘st uchun bir oy."
+    "Referral.Rules": "Do‘stingiz bepul oyni har bir qurilmada bir marta oladi.",
+    "Referral.Steps.Link": "Do‘stingizga havola yoki QR kodni yuboring",
+    "Referral.Steps.Connect": "Do‘stingiz ulanadi va bir oy Premium oladi",
+    "Referral.Steps.Subscribe": "U obuna bo‘lganda, bir oy Premium siz olasiz",
+    "Referral.Invited.Empty": "Hali hech kim taklif qilinmagan",
+    "Referral.Claim": "Olish"
   }
 }

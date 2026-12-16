@@ -488,6 +488,11 @@
     "Dashboard.LimitExhausted.Invite.Description": "友だちはすぐに、あなたは友だちが登録したときに受け取れます。",
     "Dashboard.LimitExhausted.Invite.Button": "友だちを招待",
     "Referral.Free.Month": "Premium をひと月",
-    "Referral.Rules": "友だちの無料期間は端末ごとに一度だけ。登録した友だちごとに、あなたもひと月。"
+    "Referral.Rules": "友だちの無料期間は端末ごとに一度です。",
+    "Referral.Steps.Link": "友だちにリンクかQRコードを送る",
+    "Referral.Steps.Connect": "友だちが接続すると Premium をひと月受け取ります",
+    "Referral.Steps.Subscribe": "友だちが登録すると、あなたも Premium をひと月受け取ります",
+    "Referral.Invited.Empty": "まだ誰も招待していません",
+    "Referral.Claim": "受け取る"
   }
 }
