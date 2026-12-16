@@ -279,8 +279,8 @@
     "WindowAction.close.yesButton.title": "نعم",
     "WindowAction.close.noButton.title": "لا",
     "Referral.Title": "ادعُ صديقاً",
-    "Referral.Subtitle": "شارك Duality VPN مع أصدقائك، وستحصلون جميعاً على بيانات مجانية عند تسجيلهم.",
-    "Referral.Free.Title": "أوصِ بالتطبيق واحصل على",
+    "Referral.Subtitle": "يحصل صديقك على شهر Premium بعد أول اتصال. وتحصل أنت على شهر عندما يشترك.",
+    "Referral.Free.Title": "ادعُ صديقًا واحصل على",
     "Referral.Free.GB": {
       "value": "%1$@ GB مجاناً",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "يعمل حاليًا مع أجهزة الراوتر التي تعمل بنظام OpenWrt.",
     "Router.Computer": "يُضبط الراوتر من جهاز كمبيوتر. أرسل الرابط إلى نفسك وافتحه هناك.",
     "Router.OpenGuide": "فتح الدليل",
-    "Router.SendLink": "إرسال الرابط إليّ"
+    "Router.SendLink": "إرسال الرابط إليّ",
+    "Dashboard.LimitExhausted.Invite.Title": "شهر Premium مقابل صديق",
+    "Dashboard.LimitExhausted.Invite.Description": "يحصل عليه صديقك فورًا، وتحصل أنت على شهر عندما يشترك.",
+    "Dashboard.LimitExhausted.Invite.Button": "ادعُ صديقًا",
+    "Referral.Free.Month": "شهرًا من Premium",
+    "Referral.Rules": "شهر مجاني واحد لكل جهاز لصديقك. ولك شهر عن كل صديق يشترك."
   }
 }

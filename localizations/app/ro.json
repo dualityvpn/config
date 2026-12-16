@@ -279,8 +279,8 @@
     "WindowAction.close.yesButton.title": "Da",
     "WindowAction.close.noButton.title": "Nu",
     "Referral.Title": "Recomandați unui prieten",
-    "Referral.Subtitle": "Partajați Duality VPN cu prietenii dvs. și amândoi veți primi trafic gratuit când se înregistrează.",
-    "Referral.Free.Title": "Recomandați aplicația și primiți",
+    "Referral.Subtitle": "Prietenul primește o lună de Premium după prima conectare. Tu primești o lună când se abonează.",
+    "Referral.Free.Title": "Invită un prieten și primești",
     "Referral.Free.GB": {
       "value": "%1$@ GB gratuit",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "Deocamdată funcționează cu routerele care rulează OpenWrt.",
     "Router.Computer": "Routerul se configurează de pe un computer. Trimiteți-vă linkul și deschideți-l acolo.",
     "Router.OpenGuide": "Deschideți ghidul",
-    "Router.SendLink": "Trimiteți-mi linkul"
+    "Router.SendLink": "Trimiteți-mi linkul",
+    "Dashboard.LimitExhausted.Invite.Title": "O lună de Premium pentru un prieten",
+    "Dashboard.LimitExhausted.Invite.Description": "Prietenul o primește imediat, tu — când se abonează.",
+    "Dashboard.LimitExhausted.Invite.Button": "Invită un prieten",
+    "Referral.Free.Month": "O lună de Premium",
+    "Referral.Rules": "O lună gratuită pe dispozitiv pentru prietenul tău. Pentru tine, o lună pentru fiecare prieten care se abonează."
   }
 }

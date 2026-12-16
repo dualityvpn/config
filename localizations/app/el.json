@@ -279,8 +279,8 @@
     "WindowAction.close.yesButton.title": "Ναι",
     "WindowAction.close.noButton.title": "Όχι",
     "Referral.Title": "Πρόσκληση φίλου",
-    "Referral.Subtitle": "Μοιραστείτε το Duality VPN με φίλους και θα λάβετε δωρεάν κίνηση και οι δύο όταν εγγραφούν.",
-    "Referral.Free.Title": "Συστήστε την εφαρμογή και κερδίστε",
+    "Referral.Subtitle": "Ο φίλος σου παίρνει έναν μήνα Premium μετά την πρώτη σύνδεση. Εσύ παίρνεις έναν μήνα όταν κάνει συνδρομή.",
+    "Referral.Free.Title": "Προσκάλεσε έναν φίλο και πάρε",
     "Referral.Free.GB": {
       "value": "%1$@ GB δωρεάν",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "Προς το παρόν λειτουργεί με routers που έχουν OpenWrt.",
     "Router.Computer": "Το router ρυθμίζεται από υπολογιστή. Στείλτε στον εαυτό σας τον σύνδεσμο και ανοίξτε τον εκεί.",
     "Router.OpenGuide": "Άνοιγμα οδηγού",
-    "Router.SendLink": "Αποστολή συνδέσμου στον εαυτό μου"
+    "Router.SendLink": "Αποστολή συνδέσμου στον εαυτό μου",
+    "Dashboard.LimitExhausted.Invite.Title": "Ένας μήνας Premium για έναν φίλο",
+    "Dashboard.LimitExhausted.Invite.Description": "Ο φίλος σου τον παίρνει αμέσως, εσύ όταν κάνει συνδρομή.",
+    "Dashboard.LimitExhausted.Invite.Button": "Πρόσκληση φίλου",
+    "Referral.Free.Month": "Έναν μήνα Premium",
+    "Referral.Rules": "Ένας δωρεάν μήνας ανά συσκευή για τον φίλο σου. Για σένα, ένας μήνας για κάθε φίλο που κάνει συνδρομή."
   }
 }

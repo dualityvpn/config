@@ -276,8 +276,8 @@
     "WindowAction.close.yesButton.title": "Oui",
     "WindowAction.close.noButton.title": "Non",
     "Referral.Title": "Parrainer un ami",
-    "Referral.Subtitle": "Partagez Duality VPN avec vos amis : quand ils s’inscrivent, vous recevez tous les deux du trafic gratuit.",
-    "Referral.Free.Title": "Recommandez l’application et obtenez",
+    "Referral.Subtitle": "Ton ami reçoit un mois de Premium après sa première connexion. Tu reçois un mois quand il s’abonne.",
+    "Referral.Free.Title": "Invite un ami et obtiens",
     "Referral.Free.GB": {
       "value": "%1$@ Go gratuits",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "Pour l’instant, cela fonctionne avec les routeurs sous OpenWrt.",
     "Router.Computer": "Le routeur se configure depuis un ordinateur. Envoyez-vous le lien et ouvrez-le sur l’ordinateur.",
     "Router.OpenGuide": "Ouvrir le guide",
-    "Router.SendLink": "M’envoyer le lien"
+    "Router.SendLink": "M’envoyer le lien",
+    "Dashboard.LimitExhausted.Invite.Title": "Un mois de Premium par ami",
+    "Dashboard.LimitExhausted.Invite.Description": "Ton ami le reçoit tout de suite, toi quand il s’abonne.",
+    "Dashboard.LimitExhausted.Invite.Button": "Inviter un ami",
+    "Referral.Free.Month": "Un mois de Premium",
+    "Referral.Rules": "Un mois offert par appareil pour ton ami. Pour toi, un mois par ami qui s’abonne."
   }
 }

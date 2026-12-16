@@ -279,8 +279,8 @@
     "WindowAction.close.yesButton.title": "Ооба",
     "WindowAction.close.noButton.title": "Жок",
     "Referral.Title": "Дос сунуштоо",
-    "Referral.Subtitle": "Duality VPN-ди досторуңуз менен бөлүшүңүз, алар катталганда экөөңүз тең акысыз трафик аласыз.",
-    "Referral.Free.Title": "Колдонмону сунуштаңыз жана алыңыз",
+    "Referral.Subtitle": "Досуң биринчи туташуудан кийин бир ай Premium алат. Ал жазылганда сен да бир ай аласың.",
+    "Referral.Free.Title": "Досуңду чакырып, ал",
     "Referral.Free.GB": {
       "value": "Акысыз %1$@ ГБ",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "Азырынча OpenWrt орнотулган роутерлер менен иштейт.",
     "Router.Computer": "Роутер компьютерден орнотулат. Шилтемени өзүңүзгө жөнөтүп, аны ошол жерден ачыңыз.",
     "Router.OpenGuide": "Нускаманы ачуу",
-    "Router.SendLink": "Шилтемени өзүмө жөнөтүү"
+    "Router.SendLink": "Шилтемени өзүмө жөнөтүү",
+    "Dashboard.LimitExhausted.Invite.Title": "Дос үчүн бир ай Premium",
+    "Dashboard.LimitExhausted.Invite.Description": "Досуң дароо алат, сен ал жазылганда аласың.",
+    "Dashboard.LimitExhausted.Invite.Button": "Досту чакыруу",
+    "Referral.Free.Month": "Бир ай Premium",
+    "Referral.Rules": "Досуңа бир түзмөккө бир акысыз ай. Сага жазылган ар бир дос үчүн бир ай."
   }
 }

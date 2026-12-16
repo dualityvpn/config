@@ -279,8 +279,8 @@
     "WindowAction.close.yesButton.title": "हाँ",
     "WindowAction.close.noButton.title": "नहीं",
     "Referral.Title": "मित्र को रेफ़र करें",
-    "Referral.Subtitle": "Duality VPN को मित्रों के साथ साझा करें और जब वे साइन अप करेंगे तो दोनों को मुफ़्त ट्रैफ़िक मिलेगा।",
-    "Referral.Free.Title": "ऐप की सिफ़ारिश करें और पाएँ",
+    "Referral.Subtitle": "पहले कनेक्शन के बाद आपके दोस्त को एक महीना Premium मिलता है। जब वह सब्सक्रिप्शन ले, तो आपको एक महीना मिलता है।",
+    "Referral.Free.Title": "दोस्त को बुलाएँ और पाएँ",
     "Referral.Free.GB": {
       "value": "मुफ़्त %1$@ GB",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "फ़िलहाल यह OpenWrt वाले राउटर पर काम करता है।",
     "Router.Computer": "राउटर कंप्यूटर से सेट अप किया जाता है। लिंक ख़ुद को भेजें और उसे वहाँ खोलें।",
     "Router.OpenGuide": "गाइड खोलें",
-    "Router.SendLink": "लिंक ख़ुद को भेजें"
+    "Router.SendLink": "लिंक ख़ुद को भेजें",
+    "Dashboard.LimitExhausted.Invite.Title": "दोस्त के लिए एक महीना Premium",
+    "Dashboard.LimitExhausted.Invite.Description": "आपके दोस्त को तुरंत मिलेगा, आपको तब जब वह सब्सक्रिप्शन ले।",
+    "Dashboard.LimitExhausted.Invite.Button": "दोस्त को बुलाएँ",
+    "Referral.Free.Month": "एक महीना Premium",
+    "Referral.Rules": "आपके दोस्त के लिए हर डिवाइस पर एक मुफ़्त महीना। सब्सक्रिप्शन लेने वाले हर दोस्त पर आपको एक महीना।"
   }
 }

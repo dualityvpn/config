@@ -276,8 +276,8 @@
     "WindowAction.close.yesButton.title": "Да",
     "WindowAction.close.noButton.title": "Нет",
     "Referral.Title": "Пригласить друга",
-    "Referral.Subtitle": "Поделитесь Duality VPN с друзьями, и вы оба получите бесплатный трафик, когда они зарегистрируются.",
-    "Referral.Free.Title": "Рекомендуйте приложение и получите",
+    "Referral.Subtitle": "Друг получит месяц Premium после первого подключения. Ты получишь месяц, когда он оформит подписку.",
+    "Referral.Free.Title": "Пригласи друга и получи",
     "Referral.Free.GB": {
       "value": "%1$@ ГБ бесплатно",
       "comment": "%1$@ = referral reward GB from plans.referral.rewardGb (15).",
@@ -483,6 +483,11 @@
     "Router.Supported": "Пока поддерживаются роутеры с OpenWrt.",
     "Router.Computer": "Роутер настраивается с компьютера. Отправьте себе ссылку и откройте её там.",
     "Router.OpenGuide": "Открыть инструкцию",
-    "Router.SendLink": "Отправить ссылку себе"
+    "Router.SendLink": "Отправить ссылку себе",
+    "Dashboard.LimitExhausted.Invite.Title": "Месяц Premium за друга",
+    "Dashboard.LimitExhausted.Invite.Description": "Другу — сразу, тебе — когда он оформит подписку.",
+    "Dashboard.LimitExhausted.Invite.Button": "Пригласить друга",
+    "Referral.Free.Month": "Месяц Premium",
+    "Referral.Rules": "Месяц для друга — один на устройство. Тебе — месяц за каждого друга, который оформил подписку."
   }
 }
