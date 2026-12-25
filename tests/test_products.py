@@ -266,8 +266,12 @@ def test_a_referral_premium_without_a_follower_premium_trial_fails(products_doc,
 
 
 @pytest.mark.parametrize("change", [
-    lambda block: [block.pop(key) for key in ("referredPremiumDays", "referrerPremiumDays", "referrerRewardsPerYear")],
+    lambda block: [block.pop(key) for key in ("referredPremiumDays", "referrerPremiumDays", "referrerRewardsPerYear",
+                                              "referredJoinedFrom")],
     lambda block: block.update(referrerRewardsPerYear=1),
+    lambda block: block.pop("referredJoinedFrom"),
+    lambda block: block.update(referredJoinedFrom=None),
+    lambda block: block.update(referredJoinedFrom="2027-01-01"),
 ])
 def test_schema_accepts_a_referral_premium_left_out_or_whole(plans_doc, change):
     import copy
@@ -283,6 +287,11 @@ def test_schema_accepts_a_referral_premium_left_out_or_whole(plans_doc, change):
     lambda block: block.update(referredPremiumDays=0),
     lambda block: block.update(referrerPremiumDays=30.5),
     lambda block: block.update(referrerRewardsPerYear=0),
+    lambda block: block.update(referredJoinedFrom="2027-01-01T00:00:00+03:00"),
+    lambda block: block.update(referredJoinedFrom="2027-13-01"),
+    lambda block: block.update(referredJoinedFrom="01.01.2027"),
+    lambda block: block.update(referredJoinedFrom=20270101),
+    lambda block: [block.pop(key) for key in ("referredPremiumDays", "referrerPremiumDays", "referrerRewardsPerYear")],
 ])
 def test_schema_rejects_a_referral_premium_that_is_not_whole(plans_doc, change):
     import copy

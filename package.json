@@ -1,6 +1,6 @@
 {
   "name": "duality-config",
-  "version": "9.1.0",
+  "version": "9.2.0",
   "description": "Duality VPN's catalogue reader and strings as a live-read package: products, plans and prices from a catalogue directory (an example ships), app and store copy in every locale.",
   "type": "module",
   "exports": {

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import operator
 from dataclasses import dataclass
+from datetime import datetime, timezone
 from typing import Any, ClassVar, Optional, Union
 
 # A parameter of a plan or of the referral rewards as the apps get it: a number or a switch.
@@ -170,11 +171,14 @@ class ReferralPremium:
             device
         referrer_premium_days: Days the referrer gets when that account makes its first paid purchase
         referrer_rewards_per_year: Most referrer rewards one account earns in a calendar year (UTC)
+        referred_joined_from: The code gives its days only to an account that signed up at or after this moment
+            (UTC, `referredJoinedFrom`); None: to any account
     """
 
     referred_premium_days: int
     referrer_premium_days: int
     referrer_rewards_per_year: int
+    referred_joined_from: Optional[datetime] = None
 
     @classmethod
     def from_document(cls, document: dict[str, Any]) -> Optional["ReferralPremium"]:
@@ -183,7 +187,17 @@ class ReferralPremium:
             return None
         return cls(referred_premium_days=int(document["referredPremiumDays"]),
                    referrer_premium_days=int(document["referrerPremiumDays"]),
-                   referrer_rewards_per_year=int(document["referrerRewardsPerYear"]))
+                   referrer_rewards_per_year=int(document["referrerRewardsPerYear"]),
+                   referred_joined_from=utc_moment(document.get("referredJoinedFrom")))
+
+
+def utc_moment(value: Optional[str]) -> Optional[datetime]:
+    """A moment of the catalogue (`YYYY-MM-DD`, midnight UTC, or `YYYY-MM-DDTHH:MM:SSZ`) as an aware UTC datetime;
+    None for None."""
+    if value is None:
+        return None
+    moment = datetime.fromisoformat(value.removesuffix("Z"))
+    return moment.replace(tzinfo=timezone.utc)
 
 
 @dataclass(frozen=True)

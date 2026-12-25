@@ -97,6 +97,9 @@ export interface Referral {
   referrerPremiumDays?: number;
   /** Most referrer rewards one account earns in a calendar year (UTC). */
   referrerRewardsPerYear?: number;
+  /** The premium goes only to an account that signed up at or after this moment, UTC (`YYYY-MM-DD` or
+   * `YYYY-MM-DDTHH:MM:SSZ`); absent or null: to any account. */
+  referredJoinedFrom?: string | null;
 }
 
 /** How a partner's (a promo campaign's) sales are counted and paid (`partners` of `plans.json`). */
