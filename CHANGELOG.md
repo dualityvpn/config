@@ -5,6 +5,19 @@ git tag `v<version>`; consumers pin that tag.
 
 ## Unreleased
 
+## 9.2.0
+
+A person's referral code can give its month of premium only to accounts that signed
+up from a date; an account that signed up earlier gets the code's traffic package.
+
+Added
+- Optional `referredJoinedFrom` in the `referral` block of `plans.json`: `YYYY-MM-DD`
+  (midnight UTC) or `YYYY-MM-DDTHH:MM:SSZ`; absent or null, the premium goes to any
+  account, as before. Only with `referredPremiumDays`. It is text, so it is no
+  parameter and does not reach the apps as a constant.
+- `ReferralPremium.referred_joined_from`: an aware UTC datetime, None without the key;
+  `referredJoinedFrom` in `index.d.ts`. The example catalogue: `2027-01-01T00:00:00Z`.
+
 ## 9.1.0
 
 A catalogue can give a month of premium for a person's referral code in place of

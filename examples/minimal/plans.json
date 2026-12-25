@@ -104,7 +104,8 @@
     "deferredRewardExpiryDays": 21,
     "referredPremiumDays": 30,
     "referrerPremiumDays": 30,
-    "referrerRewardsPerYear": 12
+    "referrerRewardsPerYear": 12,
+    "referredJoinedFrom": "2027-01-01T00:00:00Z"
   },
   "voucher": {
     "reportedPrice": 0.01,

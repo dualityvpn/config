@@ -315,6 +315,11 @@
           "type": "integer",
           "minimum": 1,
           "description": "Most referrer rewards one account earns in a calendar year (UTC)."
+        },
+        "referredJoinedFrom": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])(T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]Z)?$",
+          "description": "The referredPremiumDays go only to an account that signed up at or after this moment, UTC: YYYY-MM-DD (midnight) or YYYY-MM-DDTHH:MM:SSZ. Absent or null: to any account; an account that signed up earlier gets the code's package."
         }
       },
       "required": [
@@ -323,7 +328,8 @@
       "dependencies": {
         "referredPremiumDays": ["referrerPremiumDays", "referrerRewardsPerYear"],
         "referrerPremiumDays": ["referredPremiumDays", "referrerRewardsPerYear"],
-        "referrerRewardsPerYear": ["referredPremiumDays", "referrerPremiumDays"]
+        "referrerRewardsPerYear": ["referredPremiumDays", "referrerPremiumDays"],
+        "referredJoinedFrom": ["referredPremiumDays"]
       }
     },
     "voucher": {

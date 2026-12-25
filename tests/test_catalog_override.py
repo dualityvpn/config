@@ -156,12 +156,16 @@ def test_the_partner_terms_are_the_catalogues(own_catalog):
 
 
 def test_the_referral_premium_is_the_catalogues(own_catalog):
+    from datetime import datetime, timezone
+
     from duality_config.catalog import InstalledConfig, ReferralPremium
 
     block = example("plans.json")["referral"]
+    assert block["referredJoinedFrom"] == "2027-01-01T00:00:00Z"
     assert InstalledConfig.referral().premium == ReferralPremium(
         referred_premium_days=block["referredPremiumDays"], referrer_premium_days=block["referrerPremiumDays"],
-        referrer_rewards_per_year=block["referrerRewardsPerYear"])
+        referrer_rewards_per_year=block["referrerRewardsPerYear"],
+        referred_joined_from=datetime(2027, 1, 1, tzinfo=timezone.utc))
     assert InstalledConfig.referral().reward_gb == block["rewardGb"]
 
 
@@ -171,6 +175,35 @@ def test_a_catalogue_without_a_referral_premium_gives_none():
     block = {key: value for key, value in example("plans.json")["referral"].items()
              if key not in ("referredPremiumDays", "referrerPremiumDays", "referrerRewardsPerYear")}
     assert Referral.from_document(block).premium is None
+
+
+@pytest.mark.parametrize("value, moment", [
+    ("2027-01-01", (2027, 1, 1, 0, 0, 0)),
+    ("2027-01-01T00:00:00Z", (2027, 1, 1, 0, 0, 0)),
+    ("2027-03-15T12:30:05Z", (2027, 3, 15, 12, 30, 5)),
+])
+def test_the_referral_premium_signup_date_is_a_utc_moment(value, moment):
+    from datetime import datetime, timezone
+
+    from duality_config.catalog import Referral
+
+    block = {**example("plans.json")["referral"], "referredJoinedFrom": value}
+    joined_from = Referral.from_document(block).premium.referred_joined_from
+    assert joined_from == datetime(*moment, tzinfo=timezone.utc) and joined_from.utcoffset().total_seconds() == 0
+
+
+@pytest.mark.parametrize("change", [
+    lambda block: block.pop("referredJoinedFrom"),
+    lambda block: block.update(referredJoinedFrom=None),
+])
+def test_a_referral_premium_without_a_signup_date_goes_to_any_account(change):
+    from duality_config.catalog import Referral
+
+    block = dict(example("plans.json")["referral"])
+    change(block)
+    premium = Referral.from_document(block).premium
+    assert premium is not None and premium.referred_joined_from is None
+    assert "referredJoinedFrom" not in Referral.from_document(block).parameters.values
 
 
 def test_a_catalogue_without_a_follower_discount_gives_none():
